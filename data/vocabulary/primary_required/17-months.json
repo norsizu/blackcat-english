@@ -1,0 +1,113 @@
+{
+  "subCategory": "小学必背单词 月份 (Months)",
+  "words": [
+    {
+      "word": "January",
+      "phonetic": "/'dʒænjuəri/",
+      "translation": "一月",
+      "word_audio": "practice/primary_required/words/17-months-january.mp3",
+      "sentence": "New Year's Day is on January 1st.",
+      "sentence_translation": "元旦在1月1日。",
+      "sentence_audio": "practice/primary_required/sentences/17-months-january.mp3"
+    },
+    {
+      "word": "February",
+      "phonetic": "/'februəri/",
+      "translation": "二月",
+      "word_audio": "practice/primary_required/words/17-months-february.mp3",
+      "sentence": "The art show is in February.",
+      "sentence_translation": "艺术展在二月。",
+      "sentence_audio": "practice/primary_required/sentences/17-months-february.mp3"
+    },
+    {
+      "word": "March",
+      "phonetic": "/mɑ:tʃ/",
+      "translation": "三月",
+      "word_audio": "practice/primary_required/words/17-months-march.mp3",
+      "sentence": "There are thirty-one days in March.",
+      "sentence_translation": "三月有31天。",
+      "sentence_audio": "practice/primary_required/sentences/17-months-march.mp3"
+    },
+    {
+      "word": "April",
+      "phonetic": "/'eɪprəl/",
+      "translation": "四月",
+      "word_audio": "practice/primary_required/words/17-months-april.mp3",
+      "sentence": "My sister's birthday is in April.",
+      "sentence_translation": "我妹妹的生日在四月。",
+      "sentence_audio": "practice/primary_required/sentences/17-months-april.mp3"
+    },
+    {
+      "word": "May",
+      "phonetic": "/meɪ/",
+      "translation": "五月",
+      "word_audio": "practice/primary_required/words/17-months-may.mp3",
+      "sentence": "International Labour Day is on May 1st.",
+      "sentence_translation": "国际劳动节在5月1日。",
+      "sentence_audio": "practice/primary_required/sentences/17-months-may.mp3"
+    },
+    {
+      "word": "June",
+      "phonetic": "/dʒu:n/",
+      "translation": "六月",
+      "word_audio": "practice/primary_required/words/17-months-june.mp3",
+      "sentence": "June is the second month of summer.",
+      "sentence_translation": "六月是夏天的第二个月。",
+      "sentence_audio": "practice/primary_required/sentences/17-months-june.mp3"
+    },
+    {
+      "word": "July",
+      "phonetic": "/dʒu'laɪ/",
+      "translation": "七月",
+      "word_audio": "practice/primary_required/words/17-months-july.mp3",
+      "sentence": "July is coming.",
+      "sentence_translation": "七月就要到了。",
+      "sentence_audio": "practice/primary_required/sentences/17-months-july.mp3"
+    },
+    {
+      "word": "August",
+      "phonetic": "/'ɔ:gəst/",
+      "translation": "八月",
+      "word_audio": "practice/primary_required/words/17-months-august.mp3",
+      "sentence": "I will go to Hainan this August.",
+      "sentence_translation": "今年八月我会去海南。",
+      "sentence_audio": "practice/primary_required/sentences/17-months-august.mp3"
+    },
+    {
+      "word": "September",
+      "phonetic": "/sep'tembə(r)/",
+      "translation": "九月",
+      "word_audio": "practice/primary_required/words/17-months-september.mp3",
+      "sentence": "The new term will begin in September.",
+      "sentence_translation": "新学期将在九月开始。",
+      "sentence_audio": "practice/primary_required/sentences/17-months-september.mp3"
+    },
+    {
+      "word": "October",
+      "phonetic": "/ɒk'təʊbə(r)/",
+      "translation": "十月",
+      "word_audio": "practice/primary_required/words/17-months-october.mp3",
+      "sentence": "The film festival takes place in October.",
+      "sentence_translation": "电影节在十月举行。",
+      "sentence_audio": "practice/primary_required/sentences/17-months-october.mp3"
+    },
+    {
+      "word": "November",
+      "phonetic": "/nəʊ'vembə(r)/",
+      "translation": "十一月",
+      "word_audio": "practice/primary_required/words/17-months-november.mp3",
+      "sentence": "He arrives in London in November.",
+      "sentence_translation": "他十一月到达伦敦。",
+      "sentence_audio": "practice/primary_required/sentences/17-months-november.mp3"
+    },
+    {
+      "word": "December",
+      "phonetic": "/dɪ'sembə(r)/",
+      "translation": "十二月",
+      "word_audio": "practice/primary_required/words/17-months-december.mp3",
+      "sentence": "December is the last month of a year.",
+      "sentence_translation": "十二月是一年的最后一个月。",
+      "sentence_audio": "practice/primary_required/sentences/17-months-december.mp3"
+    }
+  ]
+}

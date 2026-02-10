@@ -1,0 +1,95 @@
+{
+  "subCategory": "小学必背单词 颜色 (Colors)",
+  "words": [
+    {
+      "word": "red",
+      "phonetic": "/red/",
+      "translation": "红色 *adj.* 红色的",
+      "word_audio": "practice/primary_required/words/03-colors-red.mp3",
+      "sentence": "Colour it red.",
+      "sentence_translation": "把它涂成红色。",
+      "sentence_audio": "practice/primary_required/sentences/03-colors-red.mp3"
+    },
+    {
+      "word": "blue",
+      "phonetic": "/blu:/",
+      "translation": "蓝色 *adj.* 蓝色的",
+      "word_audio": "practice/primary_required/words/03-colors-blue.mp3",
+      "sentence": "The sea is blue.",
+      "sentence_translation": "大海是蓝色的。",
+      "sentence_audio": "practice/primary_required/sentences/03-colors-blue.mp3"
+    },
+    {
+      "word": "yellow",
+      "phonetic": "/'jeləʊ/",
+      "translation": "黄色 *adj.* 黄色的",
+      "word_audio": "practice/primary_required/words/03-colors-yellow.mp3",
+      "sentence": "In autumn, leaves turn yellow.",
+      "sentence_translation": "在秋天，树叶都变黄了。",
+      "sentence_audio": "practice/primary_required/sentences/03-colors-yellow.mp3"
+    },
+    {
+      "word": "green",
+      "phonetic": "/gri:n/",
+      "translation": "绿色 *adj.* 绿色的",
+      "word_audio": "practice/primary_required/words/03-colors-green.mp3",
+      "sentence": "Everything is green.",
+      "sentence_translation": "到处一片碧绿。",
+      "sentence_audio": "practice/primary_required/sentences/03-colors-green.mp3"
+    },
+    {
+      "word": "white",
+      "phonetic": "/waɪt/",
+      "translation": "白色 *adj.* 白色的",
+      "word_audio": "practice/primary_required/words/03-colors-white.mp3",
+      "sentence": "It is snowing. Everything is white.",
+      "sentence_translation": "下雪了。一切都是白色的。",
+      "sentence_audio": "practice/primary_required/sentences/03-colors-white.mp3"
+    },
+    {
+      "word": "black",
+      "phonetic": "/blæk/",
+      "translation": "黑色 *adj.* 黑色的",
+      "word_audio": "practice/primary_required/words/03-colors-black.mp3",
+      "sentence": "The black one is a bird!",
+      "sentence_translation": "黑色的那个是只鸟！",
+      "sentence_audio": "practice/primary_required/sentences/03-colors-black.mp3"
+    },
+    {
+      "word": "pink",
+      "phonetic": "/pɪŋk/",
+      "translation": "粉红色 *adj.* 粉红色的",
+      "word_audio": "practice/primary_required/words/03-colors-pink.mp3",
+      "sentence": "Pink is her favourite colour.",
+      "sentence_translation": "粉红色是她最喜欢的颜色。",
+      "sentence_audio": "practice/primary_required/sentences/03-colors-pink.mp3"
+    },
+    {
+      "word": "purple",
+      "phonetic": "/'pɜ:pl/",
+      "translation": "紫色 *adj.* 紫色的",
+      "word_audio": "practice/primary_required/words/03-colors-purple.mp3",
+      "sentence": "The eggplants are purple.",
+      "sentence_translation": "这些茄子是紫色的。",
+      "sentence_audio": "practice/primary_required/sentences/03-colors-purple.mp3"
+    },
+    {
+      "word": "orange",
+      "phonetic": "/'ɒrɪndʒ/",
+      "translation": "橙色 *adj.* 橙色的",
+      "word_audio": "practice/primary_required/words/03-colors-orange.mp3",
+      "sentence": "Do you like orange?",
+      "sentence_translation": "你喜欢橙色吗？",
+      "sentence_audio": "practice/primary_required/sentences/03-colors-orange.mp3"
+    },
+    {
+      "word": "brown",
+      "phonetic": "/braʊn/",
+      "translation": "棕色 *adj.* 棕色的",
+      "word_audio": "practice/primary_required/words/03-colors-brown.mp3",
+      "sentence": "His hair is brown.",
+      "sentence_translation": "他的头发是棕色的。",
+      "sentence_audio": "practice/primary_required/sentences/03-colors-brown.mp3"
+    }
+  ]
+}

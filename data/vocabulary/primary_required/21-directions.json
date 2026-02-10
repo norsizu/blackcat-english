@@ -1,0 +1,59 @@
+{
+  "subCategory": "小学必背单词 方位 (Directions)",
+  "words": [
+    {
+      "word": "south",
+      "phonetic": "/saʊθ/",
+      "translation": "南",
+      "word_audio": "practice/primary_required/words/21-directions-south.mp3",
+      "sentence": "Guangdong is in the south of China.",
+      "sentence_translation": "广东在中国的南部。",
+      "sentence_audio": "practice/primary_required/sentences/21-directions-south.mp3"
+    },
+    {
+      "word": "north",
+      "phonetic": "/nɔ:θ/",
+      "translation": "北",
+      "word_audio": "practice/primary_required/words/21-directions-north.mp3",
+      "sentence": "There is a village in the north side of the mountain.",
+      "sentence_translation": "山的北面有个村庄。",
+      "sentence_audio": "practice/primary_required/sentences/21-directions-north.mp3"
+    },
+    {
+      "word": "east",
+      "phonetic": "/i:st/",
+      "translation": "东",
+      "word_audio": "practice/primary_required/words/21-directions-east.mp3",
+      "sentence": "The sun rises in the east.",
+      "sentence_translation": "太阳从东方升起。",
+      "sentence_audio": "practice/primary_required/sentences/21-directions-east.mp3"
+    },
+    {
+      "word": "west",
+      "phonetic": "/west/",
+      "translation": "西",
+      "word_audio": "practice/primary_required/words/21-directions-west.mp3",
+      "sentence": "The sun sets in the west.",
+      "sentence_translation": "太阳从西方落下。",
+      "sentence_audio": "practice/primary_required/sentences/21-directions-west.mp3"
+    },
+    {
+      "word": "left",
+      "phonetic": "/left/",
+      "translation": "左",
+      "word_audio": "practice/primary_required/words/21-directions-left.mp3",
+      "sentence": "The bookstore is on your left.",
+      "sentence_translation": "书店就在你的左边。",
+      "sentence_audio": "practice/primary_required/sentences/21-directions-left.mp3"
+    },
+    {
+      "word": "right",
+      "phonetic": "/raɪt/",
+      "translation": "右",
+      "word_audio": "practice/primary_required/words/21-directions-right.mp3",
+      "sentence": "Turn right at the first traffic lights.",
+      "sentence_translation": "在第一个红绿灯处右转。",
+      "sentence_audio": "practice/primary_required/sentences/21-directions-right.mp3"
+    }
+  ]
+}

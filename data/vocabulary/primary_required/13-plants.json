@@ -1,0 +1,68 @@
+{
+  "subCategory": "小学必背单词 植物 (Plants)",
+  "words": [
+    {
+      "word": "flower",
+      "phonetic": "/'flaʊə(r)/",
+      "translation": "花",
+      "word_audio": "practice/primary_required/words/13-plants-flower.mp3",
+      "sentence": "There are beautiful flowers everywhere.",
+      "sentence_translation": "这里处处有美丽的花。",
+      "sentence_audio": "practice/primary_required/sentences/13-plants-flower.mp3"
+    },
+    {
+      "word": "grass",
+      "phonetic": "/grɑ:s/",
+      "translation": "草",
+      "word_audio": "practice/primary_required/words/13-plants-grass.mp3",
+      "sentence": "The cow is eating grass.",
+      "sentence_translation": "奶牛正在吃草。",
+      "sentence_audio": "practice/primary_required/sentences/13-plants-grass.mp3"
+    },
+    {
+      "word": "tree",
+      "phonetic": "/tri:/",
+      "translation": "树",
+      "word_audio": "practice/primary_required/words/13-plants-tree.mp3",
+      "sentence": "Look at the green trees and pink flowers.",
+      "sentence_translation": "看着这些绿树和粉花。",
+      "sentence_audio": "practice/primary_required/sentences/13-plants-tree.mp3"
+    },
+    {
+      "word": "seed",
+      "phonetic": "/si:d/",
+      "translation": "种子",
+      "word_audio": "practice/primary_required/words/13-plants-seed.mp3",
+      "sentence": "I need some flower seeds.",
+      "sentence_translation": "我需要一些花的种子。",
+      "sentence_audio": "practice/primary_required/sentences/13-plants-seed.mp3"
+    },
+    {
+      "word": "leaf",
+      "phonetic": "/li:f/",
+      "translation": "树叶",
+      "word_audio": "practice/primary_required/words/13-plants-leaf.mp3",
+      "sentence": "I'm looking for some beautiful leaves.",
+      "sentence_translation": "我正在找一些漂亮的叶子。",
+      "sentence_audio": "practice/primary_required/sentences/13-plants-leaf.mp3"
+    },
+    {
+      "word": "plant",
+      "phonetic": "/plɑ:nt/",
+      "translation": "植物",
+      "word_audio": "practice/primary_required/words/13-plants-plant.mp3",
+      "sentence": "There are many plants in the park.",
+      "sentence_translation": "公园里有很多植物。",
+      "sentence_audio": "practice/primary_required/sentences/13-plants-plant.mp3"
+    },
+    {
+      "word": "rose",
+      "phonetic": "/rəʊz/",
+      "translation": "玫瑰",
+      "word_audio": "practice/primary_required/words/13-plants-rose.mp3",
+      "sentence": "I like red roses.",
+      "sentence_translation": "我喜欢红玫瑰。",
+      "sentence_audio": "practice/primary_required/sentences/13-plants-rose.mp3"
+    }
+  ]
+}

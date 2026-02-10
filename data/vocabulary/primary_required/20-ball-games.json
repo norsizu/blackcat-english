@@ -1,0 +1,68 @@
+{
+  "subCategory": "小学必背单词 球类 (Ball Games)",
+  "words": [
+    {
+      "word": "badminton",
+      "phonetic": "/'bædmɪntən/",
+      "translation": "羽毛球",
+      "word_audio": "practice/primary_required/words/20-ball-games-badminton.mp3",
+      "sentence": "Would you like to play badminton with me?",
+      "sentence_translation": "你想和我一起去打羽毛球吗？",
+      "sentence_audio": "practice/primary_required/sentences/20-ball-games-badminton.mp3"
+    },
+    {
+      "word": "soccer",
+      "phonetic": "/'sɒkə(r)/",
+      "translation": "足球",
+      "word_audio": "practice/primary_required/words/20-ball-games-soccer.mp3",
+      "sentence": "Most girls don't like playing soccer.",
+      "sentence_translation": "大多数女孩不喜欢踢足球。",
+      "sentence_audio": "practice/primary_required/sentences/20-ball-games-soccer.mp3"
+    },
+    {
+      "word": "baseball",
+      "phonetic": "/'beɪsbɔ:l/",
+      "translation": "棒球",
+      "word_audio": "practice/primary_required/words/20-ball-games-baseball.mp3",
+      "sentence": "Baseball is very popular in America.",
+      "sentence_translation": "棒球在美国很受欢迎。",
+      "sentence_audio": "practice/primary_required/sentences/20-ball-games-baseball.mp3"
+    },
+    {
+      "word": "volleyball",
+      "phonetic": "/'vɒlɪbɔ:l/",
+      "translation": "排球",
+      "word_audio": "practice/primary_required/words/20-ball-games-volleyball.mp3",
+      "sentence": "Let's watch the Women's Volleyball Match together!",
+      "sentence_translation": "我们一起看女排比赛吧！",
+      "sentence_audio": "practice/primary_required/sentences/20-ball-games-volleyball.mp3"
+    },
+    {
+      "word": "basketball",
+      "phonetic": "/'bɑ:skɪtbɔ:l/",
+      "translation": "篮球",
+      "word_audio": "practice/primary_required/words/20-ball-games-basketball.mp3",
+      "sentence": "He is a famous basketball player.",
+      "sentence_translation": "他是一个有名的篮球运动员。",
+      "sentence_audio": "practice/primary_required/sentences/20-ball-games-basketball.mp3"
+    },
+    {
+      "word": "tennis",
+      "phonetic": "/'tenɪs/",
+      "translation": "网球",
+      "word_audio": "practice/primary_required/words/20-ball-games-tennis.mp3",
+      "sentence": "I'm interested in tennis.",
+      "sentence_translation": "我对网球感兴趣。",
+      "sentence_audio": "practice/primary_required/sentences/20-ball-games-tennis.mp3"
+    },
+    {
+      "word": "ping-pong",
+      "phonetic": "/'pɪŋ pɒŋ/",
+      "translation": "乒乓球",
+      "word_audio": "practice/primary_required/words/20-ball-games-ping-pong.mp3",
+      "sentence": "I play ping-pong with my friends after school every day.",
+      "sentence_translation": "我每天放学后和我的朋友们打乒乓球。",
+      "sentence_audio": "practice/primary_required/sentences/20-ball-games-ping-pong.mp3"
+    }
+  ]
+}

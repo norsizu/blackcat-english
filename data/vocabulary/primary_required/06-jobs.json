@@ -1,0 +1,194 @@
+{
+  "subCategory": "小学必背单词 职业 (Jobs)",
+  "words": [
+    {
+      "word": "teacher",
+      "phonetic": "/'ti:tʃə(r)/",
+      "translation": "教师",
+      "word_audio": "practice/primary_required/words/06-jobs-teacher.mp3",
+      "sentence": "My uncle is a music teacher.",
+      "sentence_translation": "我的叔叔是一名音乐老师。",
+      "sentence_audio": "practice/primary_required/sentences/06-jobs-teacher.mp3"
+    },
+    {
+      "word": "student",
+      "phonetic": "/'stju:dnt/",
+      "translation": "学生",
+      "word_audio": "practice/primary_required/words/06-jobs-student.mp3",
+      "sentence": "Some students are doing sports.",
+      "sentence_translation": "一些学生正在做运动。",
+      "sentence_audio": "practice/primary_required/sentences/06-jobs-student.mp3"
+    },
+    {
+      "word": "doctor",
+      "phonetic": "/'dɒktə(r)/",
+      "translation": "医生",
+      "word_audio": "practice/primary_required/words/06-jobs-doctor.mp3",
+      "sentence": "My father is a doctor.",
+      "sentence_translation": "我的爸爸是一名医生。",
+      "sentence_audio": "practice/primary_required/sentences/06-jobs-doctor.mp3"
+    },
+    {
+      "word": "nurse",
+      "phonetic": "/nɜ:s/",
+      "translation": "护士",
+      "word_audio": "practice/primary_required/words/06-jobs-nurse.mp3",
+      "sentence": "My mother is a nurse.",
+      "sentence_translation": "我妈妈是一名护士。",
+      "sentence_audio": "practice/primary_required/sentences/06-jobs-nurse.mp3"
+    },
+    {
+      "word": "driver",
+      "phonetic": "/'draɪvə(r)/",
+      "translation": "司机",
+      "word_audio": "practice/primary_required/words/06-jobs-driver.mp3",
+      "sentence": "He's a taxi driver.",
+      "sentence_translation": "他是一位出租车司机。",
+      "sentence_audio": "practice/primary_required/sentences/06-jobs-driver.mp3"
+    },
+    {
+      "word": "farmer",
+      "phonetic": "/'fɑ:mə(r)/",
+      "translation": "农民",
+      "word_audio": "practice/primary_required/words/06-jobs-farmer.mp3",
+      "sentence": "He is a farmer.",
+      "sentence_translation": "他是个农民。",
+      "sentence_audio": "practice/primary_required/sentences/06-jobs-farmer.mp3"
+    },
+    {
+      "word": "singer",
+      "phonetic": "/'sɪŋə(r)/",
+      "translation": "歌唱家",
+      "word_audio": "practice/primary_required/words/06-jobs-singer.mp3",
+      "sentence": "She is a popular singer in the UK.",
+      "sentence_translation": "在英国她是一个受欢迎的歌唱家。",
+      "sentence_audio": "practice/primary_required/sentences/06-jobs-singer.mp3"
+    },
+    {
+      "word": "writer",
+      "phonetic": "/'raɪtə(r)/",
+      "translation": "作家",
+      "word_audio": "practice/primary_required/words/06-jobs-writer.mp3",
+      "sentence": "He is a famous writer.",
+      "sentence_translation": "他是一个著名的作家。",
+      "sentence_audio": "practice/primary_required/sentences/06-jobs-writer.mp3"
+    },
+    {
+      "word": "artist",
+      "phonetic": "/'ɑ:tɪst/",
+      "translation": "画家；艺术家",
+      "word_audio": "practice/primary_required/words/06-jobs-artist.mp3",
+      "sentence": "The artist is painting a picture.",
+      "sentence_translation": "这个画家正在作画。",
+      "sentence_audio": "practice/primary_required/sentences/06-jobs-artist.mp3"
+    },
+    {
+      "word": "actor",
+      "phonetic": "/'æktə(r)/",
+      "translation": "男演员",
+      "word_audio": "practice/primary_required/words/06-jobs-actor.mp3",
+      "sentence": "The actor hurt his left arm.",
+      "sentence_translation": "这个男演员伤到了他的左胳膊。",
+      "sentence_audio": "practice/primary_required/sentences/06-jobs-actor.mp3"
+    },
+    {
+      "word": "actress",
+      "phonetic": "/'æktrəs/",
+      "translation": "女演员",
+      "word_audio": "practice/primary_required/words/06-jobs-actress.mp3",
+      "sentence": "Alice is an actress.",
+      "sentence_translation": "爱丽丝是个女演员。",
+      "sentence_audio": "practice/primary_required/sentences/06-jobs-actress.mp3"
+    },
+    {
+      "word": "TV reporter",
+      "phonetic": "/ˌti:'vi: rɪ'pɔ:tə(r)/",
+      "translation": "电视台记者",
+      "word_audio": "practice/primary_required/words/06-jobs-tv-reporter.mp3",
+      "sentence": "I want to be a TV reporter.",
+      "sentence_translation": "我想成为一名电视台记者。",
+      "sentence_audio": "practice/primary_required/sentences/06-jobs-tv-reporter.mp3"
+    },
+    {
+      "word": "engineer",
+      "phonetic": "/ˌendʒɪ'nɪə(r)/",
+      "translation": "工程师",
+      "word_audio": "practice/primary_required/words/06-jobs-engineer.mp3",
+      "sentence": "His uncle is an engineer.",
+      "sentence_translation": "他的叔叔是一位工程师。",
+      "sentence_audio": "practice/primary_required/sentences/06-jobs-engineer.mp3"
+    },
+    {
+      "word": "policeman",
+      "phonetic": "/pə'li:smən/",
+      "translation": "(男)警察",
+      "word_audio": "practice/primary_required/words/06-jobs-policeman.mp3",
+      "sentence": "You can ask the policeman for help.",
+      "sentence_translation": "你可以向那个男警察求助。",
+      "sentence_audio": "practice/primary_required/sentences/06-jobs-policeman.mp3"
+    },
+    {
+      "word": "salesperson",
+      "phonetic": "/'seɪlzpɜ:sn/",
+      "translation": "销售员",
+      "word_audio": "practice/primary_required/words/06-jobs-salesperson.mp3",
+      "sentence": "The salesperson works hard.",
+      "sentence_translation": "这个销售员工作很努力。",
+      "sentence_audio": "practice/primary_required/sentences/06-jobs-salesperson.mp3"
+    },
+    {
+      "word": "cleaner",
+      "phonetic": "/'kli:nə(r)/",
+      "translation": "清洁工",
+      "word_audio": "practice/primary_required/words/06-jobs-cleaner.mp3",
+      "sentence": "John's aunt is a cleaner.",
+      "sentence_translation": "约翰的阿姨是个清洁工。",
+      "sentence_audio": "practice/primary_required/sentences/06-jobs-cleaner.mp3"
+    },
+    {
+      "word": "player",
+      "phonetic": "/'pleɪə(r)/",
+      "translation": "运动员",
+      "word_audio": "practice/primary_required/words/06-jobs-player.mp3",
+      "sentence": "That man is my favourite baseball player.",
+      "sentence_translation": "那个男人是我最喜欢的棒球运动员。",
+      "sentence_audio": "practice/primary_required/sentences/06-jobs-player.mp3"
+    },
+    {
+      "word": "assistant",
+      "phonetic": "/ə'sɪstənt/",
+      "translation": "助手",
+      "word_audio": "practice/primary_required/words/06-jobs-assistant.mp3",
+      "sentence": "The teacher needs an assistant.",
+      "sentence_translation": "这个老师需要一个助手。",
+      "sentence_audio": "practice/primary_required/sentences/06-jobs-assistant.mp3"
+    },
+    {
+      "word": "coach",
+      "phonetic": "/kəʊtʃ/",
+      "translation": "教练",
+      "word_audio": "practice/primary_required/words/06-jobs-coach.mp3",
+      "sentence": "Mark is going to be a basketball coach.",
+      "sentence_translation": "马克将成为一名篮球教练。",
+      "sentence_audio": "practice/primary_required/sentences/06-jobs-coach.mp3"
+    },
+    {
+      "word": "scientist",
+      "phonetic": "/'saɪəntɪst/",
+      "translation": "科学家",
+      "word_audio": "practice/primary_required/words/06-jobs-scientist.mp3",
+      "sentence": "My dream is to be a scientist.",
+      "sentence_translation": "我的梦想是成为一名科学家。",
+      "sentence_audio": "practice/primary_required/sentences/06-jobs-scientist.mp3"
+    },
+    {
+      "word": "fisherman",
+      "phonetic": "/'fɪʃəmən/",
+      "translation": "渔民",
+      "word_audio": "practice/primary_required/words/06-jobs-fisherman.mp3",
+      "sentence": "Helen's father is a fisherman.",
+      "sentence_translation": "海伦的爸爸是一位渔民。",
+      "sentence_audio": "practice/primary_required/sentences/06-jobs-fisherman.mp3"
+    }
+  ]
+}

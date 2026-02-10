@@ -1,0 +1,50 @@
+{
+  "subCategory": "六年级下册 Unit 6",
+  "words": [
+    {
+      "word": "English-Chinese dictionary",
+      "phonetic": "/ˌɪŋɡlɪʃ tʃaɪˈniːz ˈdɪkʃənəri/",
+      "translation": "英汉词典",
+      "word_audio": "practice/textbook/grade6b/words/u6_english-chinese-dictionary.mp3",
+      "sentence": "I bought an English-Chinese dictionary in Beijing.",
+      "sentence_translation": "我在北京买了一本英汉词典。",
+      "sentence_audio": "practice/textbook/grade6b/sentences/u6_english-chinese-dictionary.mp3"
+    },
+    {
+      "word": "shopping centre",
+      "phonetic": "/ˈʃɒpɪŋ ˈsentə/",
+      "translation": "购物中心",
+      "word_audio": "practice/textbook/grade6b/words/u6_shopping-centre.mp3",
+      "sentence": "Ted is shopping in a big shopping centre.",
+      "sentence_translation": "Ted 正在一个大型购物中心购物。",
+      "sentence_audio": "practice/textbook/grade6b/sentences/u6_shopping-centre.mp3"
+    },
+    {
+      "word": "shopping mall",
+      "phonetic": "/ˈʃɒpɪŋ mɔːl/",
+      "translation": "大型综合商业中心",
+      "word_audio": "practice/textbook/grade6b/words/u6_shopping-mall.mp3",
+      "sentence": "There is a new shopping mall near my home.",
+      "sentence_translation": "我家附近有一个新的大型商业中心。",
+      "sentence_audio": "practice/textbook/grade6b/sentences/u6_shopping-mall.mp3"
+    },
+    {
+      "word": "amazing",
+      "phonetic": "/əˈmeɪzɪŋ/",
+      "translation": "惊人的；神奇的",
+      "word_audio": "practice/textbook/grade6b/words/u6_amazing.mp3",
+      "sentence": "The Terracotta Army is amazing.",
+      "sentence_translation": "兵马俑非常令人惊叹。",
+      "sentence_audio": "practice/textbook/grade6b/sentences/u6_amazing.mp3"
+    },
+    {
+      "word": "hot pot",
+      "phonetic": "/hɒt pɒt/",
+      "translation": "火锅",
+      "word_audio": "practice/textbook/grade6b/words/u6_hot-pot.mp3",
+      "sentence": "Sichuan is famous for hot pot.",
+      "sentence_translation": "四川以火锅闻名。",
+      "sentence_audio": "practice/textbook/grade6b/sentences/u6_hot-pot.mp3"
+    }
+  ]
+}

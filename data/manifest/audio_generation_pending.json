@@ -1,0 +1,153 @@
+{
+  "summary": {
+    "generated_at": "2026-02-05T13:04:45.098368+00:00",
+    "source_manifest": "data/manifest/audio_generation_manifest.json",
+    "total_items_in_manifest": 652,
+    "total_items_after_filter": 652,
+    "pending_items": 10,
+    "pending_counts": {
+      "missing_file": 10
+    },
+    "state_file": "data/manifest/audio_generation_state.json",
+    "auto_synced_existing": 436,
+    "auto_synced_changed": 206,
+    "filters": {
+      "category": [],
+      "series": [],
+      "unit": [],
+      "source_file": []
+    }
+  },
+  "items": [
+    {
+      "category": "vocabulary",
+      "series": "六年级下册",
+      "unit": "六年级下册 Unit 6",
+      "type": "word",
+      "text": "English-Chinese dictionary",
+      "audio_path": "practice/textbook/grade6b/words/u6_english-chinese-dictionary.mp3",
+      "source_file": "data/vocabulary/textbook/grade6b/unit6.json",
+      "translation": "英汉词典",
+      "phonetic": "/ˌɪŋɡlɪʃ tʃaɪˈniːz ˈdɪkʃənəri/",
+      "reason": "missing_file",
+      "fingerprint": "263903526f22253576f2f4d7185050bf3816f658c441c2c6eadbf7221f954d32"
+    },
+    {
+      "category": "vocabulary",
+      "series": "六年级下册",
+      "unit": "六年级下册 Unit 6",
+      "type": "sentence",
+      "text": "I bought an English-Chinese dictionary in Beijing.",
+      "audio_path": "practice/textbook/grade6b/sentences/u6_english-chinese-dictionary.mp3",
+      "source_file": "data/vocabulary/textbook/grade6b/unit6.json",
+      "translation": "我在北京买了一本英汉词典。",
+      "word": "English-Chinese dictionary",
+      "reason": "missing_file",
+      "fingerprint": "08ce426e443e81562954839a4be3655fe60f443337eb38e020390547a687e83f"
+    },
+    {
+      "category": "vocabulary",
+      "series": "六年级下册",
+      "unit": "六年级下册 Unit 6",
+      "type": "word",
+      "text": "shopping centre",
+      "audio_path": "practice/textbook/grade6b/words/u6_shopping-centre.mp3",
+      "source_file": "data/vocabulary/textbook/grade6b/unit6.json",
+      "translation": "购物中心",
+      "phonetic": "/ˈʃɒpɪŋ ˈsentə/",
+      "reason": "missing_file",
+      "fingerprint": "7c288aa386c72f07809b097952f898c9a98d4d7c29ae50f06d15d38488a01b5c"
+    },
+    {
+      "category": "vocabulary",
+      "series": "六年级下册",
+      "unit": "六年级下册 Unit 6",
+      "type": "sentence",
+      "text": "Ted is shopping in a big shopping centre.",
+      "audio_path": "practice/textbook/grade6b/sentences/u6_shopping-centre.mp3",
+      "source_file": "data/vocabulary/textbook/grade6b/unit6.json",
+      "translation": "Ted 正在一个大型购物中心购物。",
+      "word": "shopping centre",
+      "reason": "missing_file",
+      "fingerprint": "07632385c25494b6e2c05ad13aa724b79fb62ab467fd75193016f3ee8f67d783"
+    },
+    {
+      "category": "vocabulary",
+      "series": "六年级下册",
+      "unit": "六年级下册 Unit 6",
+      "type": "word",
+      "text": "shopping mall",
+      "audio_path": "practice/textbook/grade6b/words/u6_shopping-mall.mp3",
+      "source_file": "data/vocabulary/textbook/grade6b/unit6.json",
+      "translation": "大型综合商业中心",
+      "phonetic": "/ˈʃɒpɪŋ mɔːl/",
+      "reason": "missing_file",
+      "fingerprint": "3a542f6c9389d5c6a92bcb6317bdb9569a6b937e8cb25281d1a113b81b990e5c"
+    },
+    {
+      "category": "vocabulary",
+      "series": "六年级下册",
+      "unit": "六年级下册 Unit 6",
+      "type": "sentence",
+      "text": "There is a new shopping mall near my home.",
+      "audio_path": "practice/textbook/grade6b/sentences/u6_shopping-mall.mp3",
+      "source_file": "data/vocabulary/textbook/grade6b/unit6.json",
+      "translation": "我家附近有一个新的大型商业中心。",
+      "word": "shopping mall",
+      "reason": "missing_file",
+      "fingerprint": "ab0319627a197869a336558db03f55eeae5a81f4135873eda3e08a2c65867490"
+    },
+    {
+      "category": "vocabulary",
+      "series": "六年级下册",
+      "unit": "六年级下册 Unit 6",
+      "type": "word",
+      "text": "amazing",
+      "audio_path": "practice/textbook/grade6b/words/u6_amazing.mp3",
+      "source_file": "data/vocabulary/textbook/grade6b/unit6.json",
+      "translation": "惊人的；神奇的",
+      "phonetic": "/əˈmeɪzɪŋ/",
+      "reason": "missing_file",
+      "fingerprint": "62bb46727abc500dab3a6ce47adfe8b6441eb41cc1327084862dd6b3f2b4e581"
+    },
+    {
+      "category": "vocabulary",
+      "series": "六年级下册",
+      "unit": "六年级下册 Unit 6",
+      "type": "sentence",
+      "text": "The Terracotta Army is amazing.",
+      "audio_path": "practice/textbook/grade6b/sentences/u6_amazing.mp3",
+      "source_file": "data/vocabulary/textbook/grade6b/unit6.json",
+      "translation": "兵马俑非常令人惊叹。",
+      "word": "amazing",
+      "reason": "missing_file",
+      "fingerprint": "4e395ef8499de3fbdedd991d139dc3c8c2225412818ad7a2eb6055bc8259a70f"
+    },
+    {
+      "category": "vocabulary",
+      "series": "六年级下册",
+      "unit": "六年级下册 Unit 6",
+      "type": "word",
+      "text": "hot pot",
+      "audio_path": "practice/textbook/grade6b/words/u6_hot-pot.mp3",
+      "source_file": "data/vocabulary/textbook/grade6b/unit6.json",
+      "translation": "火锅",
+      "phonetic": "/hɒt pɒt/",
+      "reason": "missing_file",
+      "fingerprint": "4a264181b74028344f8d0668980e7b123d62c735990a2917a68bc2aff31158da"
+    },
+    {
+      "category": "vocabulary",
+      "series": "六年级下册",
+      "unit": "六年级下册 Unit 6",
+      "type": "sentence",
+      "text": "Sichuan is famous for hot pot.",
+      "audio_path": "practice/textbook/grade6b/sentences/u6_hot-pot.mp3",
+      "source_file": "data/vocabulary/textbook/grade6b/unit6.json",
+      "translation": "四川以火锅闻名。",
+      "word": "hot pot",
+      "reason": "missing_file",
+      "fingerprint": "433a07da270ed5a162b79acb4f38b3573ae881e7a530d8c85db23525fbb4b4c9"
+    }
+  ]
+}

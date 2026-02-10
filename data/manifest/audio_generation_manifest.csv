@@ -1,0 +1,653 @@
+category,series,unit,type,line_no,role,speaker_name,speaker_gender,text,translation,word,phonetic,audio_path,source_file
+vocabulary,核心考点,考点一：情态动词/动词原形,word,,,,,swim,游泳,,/swɪm/,practice/exam_points/words/exam_points_0001.mp3,data/vocabulary/exam_points/01_verb_infinitive.js
+vocabulary,核心考点,考点一：情态动词/动词原形,sentence,,,,,Can you swim?,你会游泳吗？,swim,,practice/exam_points/sentences/exam_points_0002.mp3,data/vocabulary/exam_points/01_verb_infinitive.js
+vocabulary,核心考点,考点一：情态动词/动词原形,word,,,,,visit,参观,,/ˈvɪzɪt/,practice/exam_points/words/exam_points_0003.mp3,data/vocabulary/exam_points/01_verb_infinitive.js
+vocabulary,核心考点,考点一：情态动词/动词原形,sentence,,,,,Will they visit the museum?,他们会去参观博物馆吗？,visit,,practice/exam_points/sentences/exam_points_0004.mp3,data/vocabulary/exam_points/01_verb_infinitive.js
+vocabulary,核心考点,考点一：情态动词/动词原形,word,,,,,be,成为/保持,,/biː/,practice/exam_points/words/exam_points_0005.mp3,data/vocabulary/exam_points/01_verb_infinitive.js
+vocabulary,核心考点,考点一：情态动词/动词原形,sentence,,,,,You must be careful.,你必须要小心。,be,,practice/exam_points/sentences/exam_points_0006.mp3,data/vocabulary/exam_points/01_verb_infinitive.js
+vocabulary,核心考点,考点一：情态动词/动词原形,word,,,,,clean,打扫,,/kliːn/,practice/exam_points/words/exam_points_0007.mp3,data/vocabulary/exam_points/01_verb_infinitive.js
+vocabulary,核心考点,考点一：情态动词/动词原形,sentence,,,,,Should we clean the classroom?,我们应该打扫教室吗？,clean,,practice/exam_points/sentences/exam_points_0008.mp3,data/vocabulary/exam_points/01_verb_infinitive.js
+vocabulary,核心考点,考点一：情态动词/动词原形,word,,,,,buy,购买,,/baɪ/,practice/exam_points/words/exam_points_0009.mp3,data/vocabulary/exam_points/01_verb_infinitive.js
+vocabulary,核心考点,考点一：情态动词/动词原形,sentence,,,,,I want to buy a new book.,我想买一本新书。,buy,,practice/exam_points/sentences/exam_points_0010.mp3,data/vocabulary/exam_points/01_verb_infinitive.js
+vocabulary,核心考点,考点一：情态动词/动词原形,word,,,,,go,前往/去,,/ɡəʊ/,practice/exam_points/words/exam_points_0011.mp3,data/vocabulary/exam_points/01_verb_infinitive.js
+vocabulary,核心考点,考点一：情态动词/动词原形,sentence,,,,,Let’s go to the park.,我们去公园吧。,go,,practice/exam_points/sentences/exam_points_0012.mp3,data/vocabulary/exam_points/01_verb_infinitive.js
+vocabulary,核心考点,考点一：情态动词/动词原形,word,,,,,like,喜欢,,/laɪk/,practice/exam_points/words/exam_points_0013.mp3,data/vocabulary/exam_points/01_verb_infinitive.js
+vocabulary,核心考点,考点一：情态动词/动词原形,sentence,,,,,Does she like reading?,她喜欢阅读吗？,like,,practice/exam_points/sentences/exam_points_0014.mp3,data/vocabulary/exam_points/01_verb_infinitive.js
+vocabulary,核心考点,考点一：情态动词/动词原形,word,,,,,try,尝试,,/traɪ/,practice/exam_points/words/exam_points_0015.mp3,data/vocabulary/exam_points/01_verb_infinitive.js
+vocabulary,核心考点,考点一：情态动词/动词原形,sentence,,,,,Why not try it again?,为什么不再试一次呢？,try,,practice/exam_points/sentences/exam_points_0016.mp3,data/vocabulary/exam_points/01_verb_infinitive.js
+vocabulary,核心考点,考点一：情态动词/动词原形,word,,,,,cook,做饭,,/kʊk/,practice/exam_points/words/exam_points_0017.mp3,data/vocabulary/exam_points/01_verb_infinitive.js
+vocabulary,核心考点,考点一：情态动词/动词原形,sentence,,,,,He helps his mother cook dinner.,他帮助他的妈妈做晚饭。,cook,,practice/exam_points/sentences/exam_points_0018.mp3,data/vocabulary/exam_points/01_verb_infinitive.js
+vocabulary,核心考点,考点一：情态动词/动词原形,word,,,,,want,想要,,/wɒnt/,practice/exam_points/words/exam_points_0019.mp3,data/vocabulary/exam_points/01_verb_infinitive.js
+vocabulary,核心考点,考点一：情态动词/动词原形,sentence,,,,,Do you want to play football?,你想踢足球吗？,want,,practice/exam_points/sentences/exam_points_0020.mp3,data/vocabulary/exam_points/01_verb_infinitive.js
+vocabulary,核心考点,考点二：to do 不定式,word,,,,,go,前往,,/ɡəʊ/,practice/exam_points/words/exam_points_0021.mp3,data/vocabulary/exam_points/02_to_do_infinitive.js
+vocabulary,核心考点,考点二：to do 不定式,sentence,,,,,I want to go to the zoo.,我想去动物园。,go,,practice/exam_points/sentences/exam_points_0022.mp3,data/vocabulary/exam_points/02_to_do_infinitive.js
+vocabulary,核心考点,考点二：to do 不定式,word,,,,,have,喝(饮料),,/hæv/,practice/exam_points/words/exam_points_0023.mp3,data/vocabulary/exam_points/02_to_do_infinitive.js
+vocabulary,核心考点,考点二：to do 不定式,sentence,,,,,She would like to have a cup of tea.,她想要喝杯茶。,have,,practice/exam_points/sentences/exam_points_0024.mp3,data/vocabulary/exam_points/02_to_do_infinitive.js
+vocabulary,核心考点,考点二：to do 不定式,word,,,,,meet,遇见,,/miːt/,practice/exam_points/words/exam_points_0025.mp3,data/vocabulary/exam_points/02_to_do_infinitive.js
+vocabulary,核心考点,考点二：to do 不定式,sentence,,,,,I'm happy to meet you here.,我很高兴在这里见到你。,meet,,practice/exam_points/sentences/exam_points_0026.mp3,data/vocabulary/exam_points/02_to_do_infinitive.js
+vocabulary,核心考点,考点二：to do 不定式,word,,,,,travel,旅行,,/ˈtrævl/,practice/exam_points/words/exam_points_0027.mp3,data/vocabulary/exam_points/02_to_do_infinitive.js
+vocabulary,核心考点,考点二：to do 不定式,sentence,,,,,They plan to travel next month.,他们计划下个月去旅行。,travel,,practice/exam_points/sentences/exam_points_0028.mp3,data/vocabulary/exam_points/02_to_do_infinitive.js
+vocabulary,核心考点,考点二：to do 不定式,word,,,,,win,赢,,/wɪn/,practice/exam_points/words/exam_points_0029.mp3,data/vocabulary/exam_points/02_to_do_infinitive.js
+vocabulary,核心考点,考点二：to do 不定式,sentence,,,,,He hopes to win the game.,他希望能赢得比赛。,win,,practice/exam_points/sentences/exam_points_0030.mp3,data/vocabulary/exam_points/02_to_do_infinitive.js
+vocabulary,核心考点,考点二：to do 不定式,word,,,,,start,开始,,/stɑːt/,practice/exam_points/words/exam_points_0031.mp3,data/vocabulary/exam_points/02_to_do_infinitive.js
+vocabulary,核心考点,考点二：to do 不定式,sentence,,,,,We are ready to start the project.,我们准备好开始这个项目了。,start,,practice/exam_points/sentences/exam_points_0032.mp3,data/vocabulary/exam_points/02_to_do_infinitive.js
+vocabulary,核心考点,考点二：to do 不定式,word,,,,,learn,学习,,/lɜːn/,practice/exam_points/words/exam_points_0033.mp3,data/vocabulary/exam_points/02_to_do_infinitive.js
+vocabulary,核心考点,考点二：to do 不定式,sentence,,,,,She is eager to learn a new language.,她渴望学习一门新语言。,learn,,practice/exam_points/sentences/exam_points_0034.mp3,data/vocabulary/exam_points/02_to_do_infinitive.js
+vocabulary,核心考点,考点二：to do 不定式,word,,,,,see,见到,,/siː/,practice/exam_points/words/exam_points_0035.mp3,data/vocabulary/exam_points/02_to_do_infinitive.js
+vocabulary,核心考点,考点二：to do 不定式,sentence,,,,,It's nice to see you again.,很高兴再次见到你。,see,,practice/exam_points/sentences/exam_points_0036.mp3,data/vocabulary/exam_points/02_to_do_infinitive.js
+vocabulary,核心考点,考点二：to do 不定式,word,,,,,help,帮助,,/help/,practice/exam_points/words/exam_points_0037.mp3,data/vocabulary/exam_points/02_to_do_infinitive.js
+vocabulary,核心考点,考点二：to do 不定式,sentence,,,,,I'm glad to help you.,我很高兴能帮助你。,help,,practice/exam_points/sentences/exam_points_0038.mp3,data/vocabulary/exam_points/02_to_do_infinitive.js
+vocabulary,核心考点,考点三：动词-ing形式,word,,,,,drawing,正在画画,,/ˈdrɔːɪŋ/,practice/exam_points/words/exam_points_0039.mp3,data/vocabulary/exam_points/03_verb_ing.js
+vocabulary,核心考点,考点三：动词-ing形式,sentence,,,,,He likes drawing pictures.,他喜欢画画。,drawing,,practice/exam_points/sentences/exam_points_0040.mp3,data/vocabulary/exam_points/03_verb_ing.js
+vocabulary,核心考点,考点三：动词-ing形式,word,,,,,going,正在去,,/ˈɡəʊɪŋ/,practice/exam_points/words/exam_points_0041.mp3,data/vocabulary/exam_points/03_verb_ing.js
+vocabulary,核心考点,考点三：动词-ing形式,sentence,,,,,What about going for a walk?,去散步怎么样？,going,,practice/exam_points/sentences/exam_points_0042.mp3,data/vocabulary/exam_points/03_verb_ing.js
+vocabulary,核心考点,考点三：动词-ing形式,word,,,,,reading,正在阅读,,/ˈriːdɪŋ/,practice/exam_points/words/exam_points_0043.mp3,data/vocabulary/exam_points/03_verb_ing.js
+vocabulary,核心考点,考点三：动词-ing形式,sentence,,,,,I am interested in reading novels.,我对读小说感兴趣。,reading,,practice/exam_points/sentences/exam_points_0044.mp3,data/vocabulary/exam_points/03_verb_ing.js
+vocabulary,核心考点,考点三：动词-ing形式,word,,,,,playing,正在玩；正在踢,,/ˈpleɪɪŋ/,practice/exam_points/words/exam_points_0045.mp3,data/vocabulary/exam_points/03_verb_ing.js
+vocabulary,核心考点,考点三：动词-ing形式,sentence,,,,,Look! The children are playing football.,看！孩子们正在踢足球。,playing,,practice/exam_points/sentences/exam_points_0046.mp3,data/vocabulary/exam_points/03_verb_ing.js
+vocabulary,核心考点,考点三：动词-ing形式,word,,,,,singing,正在唱歌,,/ˈsɪŋɪŋ/,practice/exam_points/words/exam_points_0047.mp3,data/vocabulary/exam_points/03_verb_ing.js
+vocabulary,核心考点,考点三：动词-ing形式,sentence,,,,,She is good at singing and dancing.,她擅长唱歌和跳舞。,singing,,practice/exam_points/sentences/exam_points_0048.mp3,data/vocabulary/exam_points/03_verb_ing.js
+vocabulary,核心考点,考点三：动词-ing形式,word,,,,,listening,正在听,,/ˈlɪsənɪŋ/,practice/exam_points/words/exam_points_0049.mp3,data/vocabulary/exam_points/03_verb_ing.js
+vocabulary,核心考点,考点三：动词-ing形式,sentence,,,,,I enjoy listening to music.,我享受听音乐。,listening,,practice/exam_points/sentences/exam_points_0050.mp3,data/vocabulary/exam_points/03_verb_ing.js
+vocabulary,核心考点,考点三：动词-ing形式,word,,,,,talking,正在说话,,/ˈtɔːkɪŋ/,practice/exam_points/words/exam_points_0051.mp3,data/vocabulary/exam_points/03_verb_ing.js
+vocabulary,核心考点,考点三：动词-ing形式,sentence,,,,,Please stop talking.,请停止说话。,talking,,practice/exam_points/sentences/exam_points_0052.mp3,data/vocabulary/exam_points/03_verb_ing.js
+vocabulary,核心考点,考点三：动词-ing形式,word,,,,,running,正在跑步,,/ˈrʌnɪŋ/,practice/exam_points/words/exam_points_0053.mp3,data/vocabulary/exam_points/03_verb_ing.js
+vocabulary,核心考点,考点三：动词-ing形式,sentence,,,,,My hobbies are running and swimming.,我的爱好是跑步和游泳。,running,,practice/exam_points/sentences/exam_points_0054.mp3,data/vocabulary/exam_points/03_verb_ing.js
+vocabulary,核心考点,考点三：动词-ing形式,word,,,,,watching,正在看,,/ˈwɒtʃɪŋ/,practice/exam_points/words/exam_points_0055.mp3,data/vocabulary/exam_points/03_verb_ing.js
+vocabulary,核心考点,考点三：动词-ing形式,sentence,,,,,How about watching a movie tonight?,今晚看电影怎么样？,watching,,practice/exam_points/sentences/exam_points_0056.mp3,data/vocabulary/exam_points/03_verb_ing.js
+vocabulary,核心考点,考点四：一般现在时,word,,,,,read,阅读,,/riːd/,practice/exam_points/words/exam_points_0057.mp3,data/vocabulary/exam_points/04_simple_present.js
+vocabulary,核心考点,考点四：一般现在时,sentence,,,,,I often read books in the evening.,我经常在晚上看书。,read,,practice/exam_points/sentences/exam_points_0058.mp3,data/vocabulary/exam_points/04_simple_present.js
+vocabulary,核心考点,考点四：一般现在时,word,,,,,goes,他/她去,,/ɡəʊz/,practice/exam_points/words/exam_points_0059.mp3,data/vocabulary/exam_points/04_simple_present.js
+vocabulary,核心考点,考点四：一般现在时,sentence,,,,,She goes to school by bike every day.,她每天骑自行车上学。,goes,,practice/exam_points/sentences/exam_points_0060.mp3,data/vocabulary/exam_points/04_simple_present.js
+vocabulary,核心考点,考点四：一般现在时,word,,,,,play,玩；打,,/pleɪ/,practice/exam_points/words/exam_points_0061.mp3,data/vocabulary/exam_points/04_simple_present.js
+vocabulary,核心考点,考点四：一般现在时,sentence,,,,,They usually play basketball on weekends.,他们通常在周末打篮球。,play,,practice/exam_points/sentences/exam_points_0062.mp3,data/vocabulary/exam_points/04_simple_present.js
+vocabulary,核心考点,考点四：一般现在时,word,,,,,does,他/她做,,/dʌz/,practice/exam_points/words/exam_points_0063.mp3,data/vocabulary/exam_points/04_simple_present.js
+vocabulary,核心考点,考点四：一般现在时,sentence,,,,,He does his homework at 7:00 p.m.,他晚上7点做作业。,does,,practice/exam_points/sentences/exam_points_0064.mp3,data/vocabulary/exam_points/04_simple_present.js
+vocabulary,核心考点,考点四：一般现在时,word,,,,,get,起床,,/ɡet/,practice/exam_points/words/exam_points_0065.mp3,data/vocabulary/exam_points/04_simple_present.js
+vocabulary,核心考点,考点四：一般现在时,sentence,,,,,We always get up early.,我们总是早起。,get,,practice/exam_points/sentences/exam_points_0066.mp3,data/vocabulary/exam_points/04_simple_present.js
+vocabulary,核心考点,考点四：一般现在时,word,,,,,works,他/她工作,,/wɜːks/,practice/exam_points/words/exam_points_0067.mp3,data/vocabulary/exam_points/04_simple_present.js
+vocabulary,核心考点,考点四：一般现在时,sentence,,,,,My father works in a factory.,我的爸爸在一家工厂工作。,works,,practice/exam_points/sentences/exam_points_0068.mp3,data/vocabulary/exam_points/04_simple_present.js
+vocabulary,核心考点,考点四：一般现在时,word,,,,,fly,飞,,/flaɪ/,practice/exam_points/words/exam_points_0069.mp3,data/vocabulary/exam_points/04_simple_present.js
+vocabulary,核心考点,考点四：一般现在时,sentence,,,,,The birds fly in the sky.,鸟儿在天空中飞翔。,fly,,practice/exam_points/sentences/exam_points_0070.mp3,data/vocabulary/exam_points/04_simple_present.js
+vocabulary,核心考点,考点四：一般现在时,word,,,,,rains,天在下雨,,/reɪnz/,practice/exam_points/words/exam_points_0071.mp3,data/vocabulary/exam_points/04_simple_present.js
+vocabulary,核心考点,考点四：一般现在时,sentence,,,,,It rains a lot in summer here.,这里的夏天经常下雨。,rains,,practice/exam_points/sentences/exam_points_0072.mp3,data/vocabulary/exam_points/04_simple_present.js
+vocabulary,核心考点,考点四：一般现在时,word,,,,,look,看起来,,/lʊk/,practice/exam_points/words/exam_points_0073.mp3,data/vocabulary/exam_points/04_simple_present.js
+vocabulary,核心考点,考点四：一般现在时,sentence,,,,,You look happy today.,你今天看起来很高兴。,look,,practice/exam_points/sentences/exam_points_0074.mp3,data/vocabulary/exam_points/04_simple_present.js
+vocabulary,核心考点,考点四：一般现在时,word,,,,,study,学习,,/ˈstʌdi/,practice/exam_points/words/exam_points_0075.mp3,data/vocabulary/exam_points/04_simple_present.js
+vocabulary,核心考点,考点四：一般现在时,sentence,,,,,The students study hard at school.,学生们在学校努力学习。,study,,practice/exam_points/sentences/exam_points_0076.mp3,data/vocabulary/exam_points/04_simple_present.js
+vocabulary,核心考点,考点五：现在进行时,word,,,,,singing,正在唱歌,,/ˈsɪŋɪŋ/,practice/exam_points/words/exam_points_0077.mp3,data/vocabulary/exam_points/05_present_continuous.js
+vocabulary,核心考点,考点五：现在进行时,sentence,,,,,Listen! She is singing a song.,听！她正在唱歌。,singing,,practice/exam_points/sentences/exam_points_0078.mp3,data/vocabulary/exam_points/05_present_continuous.js
+vocabulary,核心考点,考点五：现在进行时,word,,,,,cleaning,正在打扫,,/ˈkliːnɪŋ/,practice/exam_points/words/exam_points_0079.mp3,data/vocabulary/exam_points/05_present_continuous.js
+vocabulary,核心考点,考点五：现在进行时,sentence,,,,,Look! They are cleaning the classroom.,看！他们正在打扫教室。,cleaning,,practice/exam_points/sentences/exam_points_0080.mp3,data/vocabulary/exam_points/05_present_continuous.js
+vocabulary,核心考点,考点五：现在进行时,word,,,,,writing,正在写,,/ˈraɪtɪŋ/,practice/exam_points/words/exam_points_0081.mp3,data/vocabulary/exam_points/05_present_continuous.js
+vocabulary,核心考点,考点五：现在进行时,sentence,,,,,I am writing a letter now.,我现在正在写一封信。,writing,,practice/exam_points/sentences/exam_points_0082.mp3,data/vocabulary/exam_points/05_present_continuous.js
+vocabulary,核心考点,考点五：现在进行时,word,,,,,playing,正在踢,,/ˈpleɪɪŋ/,practice/exam_points/words/exam_points_0083.mp3,data/vocabulary/exam_points/05_present_continuous.js
+vocabulary,核心考点,考点五：现在进行时,sentence,,,,,He is playing football at the moment.,他此刻正在踢足球。,playing,,practice/exam_points/sentences/exam_points_0084.mp3,data/vocabulary/exam_points/05_present_continuous.js
+vocabulary,核心考点,考点五：现在进行时,word,,,,,sleeping,正在睡觉,,/ˈsliːpɪŋ/,practice/exam_points/words/exam_points_0085.mp3,data/vocabulary/exam_points/05_present_continuous.js
+vocabulary,核心考点,考点五：现在进行时,sentence,,,,,The baby is sleeping in the room.,宝宝正在房间里睡觉。,sleeping,,practice/exam_points/sentences/exam_points_0086.mp3,data/vocabulary/exam_points/05_present_continuous.js
+vocabulary,核心考点,考点五：现在进行时,word,,,,,having,正在举办,,/ˈhævɪŋ/,practice/exam_points/words/exam_points_0087.mp3,data/vocabulary/exam_points/05_present_continuous.js
+vocabulary,核心考点,考点五：现在进行时,sentence,,,,,We are having a party tonight.,我们今晚要举办一个派对。,having,,practice/exam_points/sentences/exam_points_0088.mp3,data/vocabulary/exam_points/05_present_continuous.js
+vocabulary,核心考点,考点五：现在进行时,word,,,,,watching,正在看,,/ˈwɒtʃɪŋ/,practice/exam_points/words/exam_points_0089.mp3,data/vocabulary/exam_points/05_present_continuous.js
+vocabulary,核心考点,考点五：现在进行时,sentence,,,,,They are watching TV in the living-room.,他们正在客厅看电视。,watching,,practice/exam_points/sentences/exam_points_0090.mp3,data/vocabulary/exam_points/05_present_continuous.js
+vocabulary,核心考点,考点五：现在进行时,word,,,,,drawing,正在画,,/ˈdrɔːɪŋ/,practice/exam_points/words/exam_points_0091.mp3,data/vocabulary/exam_points/05_present_continuous.js
+vocabulary,核心考点,考点五：现在进行时,sentence,,,,,She is drawing a picture.,她正在画一幅画。,drawing,,practice/exam_points/sentences/exam_points_0092.mp3,data/vocabulary/exam_points/05_present_continuous.js
+vocabulary,核心考点,考点五：现在进行时,word,,,,,reading,正在读,,/ˈriːdɪŋ/,practice/exam_points/words/exam_points_0093.mp3,data/vocabulary/exam_points/05_present_continuous.js
+vocabulary,核心考点,考点五：现在进行时,sentence,,,,,I am reading a newspaper.,我正在读一份报纸。,reading,,practice/exam_points/sentences/exam_points_0094.mp3,data/vocabulary/exam_points/05_present_continuous.js
+vocabulary,核心考点,考点五：现在进行时,word,,,,,running,正在跑,,/ˈrʌnɪŋ/,practice/exam_points/words/exam_points_0095.mp3,data/vocabulary/exam_points/05_present_continuous.js
+vocabulary,核心考点,考点五：现在进行时,sentence,,,,,The boys are running on the playground.,男孩们正在操场上跑步。,running,,practice/exam_points/sentences/exam_points_0096.mp3,data/vocabulary/exam_points/05_present_continuous.js
+vocabulary,核心考点,考点六：一般过去时,word,,,,,took,拍了,,/tʊk/,practice/exam_points/words/exam_points_0097.mp3,data/vocabulary/exam_points/06_simple_past.js
+vocabulary,核心考点,考点六：一般过去时,sentence,,,,,She took a photo yesterday.,她昨天拍了一张照片。,took,,practice/exam_points/sentences/exam_points_0098.mp3,data/vocabulary/exam_points/06_simple_past.js
+vocabulary,核心考点,考点六：一般过去时,word,,,,,drank,喝了,,/dræŋk/,practice/exam_points/words/exam_points_0099.mp3,data/vocabulary/exam_points/06_simple_past.js
+vocabulary,核心考点,考点六：一般过去时,sentence,,,,,He drank some juice just now.,他刚才喝了一些果汁。,drank,,practice/exam_points/sentences/exam_points_0100.mp3,data/vocabulary/exam_points/06_simple_past.js
+vocabulary,核心考点,考点六：一般过去时,word,,,,,went,去了,,/went/,practice/exam_points/words/exam_points_0101.mp3,data/vocabulary/exam_points/06_simple_past.js
+vocabulary,核心考点,考点六：一般过去时,sentence,,,,,They went to the park last weekend.,他们上周末去了公园。,went,,practice/exam_points/sentences/exam_points_0102.mp3,data/vocabulary/exam_points/06_simple_past.js
+vocabulary,核心考点,考点六：一般过去时,word,,,,,saw,看了,,/sɔː/,practice/exam_points/words/exam_points_0103.mp3,data/vocabulary/exam_points/06_simple_past.js
+vocabulary,核心考点,考点六：一般过去时,sentence,,,,,I saw a film last night.,我昨晚看了一部电影。,saw,,practice/exam_points/sentences/exam_points_0104.mp3,data/vocabulary/exam_points/06_simple_past.js
+vocabulary,核心考点,考点六：一般过去时,word,,,,,had,度过了,,/hæd/,practice/exam_points/words/exam_points_0105.mp3,data/vocabulary/exam_points/06_simple_past.js
+vocabulary,核心考点,考点六：一般过去时,sentence,,,,,We had a good time at the party.,我们在派对上玩得很开心。,had,,practice/exam_points/sentences/exam_points_0106.mp3,data/vocabulary/exam_points/06_simple_past.js
+vocabulary,核心考点,考点六：一般过去时,word,,,,,caught,抓住了,,/kɔːt/,practice/exam_points/words/exam_points_0107.mp3,data/vocabulary/exam_points/06_simple_past.js
+vocabulary,核心考点,考点六：一般过去时,sentence,,,,,The cat caught a mouse yesterday.,那只猫昨天抓住了一只老鼠。,caught,,practice/exam_points/sentences/exam_points_0108.mp3,data/vocabulary/exam_points/06_simple_past.js
+vocabulary,核心考点,考点六：一般过去时,word,,,,,wrote,写了,,/rəʊt/,practice/exam_points/words/exam_points_0109.mp3,data/vocabulary/exam_points/06_simple_past.js
+vocabulary,核心考点,考点六：一般过去时,sentence,,,,,She wrote a letter to her friend last week.,她上周给她的朋友写了一封信。,wrote,,practice/exam_points/sentences/exam_points_0110.mp3,data/vocabulary/exam_points/06_simple_past.js
+vocabulary,核心考点,考点六：一般过去时,word,,,,,ate,吃了,,/et/,practice/exam_points/words/exam_points_0111.mp3,data/vocabulary/exam_points/06_simple_past.js
+vocabulary,核心考点,考点六：一般过去时,sentence,,,,,He ate an apple this morning.,他今天早上吃了一个苹果。,ate,,practice/exam_points/sentences/exam_points_0112.mp3,data/vocabulary/exam_points/06_simple_past.js
+vocabulary,核心考点,考点六：一般过去时,word,,,,,bought,买了,,/bɔːt/,practice/exam_points/words/exam_points_0113.mp3,data/vocabulary/exam_points/06_simple_past.js
+vocabulary,核心考点,考点六：一般过去时,sentence,,,,,They bought some books in the bookstore.,他们在书店买了一些书。,bought,,practice/exam_points/sentences/exam_points_0114.mp3,data/vocabulary/exam_points/06_simple_past.js
+vocabulary,核心考点,考点六：一般过去时,word,,,,,met,遇到了,,/met/,practice/exam_points/words/exam_points_0115.mp3,data/vocabulary/exam_points/06_simple_past.js
+vocabulary,核心考点,考点六：一般过去时,sentence,,,,,I met my old friend on the street.,我在街上遇到了我的老朋友。,met,,practice/exam_points/sentences/exam_points_0116.mp3,data/vocabulary/exam_points/06_simple_past.js
+vocabulary,核心考点,考点七：一般将来时,word,,,,,climb,攀登,,/klaɪm/,practice/exam_points/words/exam_points_0117.mp3,data/vocabulary/exam_points/07_simple_future.js
+vocabulary,核心考点,考点七：一般将来时,sentence,,,,,We will climb the mountain next week.,我们下周要去爬山。,climb,,practice/exam_points/sentences/exam_points_0118.mp3,data/vocabulary/exam_points/07_simple_future.js
+vocabulary,核心考点,考点七：一般将来时,word,,,,,see,看(医生),,/siː/,practice/exam_points/words/exam_points_0119.mp3,data/vocabulary/exam_points/07_simple_future.js
+vocabulary,核心考点,考点七：一般将来时,sentence,,,,,She is going to see a doctor tomorrow.,她明天要去看医生。,see,,practice/exam_points/sentences/exam_points_0120.mp3,data/vocabulary/exam_points/07_simple_future.js
+vocabulary,核心考点,考点七：一般将来时,word,,,,,have,举办,,/hæv/,practice/exam_points/words/exam_points_0121.mp3,data/vocabulary/exam_points/07_simple_future.js
+vocabulary,核心考点,考点七：一般将来时,sentence,,,,,They will have a party tonight.,他们今晚要举办一个派对。,have,,practice/exam_points/sentences/exam_points_0122.mp3,data/vocabulary/exam_points/07_simple_future.js
+vocabulary,核心考点,考点七：一般将来时,word,,,,,visit,拜访,,/ˈvɪzɪt/,practice/exam_points/words/exam_points_0123.mp3,data/vocabulary/exam_points/07_simple_future.js
+vocabulary,核心考点,考点七：一般将来时,sentence,,,,,I am going to visit my grandparents this weekend.,我这个周末要去拜访我的祖父母。,visit,,practice/exam_points/sentences/exam_points_0124.mp3,data/vocabulary/exam_points/07_simple_future.js
+vocabulary,核心考点,考点七：一般将来时,word,,,,,go,前往,,/ɡəʊ/,practice/exam_points/words/exam_points_0125.mp3,data/vocabulary/exam_points/07_simple_future.js
+vocabulary,核心考点,考点七：一般将来时,sentence,,,,,He will go to Beijing next month.,他下个月要去北京。,go,,practice/exam_points/sentences/exam_points_0126.mp3,data/vocabulary/exam_points/07_simple_future.js
+vocabulary,核心考点,考点七：一般将来时,word,,,,,learn,学习,,/lɜːn/,practice/exam_points/words/exam_points_0127.mp3,data/vocabulary/exam_points/07_simple_future.js
+vocabulary,核心考点,考点七：一般将来时,sentence,,,,,I am going to learn to play the guitar.,我将要学习弹吉他。,learn,,practice/exam_points/sentences/exam_points_0128.mp3,data/vocabulary/exam_points/07_simple_future.js
+vocabulary,核心考点,考点八：Some与any的区别,word,,,,,some,一些,,/sʌm/,practice/exam_points/words/exam_points_0129.mp3,data/vocabulary/exam_points/08_some_any.js
+vocabulary,核心考点,考点八：Some与any的区别,sentence,,,,,I want some water.,我想要些水。,some,,practice/exam_points/sentences/exam_points_0130.mp3,data/vocabulary/exam_points/08_some_any.js
+vocabulary,核心考点,考点八：Some与any的区别,word,,,,,any,任何,,/ˈeni/,practice/exam_points/words/exam_points_0131.mp3,data/vocabulary/exam_points/08_some_any.js
+vocabulary,核心考点,考点八：Some与any的区别,sentence,,,,,She doesn't have any pens.,她没有任何笔。,any,,practice/exam_points/sentences/exam_points_0132.mp3,data/vocabulary/exam_points/08_some_any.js
+vocabulary,核心考点,考点九：and与or的区别,word,,,,,and,和,,/ænd/,practice/exam_points/words/exam_points_0133.mp3,data/vocabulary/exam_points/09_and_or.js
+vocabulary,核心考点,考点九：and与or的区别,sentence,,,,,I like apples and bananas.,我喜欢苹果和香蕉。,and,,practice/exam_points/sentences/exam_points_0134.mp3,data/vocabulary/exam_points/09_and_or.js
+vocabulary,核心考点,考点九：and与or的区别,word,,,,,or,或者,,/ɔːr/,practice/exam_points/words/exam_points_0135.mp3,data/vocabulary/exam_points/09_and_or.js
+vocabulary,核心考点,考点九：and与or的区别,sentence,,,,,Do you want to go shopping or stay at home?,你想去购物还是待在家里？,or,,practice/exam_points/sentences/exam_points_0136.mp3,data/vocabulary/exam_points/09_and_or.js
+vocabulary,核心考点,考点十：介词in、on、at、of,word,,,,,in,在 (月份),,/ɪn/,practice/exam_points/words/exam_points_0137.mp3,data/vocabulary/exam_points/10_prepositions.js
+vocabulary,核心考点,考点十：介词in、on、at、of,sentence,,,,,My birthday is in July.,我的生日在七月。,in,,practice/exam_points/sentences/exam_points_0138.mp3,data/vocabulary/exam_points/10_prepositions.js
+vocabulary,核心考点,考点十：介词in、on、at、of,word,,,,,on,在 (具体某天),,/ɒn/,practice/exam_points/words/exam_points_0139.mp3,data/vocabulary/exam_points/10_prepositions.js
+vocabulary,核心考点,考点十：介词in、on、at、of,sentence,,,,,The party is on June 1st.,派对在六月一日。,on,,practice/exam_points/sentences/exam_points_0140.mp3,data/vocabulary/exam_points/10_prepositions.js
+vocabulary,核心考点,考点十：介词in、on、at、of,word,,,,,at,在 (时刻),,/æt/,practice/exam_points/words/exam_points_0141.mp3,data/vocabulary/exam_points/10_prepositions.js
+vocabulary,核心考点,考点十：介词in、on、at、of,sentence,,,,,Let's meet at three o'clock.,我们三点钟见面吧。,at,,practice/exam_points/sentences/exam_points_0142.mp3,data/vocabulary/exam_points/10_prepositions.js
+vocabulary,核心考点,考点十：介词in、on、at、of,word,,,,,of,属于/...的,,/ɒv/,practice/exam_points/words/exam_points_0143.mp3,data/vocabulary/exam_points/10_prepositions.js
+vocabulary,核心考点,考点十：介词in、on、at、of,sentence,,,,,Many people are afraid of spiders.,许多人害怕蜘蛛。,of,,practice/exam_points/sentences/exam_points_0144.mp3,data/vocabulary/exam_points/10_prepositions.js
+vocabulary,核心考点,考点十一：there be 句型,word,,,,,is,有/是(一个),,/ɪz/,practice/exam_points/words/exam_points_0145.mp3,data/vocabulary/exam_points/11_there_be.js
+vocabulary,核心考点,考点十一：there be 句型,sentence,,,,,There is a book on the desk.,书桌上有一本书。,is,,practice/exam_points/sentences/exam_points_0146.mp3,data/vocabulary/exam_points/11_there_be.js
+vocabulary,核心考点,考点十一：there be 句型,word,,,,,are,有/是(很多),,/ɑːr/,practice/exam_points/words/exam_points_0147.mp3,data/vocabulary/exam_points/11_there_be.js
+vocabulary,核心考点,考点十一：there be 句型,sentence,,,,,Are there any students in the classroom?,教室里有学生吗？,are,,practice/exam_points/sentences/exam_points_0148.mp3,data/vocabulary/exam_points/11_there_be.js
+vocabulary,核心考点,考点十一：there be 句型,word,,,,,was,曾有(一个),,/wɒz/,practice/exam_points/words/exam_points_0149.mp3,data/vocabulary/exam_points/11_there_be.js
+vocabulary,核心考点,考点十一：there be 句型,sentence,,,,,There was a big tree here.,这里曾有一棵大树。,was,,practice/exam_points/sentences/exam_points_0150.mp3,data/vocabulary/exam_points/11_there_be.js
+vocabulary,核心考点,考点十一：there be 句型,word,,,,,were,曾有(很多),,/wɜːr/,practice/exam_points/words/exam_points_0151.mp3,data/vocabulary/exam_points/11_there_be.js
+vocabulary,核心考点,考点十一：there be 句型,sentence,,,,,There were some flowers in the garden last week.,上周花园里有一些花。,were,,practice/exam_points/sentences/exam_points_0152.mp3,data/vocabulary/exam_points/11_there_be.js
+vocabulary,核心考点,考点十二：祈使句,word,,,,,Open,打开,,/ˈəʊpən/,practice/exam_points/words/exam_points_0153.mp3,data/vocabulary/exam_points/12_imperative_sentences.js
+vocabulary,核心考点,考点十二：祈使句,sentence,,,,,"Open the door, please.",请打开门。,Open,,practice/exam_points/sentences/exam_points_0154.mp3,data/vocabulary/exam_points/12_imperative_sentences.js
+vocabulary,核心考点,考点十二：祈使句,word,,,,,run,跑,,/rʌn/,practice/exam_points/words/exam_points_0155.mp3,data/vocabulary/exam_points/12_imperative_sentences.js
+vocabulary,核心考点,考点十二：祈使句,sentence,,,,,Don't run in the corridor.,不要在走廊里跑。,run,,practice/exam_points/sentences/exam_points_0156.mp3,data/vocabulary/exam_points/12_imperative_sentences.js
+vocabulary,核心考点,考点十二：祈使句,word,,,,,Look,注意看,,/lʊk/,practice/exam_points/words/exam_points_0157.mp3,data/vocabulary/exam_points/12_imperative_sentences.js
+vocabulary,核心考点,考点十二：祈使句,sentence,,,,,Look out! There's a car coming.,小心！有车来了。,Look,,practice/exam_points/sentences/exam_points_0158.mp3,data/vocabulary/exam_points/12_imperative_sentences.js
+vocabulary,核心考点,考点十二：祈使句,word,,,,,Put,举起,,/pʊt/,practice/exam_points/words/exam_points_0159.mp3,data/vocabulary/exam_points/12_imperative_sentences.js
+vocabulary,核心考点,考点十二：祈使句,sentence,,,,,Put up your hands.,举起手来。,Put,,practice/exam_points/sentences/exam_points_0160.mp3,data/vocabulary/exam_points/12_imperative_sentences.js
+vocabulary,核心考点,考点十二：祈使句,word,,,,,be,要/保持,,/biː/,practice/exam_points/words/exam_points_0161.mp3,data/vocabulary/exam_points/12_imperative_sentences.js
+vocabulary,核心考点,考点十二：祈使句,sentence,,,,,Don't be late for class again.,不要再迟到了。,be,,practice/exam_points/sentences/exam_points_0162.mp3,data/vocabulary/exam_points/12_imperative_sentences.js
+vocabulary,核心考点,考点十三：特殊名词复数,word,,,,,people,人们,,/ˈpiːpl/,practice/exam_points/words/exam_points_0163.mp3,data/vocabulary/exam_points/13_special_plurals.js
+vocabulary,核心考点,考点十三：特殊名词复数,sentence,,,,,There are many people in the room.,房间里有很多人。,people,,practice/exam_points/sentences/exam_points_0164.mp3,data/vocabulary/exam_points/13_special_plurals.js
+vocabulary,核心考点,考点十三：特殊名词复数,word,,,,,children,孩子们,,/ˈtʃɪldrən/,practice/exam_points/words/exam_points_0165.mp3,data/vocabulary/exam_points/13_special_plurals.js
+vocabulary,核心考点,考点十三：特殊名词复数,sentence,,,,,The children are playing football.,孩子们正在踢足球。,children,,practice/exam_points/sentences/exam_points_0166.mp3,data/vocabulary/exam_points/13_special_plurals.js
+vocabulary,核心考点,考点十三：特殊名词复数,word,,,,,sheep,羊(单复同形),,/ʃiːp/,practice/exam_points/words/exam_points_0167.mp3,data/vocabulary/exam_points/13_special_plurals.js
+vocabulary,核心考点,考点十三：特殊名词复数,sentence,,,,,We saw some sheep on the farm.,我们在农场看到了一些羊。,sheep,,practice/exam_points/sentences/exam_points_0168.mp3,data/vocabulary/exam_points/13_special_plurals.js
+vocabulary,核心考点,考点十三：特殊名词复数,word,,,,,teeth,牙齿(全部),,/tiːθ/,practice/exam_points/words/exam_points_0169.mp3,data/vocabulary/exam_points/13_special_plurals.js
+vocabulary,核心考点,考点十三：特殊名词复数,sentence,,,,,How many teeth does a dog have?,一只狗有多少颗牙齿？,teeth,,practice/exam_points/sentences/exam_points_0170.mp3,data/vocabulary/exam_points/13_special_plurals.js
+vocabulary,核心考点,考点十三：特殊名词复数,word,,,,,mice,老鼠(很多只),,/maɪs/,practice/exam_points/words/exam_points_0171.mp3,data/vocabulary/exam_points/13_special_plurals.js
+vocabulary,核心考点,考点十三：特殊名词复数,sentence,,,,,The mice are afraid of the cat.,老鼠们害怕猫。,mice,,practice/exam_points/sentences/exam_points_0172.mp3,data/vocabulary/exam_points/13_special_plurals.js
+vocabulary,核心考点,考点十四：不可数名词,word,,,,,water,水,,/ˈwɔːtər/,practice/exam_points/words/exam_points_0173.mp3,data/vocabulary/exam_points/14_uncountable_nouns.js
+vocabulary,核心考点,考点十四：不可数名词,sentence,,,,,I'd like some water.,我想要些水。,water,,practice/exam_points/sentences/exam_points_0174.mp3,data/vocabulary/exam_points/14_uncountable_nouns.js
+vocabulary,核心考点,考点十四：不可数名词,word,,,,,rice,米饭,,/raɪs/,practice/exam_points/words/exam_points_0175.mp3,data/vocabulary/exam_points/14_uncountable_nouns.js
+vocabulary,核心考点,考点十四：不可数名词,sentence,,,,,She has a lot of rice for lunch.,她午饭吃了很多米饭。,rice,,practice/exam_points/sentences/exam_points_0176.mp3,data/vocabulary/exam_points/14_uncountable_nouns.js
+vocabulary,核心考点,考点十四：不可数名词,word,,,,,milk,牛奶,,/mɪlk/,practice/exam_points/words/exam_points_0177.mp3,data/vocabulary/exam_points/14_uncountable_nouns.js
+vocabulary,核心考点,考点十四：不可数名词,sentence,,,,,Can you give me a cup of milk?,你能给我一杯牛奶吗？,milk,,practice/exam_points/sentences/exam_points_0178.mp3,data/vocabulary/exam_points/14_uncountable_nouns.js
+vocabulary,核心考点,考点十四：不可数名词,word,,,,,bread,面包,,/bred/,practice/exam_points/words/exam_points_0179.mp3,data/vocabulary/exam_points/14_uncountable_nouns.js
+vocabulary,核心考点,考点十四：不可数名词,sentence,,,,,He bought some bread this morning.,他今天早上买了一些面包。,bread,,practice/exam_points/sentences/exam_points_0180.mp3,data/vocabulary/exam_points/14_uncountable_nouns.js
+vocabulary,核心考点,考点十四：不可数名词,word,,,,,juice,果汁,,/dʒuːs/,practice/exam_points/words/exam_points_0181.mp3,data/vocabulary/exam_points/14_uncountable_nouns.js
+vocabulary,核心考点,考点十四：不可数名词,sentence,,,,,There isn't much juice in the bottle.,瓶子里没有多少果汁了。,juice,,practice/exam_points/sentences/exam_points_0182.mp3,data/vocabulary/exam_points/14_uncountable_nouns.js
+vocabulary,核心考点,考点十五：too 与 either 的区别,word,,,,,too,也 (肯定句),,/tuː/,practice/exam_points/words/exam_points_0183.mp3,data/vocabulary/exam_points/15_too_either.js
+vocabulary,核心考点,考点十五：too 与 either 的区别,sentence,,,,,"He can play basketball, and I can play it too.",他会打篮球，我也会。,too,,practice/exam_points/sentences/exam_points_0184.mp3,data/vocabulary/exam_points/15_too_either.js
+vocabulary,核心考点,考点十五：too 与 either 的区别,word,,,,,either,也 (否定句),,/ˈaɪðər/,practice/exam_points/words/exam_points_0185.mp3,data/vocabulary/exam_points/15_too_either.js
+vocabulary,核心考点,考点十五：too 与 either 的区别,sentence,,,,,"She doesn't like singing, and her sister doesn't like it either.",她不喜欢唱歌，她妹妹也不喜欢。,either,,practice/exam_points/sentences/exam_points_0186.mp3,data/vocabulary/exam_points/15_too_either.js
+vocabulary,核心考点,考点十六：特殊疑问词,word,,,,,How,怎样,,/haʊ/,practice/exam_points/words/exam_points_0187.mp3,data/vocabulary/exam_points/16_wh_questions.js
+vocabulary,核心考点,考点十六：特殊疑问词,sentence,,,,,How did you go there?,你是怎么去那里的？,How,,practice/exam_points/sentences/exam_points_0188.mp3,data/vocabulary/exam_points/16_wh_questions.js
+vocabulary,核心考点,考点十六：特殊疑问词,word,,,,,How many,多少(可数),,/haʊ ˈmeni/,practice/exam_points/words/exam_points_0189.mp3,data/vocabulary/exam_points/16_wh_questions.js
+vocabulary,核心考点,考点十六：特殊疑问词,sentence,,,,,How many classrooms are there in your school?,你们学校有多少间教室？,How many,,practice/exam_points/sentences/exam_points_0190.mp3,data/vocabulary/exam_points/16_wh_questions.js
+vocabulary,核心考点,考点十六：特殊疑问词,word,,,,,Why,为什么,,/waɪ/,practice/exam_points/words/exam_points_0191.mp3,data/vocabulary/exam_points/16_wh_questions.js
+vocabulary,核心考点,考点十六：特殊疑问词,sentence,,,,,Why do you like apples?,你为什么喜欢苹果？,Why,,practice/exam_points/sentences/exam_points_0192.mp3,data/vocabulary/exam_points/16_wh_questions.js
+vocabulary,核心考点,考点十六：特殊疑问词,word,,,,,Where,哪里,,/weər/,practice/exam_points/words/exam_points_0193.mp3,data/vocabulary/exam_points/16_wh_questions.js
+vocabulary,核心考点,考点十六：特殊疑问词,sentence,,,,,Where did you go last weekend?,你上周末去哪里了？,Where,,practice/exam_points/sentences/exam_points_0194.mp3,data/vocabulary/exam_points/16_wh_questions.js
+vocabulary,核心考点,考点十六：特殊疑问词,word,,,,,When,何时,,/wen/,practice/exam_points/words/exam_points_0195.mp3,data/vocabulary/exam_points/16_wh_questions.js
+vocabulary,核心考点,考点十六：特殊疑问词,sentence,,,,,When will you go to the zoo?,你什么时候去动物园？,When,,practice/exam_points/sentences/exam_points_0196.mp3,data/vocabulary/exam_points/16_wh_questions.js
+vocabulary,核心考点,考点十六：特殊疑问词,word,,,,,Who,谁,,/huː/,practice/exam_points/words/exam_points_0197.mp3,data/vocabulary/exam_points/16_wh_questions.js
+vocabulary,核心考点,考点十六：特殊疑问词,sentence,,,,,Who is that girl?,那个女孩是谁？,Who,,practice/exam_points/sentences/exam_points_0198.mp3,data/vocabulary/exam_points/16_wh_questions.js
+vocabulary,核心考点,考点十六：特殊疑问词,word,,,,,Which,哪个,,/wɪtʃ/,practice/exam_points/words/exam_points_0199.mp3,data/vocabulary/exam_points/16_wh_questions.js
+vocabulary,核心考点,考点十六：特殊疑问词,sentence,,,,,Which book do you like best?,你最喜欢哪本书？,Which,,practice/exam_points/sentences/exam_points_0200.mp3,data/vocabulary/exam_points/16_wh_questions.js
+vocabulary,核心考点,考点十六：特殊疑问词,word,,,,,How old,多大,,/haʊ əʊld/,practice/exam_points/words/exam_points_0201.mp3,data/vocabulary/exam_points/16_wh_questions.js
+vocabulary,核心考点,考点十六：特殊疑问词,sentence,,,,,How old is your father?,你父亲多大了？,How old,,practice/exam_points/sentences/exam_points_0202.mp3,data/vocabulary/exam_points/16_wh_questions.js
+vocabulary,核心考点,考点十六：特殊疑问词,word,,,,,How much,多少(不可数),,/haʊ mʌtʃ/,practice/exam_points/words/exam_points_0203.mp3,data/vocabulary/exam_points/16_wh_questions.js
+vocabulary,核心考点,考点十六：特殊疑问词,sentence,,,,,How much juice do you want?,你想要多少果汁？,How much,,practice/exam_points/sentences/exam_points_0204.mp3,data/vocabulary/exam_points/16_wh_questions.js
+vocabulary,核心考点,考点十六：特殊疑问词,word,,,,,How heavy,多重,,/haʊ ˈhevi/,practice/exam_points/words/exam_points_0205.mp3,data/vocabulary/exam_points/16_wh_questions.js
+vocabulary,核心考点,考点十六：特殊疑问词,sentence,,,,,How heavy are you?,你有多重？,How heavy,,practice/exam_points/sentences/exam_points_0206.mp3,data/vocabulary/exam_points/16_wh_questions.js
+vocabulary,六年级下册,六年级下册 Unit 1,word,,,,,live,居住；生活,,/lɪv/,practice/textbook/grade6b/words/u1_live.mp3,data/vocabulary/textbook/grade6b/unit1.json
+vocabulary,六年级下册,六年级下册 Unit 1,sentence,,,,,Ted and his family live in Beijing.,Ted 和他的家人住在北京。,live,,practice/textbook/grade6b/sentences/u1_live.mp3,data/vocabulary/textbook/grade6b/unit1.json
+vocabulary,六年级下册,六年级下册 Unit 1,word,,,,,quite,有点；相当,,/kwaɪt/,practice/textbook/grade6b/words/u1_quite.mp3,data/vocabulary/textbook/grade6b/unit1.json
+vocabulary,六年级下册,六年级下册 Unit 1,sentence,,,,,The airport is quite busy today.,今天机场有点忙。,quite,,practice/textbook/grade6b/sentences/u1_quite.mp3,data/vocabulary/textbook/grade6b/unit1.json
+vocabulary,六年级下册,六年级下册 Unit 1,word,,,,,scarf,围巾,,/skɑːf/,practice/textbook/grade6b/words/u1_scarf.mp3,data/vocabulary/textbook/grade6b/unit1.json
+vocabulary,六年级下册,六年级下册 Unit 1,sentence,,,,,Bill wears a red scarf in winter.,Bill 在冬天戴一条红色围巾。,scarf,,practice/textbook/grade6b/sentences/u1_scarf.mp3,data/vocabulary/textbook/grade6b/unit1.json
+vocabulary,六年级下册,六年级下册 Unit 1,word,,,,,airport,机场,,/ˈeəpɔːt/,practice/textbook/grade6b/words/u1_airport.mp3,data/vocabulary/textbook/grade6b/unit1.json
+vocabulary,六年级下册,六年级下册 Unit 1,sentence,,,,,Ted and his father meet Bill at the airport.,Ted 和他的爸爸在机场接 Bill。,airport,,practice/textbook/grade6b/sentences/u1_airport.mp3,data/vocabulary/textbook/grade6b/unit1.json
+vocabulary,六年级下册,六年级下册 Unit 1,word,,,,,pupil,小学生,,/ˈpjuːpəl/,practice/textbook/grade6b/words/u1_pupil.mp3,data/vocabulary/textbook/grade6b/unit1.json
+vocabulary,六年级下册,六年级下册 Unit 1,sentence,,,,,Jenny is a pupil in Willow Primary School.,Jenny 是 Willow 小学的一名小学生。,pupil,,practice/textbook/grade6b/sentences/u1_pupil.mp3,data/vocabulary/textbook/grade6b/unit1.json
+vocabulary,六年级下册,六年级下册 Unit 1,word,,,,,arrive,到达,,/əˈraɪv/,practice/textbook/grade6b/words/u1_arrive.mp3,data/vocabulary/textbook/grade6b/unit1.json
+vocabulary,六年级下册,六年级下册 Unit 1,sentence,,,,,Bill will arrive in Beijing this afternoon.,Bill 今天下午会到达北京。,arrive,,practice/textbook/grade6b/sentences/u1_arrive.mp3,data/vocabulary/textbook/grade6b/unit1.json
+vocabulary,六年级下册,六年级下册 Unit 1,word,,,,,meet,迎接；遇见；会面,,/miːt/,practice/textbook/grade6b/words/u1_meet.mp3,data/vocabulary/textbook/grade6b/unit1.json
+vocabulary,六年级下册,六年级下册 Unit 1,sentence,,,,,"Nice to meet you, Bill.",很高兴见到你，Bill。,meet,,practice/textbook/grade6b/sentences/u1_meet.mp3,data/vocabulary/textbook/grade6b/unit1.json
+vocabulary,六年级下册,六年级下册 Unit 1,word,,,,,wardrobe,衣柜,,/ˈwɔːdrəʊb/,practice/textbook/grade6b/words/u1_wardrobe.mp3,data/vocabulary/textbook/grade6b/unit1.json
+vocabulary,六年级下册,六年级下册 Unit 1,sentence,,,,,Please put your coat in the wardrobe.,请把你的外套放进衣柜里。,wardrobe,,practice/textbook/grade6b/sentences/u1_wardrobe.mp3,data/vocabulary/textbook/grade6b/unit1.json
+vocabulary,六年级下册,六年级下册 Unit 2,word,,,,,show ... around,带领……参观,,/ʃəʊ əˈraʊnd/,practice/textbook/grade6b/words/u2_show-around.mp3,data/vocabulary/textbook/grade6b/unit2.json
+vocabulary,六年级下册,六年级下册 Unit 2,sentence,,,,,Ted is showing Bill around his school.,Ted 正在带 Bill 参观他的学校。,show ... around,,practice/textbook/grade6b/sentences/u2_show-around.mp3,data/vocabulary/textbook/grade6b/unit2.json
+vocabulary,六年级下册,六年级下册 Unit 2,word,,,,,Queen's Park,女王公园,,/kwiːnz pɑːk/,practice/textbook/grade6b/words/u2_queens-park.mp3,data/vocabulary/textbook/grade6b/unit2.json
+vocabulary,六年级下册,六年级下册 Unit 2,sentence,,,,,Queen's Park is near the art gallery.,女王公园在艺术馆附近。,Queen's Park,,practice/textbook/grade6b/sentences/u2_queens-park.mp3,data/vocabulary/textbook/grade6b/unit2.json
+vocabulary,六年级下册,六年级下册 Unit 2,word,,,,,art gallery,画廊；艺术馆,,/ɑːt ˈɡæləri/,practice/textbook/grade6b/words/u2_art-gallery.mp3,data/vocabulary/textbook/grade6b/unit2.json
+vocabulary,六年级下册,六年级下册 Unit 2,sentence,,,,,They saw many paintings in the art gallery.,他们在艺术馆里看到了很多画。,art gallery,,practice/textbook/grade6b/sentences/u2_art-gallery.mp3,data/vocabulary/textbook/grade6b/unit2.json
+vocabulary,六年级下册,六年级下册 Unit 2,word,,,,,public library,公共图书馆,,/ˈpʌblɪk ˈlaɪbrəri/,practice/textbook/grade6b/words/u2_public-library.mp3,data/vocabulary/textbook/grade6b/unit2.json
+vocabulary,六年级下册,六年级下册 Unit 2,sentence,,,,,The public library is next to the school.,公共图书馆在学校旁边。,public library,,practice/textbook/grade6b/sentences/u2_public-library.mp3,data/vocabulary/textbook/grade6b/unit2.json
+vocabulary,六年级下册,六年级下册 Unit 2,word,,,,,downtown,闹市区；市中心,,/ˌdaʊnˈtaʊn/,practice/textbook/grade6b/words/u2_downtown.mp3,data/vocabulary/textbook/grade6b/unit2.json
+vocabulary,六年级下册,六年级下册 Unit 2,sentence,,,,,My school is in downtown Toronto.,我的学校在多伦多市中心。,downtown,,practice/textbook/grade6b/sentences/u2_downtown.mp3,data/vocabulary/textbook/grade6b/unit2.json
+vocabulary,六年级下册,六年级下册 Unit 2,word,,,,,Lake Ontario,安大略湖,,/leɪk ɒnˈteəriəʊ/,practice/textbook/grade6b/words/u2_lake-ontario.mp3,data/vocabulary/textbook/grade6b/unit2.json
+vocabulary,六年级下册,六年级下册 Unit 2,sentence,,,,,Lake Ontario is very beautiful in summer.,安大略湖在夏天很美。,Lake Ontario,,practice/textbook/grade6b/sentences/u2_lake-ontario.mp3,data/vocabulary/textbook/grade6b/unit2.json
+vocabulary,六年级下册,六年级下册 Unit 2,word,,,,,stadium,（露天）体育场,,/ˈsteɪdiəm/,practice/textbook/grade6b/words/u2_stadium.mp3,data/vocabulary/textbook/grade6b/unit2.json
+vocabulary,六年级下册,六年级下册 Unit 2,sentence,,,,,We play football in the stadium after class.,我们课后在体育场踢足球。,stadium,,practice/textbook/grade6b/sentences/u2_stadium.mp3,data/vocabulary/textbook/grade6b/unit2.json
+vocabulary,六年级下册,六年级下册 Unit 3,word,,,,,volunteer,志愿者,,/ˌvɒlənˈtɪə/,practice/textbook/grade6b/words/u3_volunteer.mp3,data/vocabulary/textbook/grade6b/unit3.json
+vocabulary,六年级下册,六年级下册 Unit 3,sentence,,,,,Ted often does volunteer work in his community.,Ted 经常在社区做志愿服务。,volunteer,,practice/textbook/grade6b/sentences/u3_volunteer.mp3,data/vocabulary/textbook/grade6b/unit3.json
+vocabulary,六年级下册,六年级下册 Unit 3,word,,,,,sandwich,三明治,,/ˈsænwɪdʒ/,practice/textbook/grade6b/words/u3_sandwich.mp3,data/vocabulary/textbook/grade6b/unit3.json
+vocabulary,六年级下册,六年级下册 Unit 3,sentence,,,,,I want a sandwich for breakfast.,我早餐想吃一个三明治。,sandwich,,practice/textbook/grade6b/sentences/u3_sandwich.mp3,data/vocabulary/textbook/grade6b/unit3.json
+vocabulary,六年级下册,六年级下册 Unit 3,word,,,,,top,上边；上面,,/tɒp/,practice/textbook/grade6b/words/u3_top.mp3,data/vocabulary/textbook/grade6b/unit3.json
+vocabulary,六年级下册,六年级下册 Unit 3,sentence,,,,,Put the fruit on top of the table.,把水果放在桌子上面。,top,,practice/textbook/grade6b/sentences/u3_top.mp3,data/vocabulary/textbook/grade6b/unit3.json
+vocabulary,六年级下册,六年级下册 Unit 3,word,,,,,habit,习惯,,/ˈhæbɪt/,practice/textbook/grade6b/words/u3_habit.mp3,data/vocabulary/textbook/grade6b/unit3.json
+vocabulary,六年级下册,六年级下册 Unit 3,sentence,,,,,Brushing your teeth every day is a good habit.,每天刷牙是个好习惯。,habit,,practice/textbook/grade6b/sentences/u3_habit.mp3,data/vocabulary/textbook/grade6b/unit3.json
+vocabulary,六年级下册,六年级下册 Unit 3,word,,,,,idea,主意；想法；意见,,/aɪˈdɪə/,practice/textbook/grade6b/words/u3_idea.mp3,data/vocabulary/textbook/grade6b/unit3.json
+vocabulary,六年级下册,六年级下册 Unit 3,sentence,,,,,That's a great idea for keeping healthy.,那是一个保持健康的好主意。,idea,,practice/textbook/grade6b/sentences/u3_idea.mp3,data/vocabulary/textbook/grade6b/unit3.json
+vocabulary,六年级下册,六年级下册 Unit 3,word,,,,,less,更少,,/les/,practice/textbook/grade6b/words/u3_less.mp3,data/vocabulary/textbook/grade6b/unit3.json
+vocabulary,六年级下册,六年级下册 Unit 3,sentence,,,,,We should eat less candy and less ice-cream.,我们应该少吃糖果和冰淇淋。,less,,practice/textbook/grade6b/sentences/u3_less.mp3,data/vocabulary/textbook/grade6b/unit3.json
+vocabulary,六年级下册,六年级下册 Unit 3,word,,,,,at least,至少,,/æt liːst/,practice/textbook/grade6b/words/u3_at-least.mp3,data/vocabulary/textbook/grade6b/unit3.json
+vocabulary,六年级下册,六年级下册 Unit 3,sentence,,,,,We should exercise at least one hour a day.,我们每天至少要锻炼一小时。,at least,,practice/textbook/grade6b/sentences/u3_at-least.mp3,data/vocabulary/textbook/grade6b/unit3.json
+vocabulary,六年级下册,六年级下册 Unit 4,word,,,,,talk about,谈论,,/tɔːk əˈbaʊt/,practice/textbook/grade6b/words/u4_talk-about.mp3,data/vocabulary/textbook/grade6b/unit4.json
+vocabulary,六年级下册,六年级下册 Unit 4,sentence,,,,,Bill and Ted are talking about their weekend plans.,Bill 和 Ted 正在谈论他们的周末计划。,talk about,,practice/textbook/grade6b/sentences/u4_talk-about.mp3,data/vocabulary/textbook/grade6b/unit4.json
+vocabulary,六年级下册,六年级下册 Unit 4,word,,,,,hockey,曲棍球；冰上曲棍球,,/ˈhɒki/,practice/textbook/grade6b/words/u4_hockey.mp3,data/vocabulary/textbook/grade6b/unit4.json
+vocabulary,六年级下册,六年级下册 Unit 4,sentence,,,,,Ted is good at hockey.,Ted 很擅长曲棍球。,hockey,,practice/textbook/grade6b/sentences/u4_hockey.mp3,data/vocabulary/textbook/grade6b/unit4.json
+vocabulary,六年级下册,六年级下册 Unit 4,word,,,,,together,一起,,/təˈɡeðə/,practice/textbook/grade6b/words/u4_together.mp3,data/vocabulary/textbook/grade6b/unit4.json
+vocabulary,六年级下册,六年级下册 Unit 4,sentence,,,,,They often do chores together at home.,他们经常在家一起做家务。,together,,practice/textbook/grade6b/sentences/u4_together.mp3,data/vocabulary/textbook/grade6b/unit4.json
+vocabulary,六年级下册,六年级下册 Unit 4,word,,,,,special,特殊；特别,,/ˈspeʃəl/,practice/textbook/grade6b/words/u4_special.mp3,data/vocabulary/textbook/grade6b/unit4.json
+vocabulary,六年级下册,六年级下册 Unit 4,sentence,,,,,It was a special weekend for Sherry.,对 Sherry 来说那是一个特别的周末。,special,,practice/textbook/grade6b/sentences/u4_special.mp3,data/vocabulary/textbook/grade6b/unit4.json
+vocabulary,六年级下册,六年级下册 Unit 4,word,,,,,beaver,海（河）狸,,/ˈbiːvə/,practice/textbook/grade6b/words/u4_beaver.mp3,data/vocabulary/textbook/grade6b/unit4.json
+vocabulary,六年级下册,六年级下册 Unit 4,sentence,,,,,We saw a beaver in the nature show.,我们在自然节目里看到了海狸。,beaver,,practice/textbook/grade6b/sentences/u4_beaver.mp3,data/vocabulary/textbook/grade6b/unit4.json
+vocabulary,六年级下册,六年级下册 Unit 4,word,,,,,raccoon,浣熊,,/rəˈkuːn/,practice/textbook/grade6b/words/u4_raccoon.mp3,data/vocabulary/textbook/grade6b/unit4.json
+vocabulary,六年级下册,六年级下册 Unit 4,sentence,,,,,The raccoon is looking for food in the forest.,那只浣熊正在森林里找食物。,raccoon,,practice/textbook/grade6b/sentences/u4_raccoon.mp3,data/vocabulary/textbook/grade6b/unit4.json
+vocabulary,六年级下册,六年级下册 Unit 4,word,,,,,moose,北美麋；驼鹿,,/muːs/,practice/textbook/grade6b/words/u4_moose.mp3,data/vocabulary/textbook/grade6b/unit4.json
+vocabulary,六年级下册,六年级下册 Unit 4,sentence,,,,,A moose is a very big animal.,驼鹿是一种非常大的动物。,moose,,practice/textbook/grade6b/sentences/u4_moose.mp3,data/vocabulary/textbook/grade6b/unit4.json
+vocabulary,六年级下册,六年级下册 Unit 5,word,,,,,countryside,农村；乡下,,/ˈkʌntrisaɪd/,practice/textbook/grade6b/words/u5_countryside.mp3,data/vocabulary/textbook/grade6b/unit5.json
+vocabulary,六年级下册,六年级下册 Unit 5,sentence,,,,,We often visit the countryside in autumn.,我们经常在秋天去乡下。,countryside,,practice/textbook/grade6b/sentences/u5_countryside.mp3,data/vocabulary/textbook/grade6b/unit5.json
+vocabulary,六年级下册,六年级下册 Unit 5,word,,,,,Thanksgiving,感恩节,,/ˌθæŋksˈɡɪvɪŋ/,practice/textbook/grade6b/words/u5_thanksgiving.mp3,data/vocabulary/textbook/grade6b/unit5.json
+vocabulary,六年级下册,六年级下册 Unit 5,sentence,,,,,Families get together on Thanksgiving.,感恩节时家人会团聚。,Thanksgiving,,practice/textbook/grade6b/sentences/u5_thanksgiving.mp3,data/vocabulary/textbook/grade6b/unit5.json
+vocabulary,六年级下册,六年级下册 Unit 5,word,,,,,roast turkey,烤火鸡,,/rəʊst ˈtɜːki/,practice/textbook/grade6b/words/u5_roast-turkey.mp3,data/vocabulary/textbook/grade6b/unit5.json
+vocabulary,六年级下册,六年级下册 Unit 5,sentence,,,,,People often eat roast turkey on Thanksgiving.,人们在感恩节常吃烤火鸡。,roast turkey,,practice/textbook/grade6b/sentences/u5_roast-turkey.mp3,data/vocabulary/textbook/grade6b/unit5.json
+vocabulary,六年级下册,六年级下册 Unit 5,word,,,,,squirrel,松鼠,,/ˈskwɪrəl/,practice/textbook/grade6b/words/u5_squirrel.mp3,data/vocabulary/textbook/grade6b/unit5.json
+vocabulary,六年级下册,六年级下册 Unit 5,sentence,,,,,The squirrel can jump between trees.,松鼠可以在树之间跳来跳去。,squirrel,,practice/textbook/grade6b/sentences/u5_squirrel.mp3,data/vocabulary/textbook/grade6b/unit5.json
+vocabulary,六年级下册,六年级下册 Unit 5,word,,,,,swan,天鹅,,/swɒn/,practice/textbook/grade6b/words/u5_swan.mp3,data/vocabulary/textbook/grade6b/unit5.json
+vocabulary,六年级下册,六年级下册 Unit 5,sentence,,,,,A swan is swimming on the lake.,一只天鹅正在湖里游泳。,swan,,practice/textbook/grade6b/sentences/u5_swan.mp3,data/vocabulary/textbook/grade6b/unit5.json
+vocabulary,六年级下册,六年级下册 Unit 5,word,,,,,wild goose,大雁,,/waɪld ɡuːs/,practice/textbook/grade6b/words/u5_wild-goose.mp3,data/vocabulary/textbook/grade6b/unit5.json
+vocabulary,六年级下册,六年级下册 Unit 5,sentence,,,,,Wild geese fly south in winter.,大雁在冬天飞向南方。,wild goose,,practice/textbook/grade6b/sentences/u5_wild-goose.mp3,data/vocabulary/textbook/grade6b/unit5.json
+vocabulary,六年级下册,六年级下册 Unit 5,word,,,,,frog,青蛙,,/frɒɡ/,practice/textbook/grade6b/words/u5_frog.mp3,data/vocabulary/textbook/grade6b/unit5.json
+vocabulary,六年级下册,六年级下册 Unit 5,sentence,,,,,The frog is green and can jump well.,青蛙是绿色的，而且很会跳。,frog,,practice/textbook/grade6b/sentences/u5_frog.mp3,data/vocabulary/textbook/grade6b/unit5.json
+vocabulary,六年级下册,六年级下册 Unit 6,word,,,,,English-Chinese dictionary,英汉词典,,/ˌɪŋɡlɪʃ tʃaɪˈniːz ˈdɪkʃənəri/,practice/textbook/grade6b/words/u6_english-chinese-dictionary.mp3,data/vocabulary/textbook/grade6b/unit6.json
+vocabulary,六年级下册,六年级下册 Unit 6,sentence,,,,,I bought an English-Chinese dictionary in Beijing.,我在北京买了一本英汉词典。,English-Chinese dictionary,,practice/textbook/grade6b/sentences/u6_english-chinese-dictionary.mp3,data/vocabulary/textbook/grade6b/unit6.json
+vocabulary,六年级下册,六年级下册 Unit 6,word,,,,,shopping centre,购物中心,,/ˈʃɒpɪŋ ˈsentə/,practice/textbook/grade6b/words/u6_shopping-centre.mp3,data/vocabulary/textbook/grade6b/unit6.json
+vocabulary,六年级下册,六年级下册 Unit 6,sentence,,,,,Ted is shopping in a big shopping centre.,Ted 正在一个大型购物中心购物。,shopping centre,,practice/textbook/grade6b/sentences/u6_shopping-centre.mp3,data/vocabulary/textbook/grade6b/unit6.json
+vocabulary,六年级下册,六年级下册 Unit 6,word,,,,,shopping mall,大型综合商业中心,,/ˈʃɒpɪŋ mɔːl/,practice/textbook/grade6b/words/u6_shopping-mall.mp3,data/vocabulary/textbook/grade6b/unit6.json
+vocabulary,六年级下册,六年级下册 Unit 6,sentence,,,,,There is a new shopping mall near my home.,我家附近有一个新的大型商业中心。,shopping mall,,practice/textbook/grade6b/sentences/u6_shopping-mall.mp3,data/vocabulary/textbook/grade6b/unit6.json
+vocabulary,六年级下册,六年级下册 Unit 6,word,,,,,amazing,惊人的；神奇的,,/əˈmeɪzɪŋ/,practice/textbook/grade6b/words/u6_amazing.mp3,data/vocabulary/textbook/grade6b/unit6.json
+vocabulary,六年级下册,六年级下册 Unit 6,sentence,,,,,The Terracotta Army is amazing.,兵马俑非常令人惊叹。,amazing,,practice/textbook/grade6b/sentences/u6_amazing.mp3,data/vocabulary/textbook/grade6b/unit6.json
+vocabulary,六年级下册,六年级下册 Unit 6,word,,,,,hot pot,火锅,,/hɒt pɒt/,practice/textbook/grade6b/words/u6_hot-pot.mp3,data/vocabulary/textbook/grade6b/unit6.json
+vocabulary,六年级下册,六年级下册 Unit 6,sentence,,,,,Sichuan is famous for hot pot.,四川以火锅闻名。,hot pot,,practice/textbook/grade6b/sentences/u6_hot-pot.mp3,data/vocabulary/textbook/grade6b/unit6.json
+dialogue,六年级下册,Unit 1 Lesson 2 B环节,line,1,A,A,male,What does Ted's mother do?,Ted 的妈妈是做什么工作的？,,,practice/dialogues/grade6b/grade6b_unit1_lesson2_b_line01.mp3,data/dialogues/textbook/grade6b/unit1.json
+dialogue,六年级下册,Unit 1 Lesson 2 B环节,line,2,B,B,female,She's a nurse.,她是一名护士。,,,practice/dialogues/grade6b/grade6b_unit1_lesson2_b_line02.mp3,data/dialogues/textbook/grade6b/unit1.json
+dialogue,六年级下册,Unit 1 Lesson 2 B环节,line,3,A,A,male,What does Ted's father do?,Ted 的爸爸是做什么工作的？,,,practice/dialogues/grade6b/grade6b_unit1_lesson2_b_line03.mp3,data/dialogues/textbook/grade6b/unit1.json
+dialogue,六年级下册,Unit 1 Lesson 2 B环节,line,4,B,B,female,He's a doctor.,他是一名医生。,,,practice/dialogues/grade6b/grade6b_unit1_lesson2_b_line04.mp3,data/dialogues/textbook/grade6b/unit1.json
+dialogue,六年级下册,Unit 1 Lesson 2 B环节,line,5,A,A,male,What does Bill's mother do?,Bill 的妈妈是做什么工作的？,,,practice/dialogues/grade6b/grade6b_unit1_lesson2_b_line05.mp3,data/dialogues/textbook/grade6b/unit1.json
+dialogue,六年级下册,Unit 1 Lesson 2 B环节,line,6,B,B,female,She's a teacher.,她是一名老师。,,,practice/dialogues/grade6b/grade6b_unit1_lesson2_b_line06.mp3,data/dialogues/textbook/grade6b/unit1.json
+dialogue,六年级下册,Unit 1 Lesson 2 B环节,line,7,A,A,male,What does Bill's father do?,Bill 的爸爸是做什么工作的？,,,practice/dialogues/grade6b/grade6b_unit1_lesson2_b_line07.mp3,data/dialogues/textbook/grade6b/unit1.json
+dialogue,六年级下册,Unit 1 Lesson 2 B环节,line,8,B,B,female,He's a pilot.,他是一名飞行员。,,,practice/dialogues/grade6b/grade6b_unit1_lesson2_b_line08.mp3,data/dialogues/textbook/grade6b/unit1.json
+dialogue,六年级下册,Unit 1 Lesson 2 B环节,line,9,A,A,male,What are Tina's hobbies?,Tina 的爱好是什么？,,,practice/dialogues/grade6b/grade6b_unit1_lesson2_b_line09.mp3,data/dialogues/textbook/grade6b/unit1.json
+dialogue,六年级下册,Unit 1 Lesson 2 B环节,line,10,B,B,female,"She likes singing, dancing and drawing.",她喜欢唱歌、跳舞和画画。,,,practice/dialogues/grade6b/grade6b_unit1_lesson2_b_line10.mp3,data/dialogues/textbook/grade6b/unit1.json
+dialogue,六年级下册,Unit 1 Lesson 2 B环节,line,11,A,A,male,What does your mother do?,你妈妈是做什么工作的？,,,practice/dialogues/grade6b/grade6b_unit1_lesson2_b_line11.mp3,data/dialogues/textbook/grade6b/unit1.json
+dialogue,六年级下册,Unit 1 Lesson 2 B环节,line,12,B,B,female,She's a doctor.,她是一名医生。,,,practice/dialogues/grade6b/grade6b_unit1_lesson2_b_line12.mp3,data/dialogues/textbook/grade6b/unit1.json
+dialogue,六年级下册,Unit 1 Lesson 2 B环节,line,13,A,A,male,What does your father do?,你爸爸是做什么工作的？,,,practice/dialogues/grade6b/grade6b_unit1_lesson2_b_line13.mp3,data/dialogues/textbook/grade6b/unit1.json
+dialogue,六年级下册,Unit 1 Lesson 2 B环节,line,14,B,B,female,He's an engineer.,他是一名工程师。,,,practice/dialogues/grade6b/grade6b_unit1_lesson2_b_line14.mp3,data/dialogues/textbook/grade6b/unit1.json
+dialogue,六年级下册,Unit 1 Lesson 2 C课文,line,1,A,Bill,male,"Ted, this is a nice photo. Is this your uncle's family?",Ted，这是一张很棒的照片。这是你叔叔一家吗？,,,practice/dialogues/grade6b/grade6b_unit1_lesson2_c_line01.mp3,data/dialogues/textbook/grade6b/unit1.json
+dialogue,六年级下册,Unit 1 Lesson 2 C课文,line,2,B,Ted,male,Yes. That is my uncle Bob and aunt Lisa. My uncle is a famous artist.,是的。那是我的叔叔 Bob 和婶婶 Lisa。我的叔叔是一位有名的画家。,,,practice/dialogues/grade6b/grade6b_unit1_lesson2_c_line02.mp3,data/dialogues/textbook/grade6b/unit1.json
+dialogue,六年级下册,Unit 1 Lesson 2 C课文,line,3,B,Ted,male,He is very funny. My aunt is a doctor in a hospital. She is very kind and friendly.,他很风趣。我的婶婶是一家医院的医生。她非常善良、友好。,,,practice/dialogues/grade6b/grade6b_unit1_lesson2_c_line03.mp3,data/dialogues/textbook/grade6b/unit1.json
+dialogue,六年级下册,Unit 1 Lesson 2 C课文,line,4,A,Bill,male,Who is that girl? She is very pretty.,那个女孩是谁？她很漂亮。,,,practice/dialogues/grade6b/grade6b_unit1_lesson2_c_line04.mp3,data/dialogues/textbook/grade6b/unit1.json
+dialogue,六年级下册,Unit 1 Lesson 2 C课文,line,5,B,Ted,male,"That's Jenny, my cousin. She is ten years old.",那是 Jenny，我的表妹。她十岁了。,,,practice/dialogues/grade6b/grade6b_unit1_lesson2_c_line05.mp3,data/dialogues/textbook/grade6b/unit1.json
+dialogue,六年级下册,Unit 1 Lesson 2 C课文,line,6,B,Ted,male,"She's good at singing, dancing and drawing.",她擅长唱歌、跳舞和画画。,,,practice/dialogues/grade6b/grade6b_unit1_lesson2_c_line06.mp3,data/dialogues/textbook/grade6b/unit1.json
+dialogue,六年级下册,Unit 1 Lesson 2 C课文,line,7,A,Bill,male,Who are the people in this photo?,这张照片里的这些人是谁？,,,practice/dialogues/grade6b/grade6b_unit1_lesson2_c_line07.mp3,data/dialogues/textbook/grade6b/unit1.json
+dialogue,六年级下册,Unit 1 Lesson 2 C课文,line,8,B,Ted,male,"They are my grandparents. My grandpa is an artist, too.",他们是我的祖父母。我的爷爷也是一位画家。,,,practice/dialogues/grade6b/grade6b_unit1_lesson2_c_line08.mp3,data/dialogues/textbook/grade6b/unit1.json
+dialogue,六年级下册,Unit 1 Lesson 2 C课文,line,9,B,Ted,male,He draws pictures for children's books.,他给儿童读物画插图。,,,practice/dialogues/grade6b/grade6b_unit1_lesson2_c_line09.mp3,data/dialogues/textbook/grade6b/unit1.json
+dialogue,六年级下册,Unit 1 Lesson 2 C课文,line,10,B,Ted,male,My grandma is a writer. She writes books for children.,我的奶奶是一位作家。她给孩子们写书。,,,practice/dialogues/grade6b/grade6b_unit1_lesson2_c_line10.mp3,data/dialogues/textbook/grade6b/unit1.json
+dialogue,六年级下册,Unit 1 Lesson 2 C课文,line,11,B,Ted,male,I love my grandparents very much.,我非常爱我的祖父母。,,,practice/dialogues/grade6b/grade6b_unit1_lesson2_c_line11.mp3,data/dialogues/textbook/grade6b/unit1.json
+dialogue,六年级下册,Unit 1 Lesson 3 B环节,line,1,A,A,male,Where did Bill go to school in Beijing?,Bill 在北京上的什么学校？,,,practice/dialogues/grade6b/grade6b_unit1_lesson3_b_line01.mp3,data/dialogues/textbook/grade6b/unit1.json
+dialogue,六年级下册,Unit 1 Lesson 3 B环节,line,2,B,B,female,He went to Star Primary School.,他上的是 Star Primary School。,,,practice/dialogues/grade6b/grade6b_unit1_lesson3_b_line02.mp3,data/dialogues/textbook/grade6b/unit1.json
+dialogue,六年级下册,Unit 1 Lesson 3 B环节,line,3,A,A,male,How many pupils were there in his class in Beijing?,他在北京班里有多少名学生？,,,practice/dialogues/grade6b/grade6b_unit1_lesson3_b_line03.mp3,data/dialogues/textbook/grade6b/unit1.json
+dialogue,六年级下册,Unit 1 Lesson 3 B环节,line,4,B,B,female,There were forty pupils in his class.,他班里有四十名学生。,,,practice/dialogues/grade6b/grade6b_unit1_lesson3_b_line04.mp3,data/dialogues/textbook/grade6b/unit1.json
+dialogue,六年级下册,Unit 1 Lesson 3 B环节,line,5,A,A,male,Where does Jenny go to school in Canada?,Jenny 在加拿大上的什么学校？,,,practice/dialogues/grade6b/grade6b_unit1_lesson3_b_line05.mp3,data/dialogues/textbook/grade6b/unit1.json
+dialogue,六年级下册,Unit 1 Lesson 3 B环节,line,6,B,B,female,She goes to Willow Primary School.,她上的是 Willow Primary School。,,,practice/dialogues/grade6b/grade6b_unit1_lesson3_b_line06.mp3,data/dialogues/textbook/grade6b/unit1.json
+dialogue,六年级下册,Unit 1 Lesson 3 B环节,line,7,A,A,male,How many pupils are there in her class?,她的班里有多少名学生？,,,practice/dialogues/grade6b/grade6b_unit1_lesson3_b_line07.mp3,data/dialogues/textbook/grade6b/unit1.json
+dialogue,六年级下册,Unit 1 Lesson 3 B环节,line,8,B,B,female,There are only twenty pupils in her class.,她的班里只有二十名学生。,,,practice/dialogues/grade6b/grade6b_unit1_lesson3_b_line08.mp3,data/dialogues/textbook/grade6b/unit1.json
+dialogue,六年级下册,Unit 1 Lesson 3 B环节,line,9,A,A,male,When were you born?,你是什么时候出生的？,,,practice/dialogues/grade6b/grade6b_unit1_lesson3_b_line09.mp3,data/dialogues/textbook/grade6b/unit1.json
+dialogue,六年级下册,Unit 1 Lesson 3 B环节,line,10,B,B,female,"I was born on October 15, 2013.",我出生于 2013 年 10 月 15 日。,,,practice/dialogues/grade6b/grade6b_unit1_lesson3_b_line10.mp3,data/dialogues/textbook/grade6b/unit1.json
+dialogue,六年级下册,Unit 1 Project Time A环节,line,1,A,A,male,When was Larry born?,Larry 是什么时候出生的？,,,practice/dialogues/grade6b/grade6b_unit1_project_time_a_line01.mp3,data/dialogues/textbook/grade6b/unit1.json
+dialogue,六年级下册,Unit 1 Project Time A环节,line,2,B,B,female,"He was born on August 12, 2004.",他出生于 2004 年 8 月 12 日。,,,practice/dialogues/grade6b/grade6b_unit1_project_time_a_line02.mp3,data/dialogues/textbook/grade6b/unit1.json
+dialogue,六年级下册,Unit 1 Project Time A环节,line,3,A,A,male,Where does he go to school?,他在哪里上学？,,,practice/dialogues/grade6b/grade6b_unit1_project_time_a_line03.mp3,data/dialogues/textbook/grade6b/unit1.json
+dialogue,六年级下册,Unit 1 Project Time A环节,line,4,B,B,female,He goes to Park School.,他上 Park School。,,,practice/dialogues/grade6b/grade6b_unit1_project_time_a_line04.mp3,data/dialogues/textbook/grade6b/unit1.json
+dialogue,六年级下册,Unit 1 Project Time A环节,line,5,A,A,male,Does he have a pet?,他有宠物吗？,,,practice/dialogues/grade6b/grade6b_unit1_project_time_a_line05.mp3,data/dialogues/textbook/grade6b/unit1.json
+dialogue,六年级下册,Unit 1 Project Time A环节,line,6,B,B,female,Yes. He has a pet cat. Her name is Kitty.,有。他有一只宠物猫。它的名字叫 Kitty。,,,practice/dialogues/grade6b/grade6b_unit1_project_time_a_line06.mp3,data/dialogues/textbook/grade6b/unit1.json
+dialogue,六年级下册,Unit 1 Project Time A环节,line,7,A,A,male,What do his parents do?,他的父母是做什么工作的？,,,practice/dialogues/grade6b/grade6b_unit1_project_time_a_line07.mp3,data/dialogues/textbook/grade6b/unit1.json
+dialogue,六年级下册,Unit 1 Project Time A环节,line,8,B,B,female,"His father is a policeman, and his mother is a teacher.",他的爸爸是警察，妈妈是老师。,,,practice/dialogues/grade6b/grade6b_unit1_project_time_a_line08.mp3,data/dialogues/textbook/grade6b/unit1.json
+dialogue,六年级下册,Unit 1 Project Time A环节,line,9,A,A,male,What is his favourite season?,他最喜欢的季节是什么？,,,practice/dialogues/grade6b/grade6b_unit1_project_time_a_line09.mp3,data/dialogues/textbook/grade6b/unit1.json
+dialogue,六年级下册,Unit 1 Project Time A环节,line,10,B,B,female,His favourite season is summer.,他最喜欢夏天。,,,practice/dialogues/grade6b/grade6b_unit1_project_time_a_line10.mp3,data/dialogues/textbook/grade6b/unit1.json
+dialogue,六年级下册,Unit 1 Project Time A环节,line,11,A,A,male,What is his home like?,他的家是什么样的？,,,practice/dialogues/grade6b/grade6b_unit1_project_time_a_line11.mp3,data/dialogues/textbook/grade6b/unit1.json
+dialogue,六年级下册,Unit 1 Project Time A环节,line,12,B,B,female,There is a living room and two bedrooms in his home.,他家里有一个客厅和两间卧室。,,,practice/dialogues/grade6b/grade6b_unit1_project_time_a_line12.mp3,data/dialogues/textbook/grade6b/unit1.json
+dialogue,六年级下册,Unit 1 Project Time A环节,line,13,A,A,male,What did he do this spring?,这个春天他做了什么？,,,practice/dialogues/grade6b/grade6b_unit1_project_time_a_line13.mp3,data/dialogues/textbook/grade6b/unit1.json
+dialogue,六年级下册,Unit 1 Project Time A环节,line,14,B,B,female,He won a prize for playing the violin.,他因为拉小提琴获了奖。,,,practice/dialogues/grade6b/grade6b_unit1_project_time_a_line14.mp3,data/dialogues/textbook/grade6b/unit1.json
+dialogue,六年级下册,Unit 1 Project Time A环节,line,15,A,A,male,What does he want to be when he grows up?,他长大后想做什么？,,,practice/dialogues/grade6b/grade6b_unit1_project_time_a_line15.mp3,data/dialogues/textbook/grade6b/unit1.json
+dialogue,六年级下册,Unit 1 Project Time A环节,line,16,B,B,female,He wants to be a doctor.,他想成为一名医生。,,,practice/dialogues/grade6b/grade6b_unit1_project_time_a_line16.mp3,data/dialogues/textbook/grade6b/unit1.json
+dialogue,六年级下册,Unit 1 Project Time C环节,line,1,A,A,male,Why is spring your favourite season?,为什么春天是你最喜欢的季节？,,,practice/dialogues/grade6b/grade6b_unit1_project_time_c_line01.mp3,data/dialogues/textbook/grade6b/unit1.json
+dialogue,六年级下册,Unit 1 Project Time C环节,line,2,B,B,female,Because I can fly a kite in spring.,因为春天我可以放风筝。,,,practice/dialogues/grade6b/grade6b_unit1_project_time_c_line02.mp3,data/dialogues/textbook/grade6b/unit1.json
+dialogue,六年级下册,Unit 1 Project Time C环节,line,3,A,A,male,When were you born?,你是什么时候出生的？,,,practice/dialogues/grade6b/grade6b_unit1_project_time_c_line03.mp3,data/dialogues/textbook/grade6b/unit1.json
+dialogue,六年级下册,Unit 1 Project Time C环节,line,4,B,B,female,"I was born on May 1, 2013.",我出生于 2013 年 5 月 1 日。,,,practice/dialogues/grade6b/grade6b_unit1_project_time_c_line04.mp3,data/dialogues/textbook/grade6b/unit1.json
+dialogue,六年级下册,Unit 1 Project Time C环节,line,5,A,A,male,Where do you go to school?,你在哪里上学？,,,practice/dialogues/grade6b/grade6b_unit1_project_time_c_line05.mp3,data/dialogues/textbook/grade6b/unit1.json
+dialogue,六年级下册,Unit 1 Project Time C环节,line,6,B,B,female,I go to Park School.,我上 Park School。,,,practice/dialogues/grade6b/grade6b_unit1_project_time_c_line06.mp3,data/dialogues/textbook/grade6b/unit1.json
+dialogue,六年级下册,Unit 1 Project Time C环节,line,7,A,A,male,What class are you in?,你在几班？,,,practice/dialogues/grade6b/grade6b_unit1_project_time_c_line07.mp3,data/dialogues/textbook/grade6b/unit1.json
+dialogue,六年级下册,Unit 1 Project Time C环节,line,8,B,B,female,"I am in Class Two, Grade Six.",我在六年级二班。,,,practice/dialogues/grade6b/grade6b_unit1_project_time_c_line08.mp3,data/dialogues/textbook/grade6b/unit1.json
+dialogue,六年级下册,Unit 1 Project Time C环节,line,9,A,A,male,What does your mother do?,你妈妈是做什么工作的？,,,practice/dialogues/grade6b/grade6b_unit1_project_time_c_line09.mp3,data/dialogues/textbook/grade6b/unit1.json
+dialogue,六年级下册,Unit 1 Project Time C环节,line,10,B,B,female,She is a nurse.,她是一名护士。,,,practice/dialogues/grade6b/grade6b_unit1_project_time_c_line10.mp3,data/dialogues/textbook/grade6b/unit1.json
+dialogue,六年级下册,Unit 1 Project Time C环节,line,11,A,A,male,What do you want to be when you grow up?,你长大后想成为什么？,,,practice/dialogues/grade6b/grade6b_unit1_project_time_c_line11.mp3,data/dialogues/textbook/grade6b/unit1.json
+dialogue,六年级下册,Unit 1 Project Time C环节,line,12,B,B,female,I want to be a doctor.,我想成为一名医生。,,,practice/dialogues/grade6b/grade6b_unit1_project_time_c_line12.mp3,data/dialogues/textbook/grade6b/unit1.json
+dialogue,六年级下册,Unit 1 Project Time C环节,line,13,A,A,male,How many people are there in your family?,你家里有几口人？,,,practice/dialogues/grade6b/grade6b_unit1_project_time_c_line13.mp3,data/dialogues/textbook/grade6b/unit1.json
+dialogue,六年级下册,Unit 1 Project Time C环节,line,14,B,B,female,There are four people in my family.,我家里有四口人。,,,practice/dialogues/grade6b/grade6b_unit1_project_time_c_line14.mp3,data/dialogues/textbook/grade6b/unit1.json
+dialogue,六年级下册,Unit 2 Lesson 2 B环节,line,1,A,A,male,Where are Bill and Ted?,Bill 和 Ted 在哪里？,,,practice/dialogues/grade6b/grade6b_unit2_lesson2_b_line01.mp3,data/dialogues/textbook/grade6b/unit2.json
+dialogue,六年级下册,Unit 2 Lesson 2 B环节,line,2,B,B,female,They're in Willow Primary School.,他们在 Willow 小学。,,,practice/dialogues/grade6b/grade6b_unit2_lesson2_b_line02.mp3,data/dialogues/textbook/grade6b/unit2.json
+dialogue,六年级下册,Unit 2 Lesson 2 B环节,line,3,A,A,male,What are they doing?,他们在做什么？,,,practice/dialogues/grade6b/grade6b_unit2_lesson2_b_line03.mp3,data/dialogues/textbook/grade6b/unit2.json
+dialogue,六年级下册,Unit 2 Lesson 2 B环节,line,4,B,B,female,Ted is showing Bill around the school.,Ted 正在带 Bill 参观学校。,,,practice/dialogues/grade6b/grade6b_unit2_lesson2_b_line04.mp3,data/dialogues/textbook/grade6b/unit2.json
+dialogue,六年级下册,Unit 2 Lesson 2 B环节,line,5,A,A,male,Where is the music room in their school?,他们学校的音乐教室在哪里？,,,practice/dialogues/grade6b/grade6b_unit2_lesson2_b_line05.mp3,data/dialogues/textbook/grade6b/unit2.json
+dialogue,六年级下册,Unit 2 Lesson 2 B环节,line,6,B,B,female,The music room is on the second floor.,音乐教室在二楼。,,,practice/dialogues/grade6b/grade6b_unit2_lesson2_b_line06.mp3,data/dialogues/textbook/grade6b/unit2.json
+dialogue,六年级下册,Unit 2 Lesson 2 B环节,line,7,A,A,male,Where is the library?,图书馆在哪里？,,,practice/dialogues/grade6b/grade6b_unit2_lesson2_b_line07.mp3,data/dialogues/textbook/grade6b/unit2.json
+dialogue,六年级下册,Unit 2 Lesson 2 B环节,line,8,B,B,female,The library is near the reading room.,图书馆在阅览室附近。,,,practice/dialogues/grade6b/grade6b_unit2_lesson2_b_line08.mp3,data/dialogues/textbook/grade6b/unit2.json
+dialogue,六年级下册,Unit 2 Lesson 2 B环节,line,9,A,A,male,What other rooms do they have in the school?,学校里还有哪些教室？,,,practice/dialogues/grade6b/grade6b_unit2_lesson2_b_line09.mp3,data/dialogues/textbook/grade6b/unit2.json
+dialogue,六年级下册,Unit 2 Lesson 2 B环节,line,10,B,B,female,"They have an art room, a science lab and a computer room.",他们有美术教室、科学实验室和电脑教室。,,,practice/dialogues/grade6b/grade6b_unit2_lesson2_b_line10.mp3,data/dialogues/textbook/grade6b/unit2.json
+dialogue,六年级下册,Unit 2 Lesson 3 B环节,line,1,A,A,male,What does Miss Jackson look like?,Miss Jackson 长什么样？,,,practice/dialogues/grade6b/grade6b_unit2_lesson3_b_line01.mp3,data/dialogues/textbook/grade6b/unit2.json
+dialogue,六年级下册,Unit 2 Lesson 3 B环节,line,2,B,B,female,She has curly black hair. She wears glasses.,她有黑色卷发，还戴着眼镜。,,,practice/dialogues/grade6b/grade6b_unit2_lesson3_b_line02.mp3,data/dialogues/textbook/grade6b/unit2.json
+dialogue,六年级下册,Unit 2 Lesson 3 B环节,line,3,A,A,male,What does Tony look like?,Tony 长什么样？,,,practice/dialogues/grade6b/grade6b_unit2_lesson3_b_line03.mp3,data/dialogues/textbook/grade6b/unit2.json
+dialogue,六年级下册,Unit 2 Lesson 3 B环节,line,4,B,B,female,He is short but handsome.,他个子不高，但很帅。,,,practice/dialogues/grade6b/grade6b_unit2_lesson3_b_line04.mp3,data/dialogues/textbook/grade6b/unit2.json
+dialogue,六年级下册,Unit 2 Lesson 3 B环节,line,5,A,A,male,What does Sherry look like?,Sherry 长什么样？,,,practice/dialogues/grade6b/grade6b_unit2_lesson3_b_line05.mp3,data/dialogues/textbook/grade6b/unit2.json
+dialogue,六年级下册,Unit 2 Lesson 3 B环节,line,6,B,B,female,She is very tall and active.,她很高，也很活跃。,,,practice/dialogues/grade6b/grade6b_unit2_lesson3_b_line06.mp3,data/dialogues/textbook/grade6b/unit2.json
+dialogue,六年级下册,Unit 2 Lesson 3 B环节,line,7,A,A,male,Who is your favourite teacher?,你最喜欢的老师是谁？,,,practice/dialogues/grade6b/grade6b_unit2_lesson3_b_line07.mp3,data/dialogues/textbook/grade6b/unit2.json
+dialogue,六年级下册,Unit 2 Lesson 3 B环节,line,8,B,B,female,My favourite teacher is Miss Jackson.,我最喜欢的老师是 Miss Jackson。,,,practice/dialogues/grade6b/grade6b_unit2_lesson3_b_line08.mp3,data/dialogues/textbook/grade6b/unit2.json
+dialogue,六年级下册,Unit 2 Lesson 3 B环节,line,9,A,A,male,What does your best friend look like?,你最好的朋友长什么样？,,,practice/dialogues/grade6b/grade6b_unit2_lesson3_b_line09.mp3,data/dialogues/textbook/grade6b/unit2.json
+dialogue,六年级下册,Unit 2 Lesson 3 B环节,line,10,B,B,female,He is friendly and helpful.,他很友好，也很乐于助人。,,,practice/dialogues/grade6b/grade6b_unit2_lesson3_b_line10.mp3,data/dialogues/textbook/grade6b/unit2.json
+dialogue,六年级下册,Unit 2 Lesson 3 C课文,line,1,A,Mom,female,"Bill, how was your first day at Willow Primary School?",Bill，你在 Willow 小学的第一天怎么样？,,,practice/dialogues/grade6b/grade6b_unit2_lesson3_c_line01.mp3,data/dialogues/textbook/grade6b/unit2.json
+dialogue,六年级下册,Unit 2 Lesson 3 C课文,line,2,B,Bill,male,It was great. Ted showed me around the school.,很棒。Ted 带我参观了学校。,,,practice/dialogues/grade6b/grade6b_unit2_lesson3_c_line02.mp3,data/dialogues/textbook/grade6b/unit2.json
+dialogue,六年级下册,Unit 2 Lesson 3 C课文,line,3,A,Mom,female,What is Tony like?,Tony 是什么样的人？,,,practice/dialogues/grade6b/grade6b_unit2_lesson3_c_line03.mp3,data/dialogues/textbook/grade6b/unit2.json
+dialogue,六年级下册,Unit 2 Lesson 3 C课文,line,4,B,Bill,male,Tony is short but handsome. He likes playing football and he is helpful.,Tony 个子不高但很帅。他喜欢踢足球，也很乐于助人。,,,practice/dialogues/grade6b/grade6b_unit2_lesson3_c_line04.mp3,data/dialogues/textbook/grade6b/unit2.json
+dialogue,六年级下册,Unit 2 Lesson 3 C课文,line,5,A,Mom,female,What is Miss Jackson like?,Miss Jackson 是什么样的？,,,practice/dialogues/grade6b/grade6b_unit2_lesson3_c_line05.mp3,data/dialogues/textbook/grade6b/unit2.json
+dialogue,六年级下册,Unit 2 Lesson 3 C课文,line,6,B,Bill,male,She is young and pretty. She has curly black hair and wears glasses.,她年轻漂亮，有黑色卷发，还戴眼镜。,,,practice/dialogues/grade6b/grade6b_unit2_lesson3_c_line06.mp3,data/dialogues/textbook/grade6b/unit2.json
+dialogue,六年级下册,Unit 2 Lesson 3 C课文,line,7,A,Mom,female,What is Sherry like?,Sherry 是什么样的？,,,practice/dialogues/grade6b/grade6b_unit2_lesson3_c_line07.mp3,data/dialogues/textbook/grade6b/unit2.json
+dialogue,六年级下册,Unit 2 Lesson 3 C课文,line,8,B,Bill,male,She is very tall and active. She plays basketball very well.,她很高，也很活跃，篮球打得很好。,,,practice/dialogues/grade6b/grade6b_unit2_lesson3_c_line08.mp3,data/dialogues/textbook/grade6b/unit2.json
+dialogue,六年级下册,Unit 2 Lesson 3 C课文,line,9,A,Mom,female,Anything else about Sherry?,关于 Sherry 还有别的吗？,,,practice/dialogues/grade6b/grade6b_unit2_lesson3_c_line09.mp3,data/dialogues/textbook/grade6b/unit2.json
+dialogue,六年级下册,Unit 2 Lesson 3 C课文,line,10,B,Bill,male,She reads science books on the bus. I think she is very hardworking.,她会在公交车上看科学书。我觉得她很勤奋。,,,practice/dialogues/grade6b/grade6b_unit2_lesson3_c_line10.mp3,data/dialogues/textbook/grade6b/unit2.json
+dialogue,六年级下册,Unit 2 Project Time A环节,line,1,A,A,male,Where is Ted's desk?,Ted 的书桌在哪里？,,,practice/dialogues/grade6b/grade6b_unit2_project_time_a_line01.mp3,data/dialogues/textbook/grade6b/unit2.json
+dialogue,六年级下册,Unit 2 Project Time A环节,line,2,B,B,female,It's under the window.,它在窗户下面。,,,practice/dialogues/grade6b/grade6b_unit2_project_time_a_line02.mp3,data/dialogues/textbook/grade6b/unit2.json
+dialogue,六年级下册,Unit 2 Project Time A环节,line,3,A,A,male,Where is the bed?,床在哪里？,,,practice/dialogues/grade6b/grade6b_unit2_project_time_a_line03.mp3,data/dialogues/textbook/grade6b/unit2.json
+dialogue,六年级下册,Unit 2 Project Time A环节,line,4,B,B,female,It's on the right side of the room.,它在房间右侧。,,,practice/dialogues/grade6b/grade6b_unit2_project_time_a_line04.mp3,data/dialogues/textbook/grade6b/unit2.json
+dialogue,六年级下册,Unit 2 Project Time A环节,line,5,A,A,male,Where is the bookshelf?,书架在哪里？,,,practice/dialogues/grade6b/grade6b_unit2_project_time_a_line05.mp3,data/dialogues/textbook/grade6b/unit2.json
+dialogue,六年级下册,Unit 2 Project Time A环节,line,6,B,B,female,It's on the left side of the room.,它在房间左侧。,,,practice/dialogues/grade6b/grade6b_unit2_project_time_a_line06.mp3,data/dialogues/textbook/grade6b/unit2.json
+dialogue,六年级下册,Unit 2 Project Time A环节,line,7,A,A,male,Where is the wardrobe?,衣柜在哪里？,,,practice/dialogues/grade6b/grade6b_unit2_project_time_a_line07.mp3,data/dialogues/textbook/grade6b/unit2.json
+dialogue,六年级下册,Unit 2 Project Time A环节,line,8,B,B,female,It's near the door.,它在门附近。,,,practice/dialogues/grade6b/grade6b_unit2_project_time_a_line08.mp3,data/dialogues/textbook/grade6b/unit2.json
+dialogue,六年级下册,Unit 2 Project Time A环节,line,9,A,A,male,Where is the chair?,椅子在哪里？,,,practice/dialogues/grade6b/grade6b_unit2_project_time_a_line09.mp3,data/dialogues/textbook/grade6b/unit2.json
+dialogue,六年级下册,Unit 2 Project Time A环节,line,10,B,B,female,It's in front of the desk.,它在书桌前面。,,,practice/dialogues/grade6b/grade6b_unit2_project_time_a_line10.mp3,data/dialogues/textbook/grade6b/unit2.json
+dialogue,六年级下册,Unit 2 Project Time A环节,line,11,A,A,male,Where is the light?,台灯在哪里？,,,practice/dialogues/grade6b/grade6b_unit2_project_time_a_line11.mp3,data/dialogues/textbook/grade6b/unit2.json
+dialogue,六年级下册,Unit 2 Project Time A环节,line,12,B,B,female,It's on the desk.,它在书桌上。,,,practice/dialogues/grade6b/grade6b_unit2_project_time_a_line12.mp3,data/dialogues/textbook/grade6b/unit2.json
+dialogue,六年级下册,Unit 2 Project Time C环节,line,1,A,A,male,This is my living room.,这是我的客厅。,,,practice/dialogues/grade6b/grade6b_unit2_project_time_c_line01.mp3,data/dialogues/textbook/grade6b/unit2.json
+dialogue,六年级下册,Unit 2 Project Time C环节,line,2,B,B,female,It's nice.,真不错。,,,practice/dialogues/grade6b/grade6b_unit2_project_time_c_line02.mp3,data/dialogues/textbook/grade6b/unit2.json
+dialogue,六年级下册,Unit 2 Project Time C环节,line,3,A,A,male,What's under the window?,窗户下面是什么？,,,practice/dialogues/grade6b/grade6b_unit2_project_time_c_line03.mp3,data/dialogues/textbook/grade6b/unit2.json
+dialogue,六年级下册,Unit 2 Project Time C环节,line,4,B,B,female,It's a sofa.,是一张沙发。,,,practice/dialogues/grade6b/grade6b_unit2_project_time_c_line04.mp3,data/dialogues/textbook/grade6b/unit2.json
+dialogue,六年级下册,Unit 2 Project Time C环节,line,5,A,A,male,Where is the TV?,电视在哪里？,,,practice/dialogues/grade6b/grade6b_unit2_project_time_c_line05.mp3,data/dialogues/textbook/grade6b/unit2.json
+dialogue,六年级下册,Unit 2 Project Time C环节,line,6,B,B,female,It's on the wall.,它在墙上。,,,practice/dialogues/grade6b/grade6b_unit2_project_time_c_line06.mp3,data/dialogues/textbook/grade6b/unit2.json
+dialogue,六年级下册,Unit 2 Project Time C环节,line,7,A,A,male,Where are the armchairs?,扶手椅在哪里？,,,practice/dialogues/grade6b/grade6b_unit2_project_time_c_line07.mp3,data/dialogues/textbook/grade6b/unit2.json
+dialogue,六年级下册,Unit 2 Project Time C环节,line,8,B,B,female,They are near the sofa.,它们在沙发附近。,,,practice/dialogues/grade6b/grade6b_unit2_project_time_c_line08.mp3,data/dialogues/textbook/grade6b/unit2.json
+dialogue,六年级下册,Unit 2 Project Time C环节,line,9,A,A,male,What is your room like?,你的房间怎么样？,,,practice/dialogues/grade6b/grade6b_unit2_project_time_c_line09.mp3,data/dialogues/textbook/grade6b/unit2.json
+dialogue,六年级下册,Unit 2 Project Time C环节,line,10,B,B,female,My room is clean and bright.,我的房间干净又明亮。,,,practice/dialogues/grade6b/grade6b_unit2_project_time_c_line10.mp3,data/dialogues/textbook/grade6b/unit2.json
+dialogue,六年级下册,Unit 2 Project Time C环节,line,11,A,A,male,Can you show me around your room?,你能带我参观一下你的房间吗？,,,practice/dialogues/grade6b/grade6b_unit2_project_time_c_line11.mp3,data/dialogues/textbook/grade6b/unit2.json
+dialogue,六年级下册,Unit 2 Project Time C环节,line,12,B,B,female,Sure. Welcome to my room.,当然可以。欢迎来我的房间。,,,practice/dialogues/grade6b/grade6b_unit2_project_time_c_line12.mp3,data/dialogues/textbook/grade6b/unit2.json
+dialogue,六年级下册,Unit 3 Lesson 1 C课文,line,1,A,Ted,male,"Bill, what do you do on weekends in China?",Bill，你在中国周末做什么？,,,practice/dialogues/grade6b/grade6b_unit3_lesson1_c_line01.mp3,data/dialogues/textbook/grade6b/unit3.json
+dialogue,六年级下册,Unit 3 Lesson 1 C课文,line,2,B,Bill,male,"On Saturday mornings, I always go to my maths club.",周六上午，我总是去数学俱乐部。,,,practice/dialogues/grade6b/grade6b_unit3_lesson1_c_line02.mp3,data/dialogues/textbook/grade6b/unit3.json
+dialogue,六年级下册,Unit 3 Lesson 1 C课文,line,3,B,Bill,male,"On Saturday afternoons, I often stay at home and do my homework.",周六下午，我经常待在家里做作业。,,,practice/dialogues/grade6b/grade6b_unit3_lesson1_c_line03.mp3,data/dialogues/textbook/grade6b/unit3.json
+dialogue,六年级下册,Unit 3 Lesson 1 C课文,line,4,B,Bill,male,Sometimes I go shopping or go to the cinema with my mum.,有时候我会和妈妈去购物或看电影。,,,practice/dialogues/grade6b/grade6b_unit3_lesson1_c_line04.mp3,data/dialogues/textbook/grade6b/unit3.json
+dialogue,六年级下册,Unit 3 Lesson 1 C课文,line,5,A,Ted,male,What about Sunday?,那星期天呢？,,,practice/dialogues/grade6b/grade6b_unit3_lesson1_c_line05.mp3,data/dialogues/textbook/grade6b/unit3.json
+dialogue,六年级下册,Unit 3 Lesson 1 C课文,line,6,B,Bill,male,"On Sunday mornings, I always do my homework and then watch TV or play computer games.",周日上午，我总是先做作业，然后看电视或玩电脑游戏。,,,practice/dialogues/grade6b/grade6b_unit3_lesson1_c_line06.mp3,data/dialogues/textbook/grade6b/unit3.json
+dialogue,六年级下册,Unit 3 Lesson 1 C课文,line,7,B,Bill,male,Sometimes I help my mum do the dishes.,有时候我会帮妈妈洗碗。,,,practice/dialogues/grade6b/grade6b_unit3_lesson1_c_line07.mp3,data/dialogues/textbook/grade6b/unit3.json
+dialogue,六年级下册,Unit 3 Lesson 1 C课文,line,8,B,Bill,male,"On Sunday afternoons, I always play sports.",周日下午，我总是做运动。,,,practice/dialogues/grade6b/grade6b_unit3_lesson1_c_line08.mp3,data/dialogues/textbook/grade6b/unit3.json
+dialogue,六年级下册,Unit 3 Lesson 1 C课文,line,9,B,Bill,male,I often play ping-pong or basketball. Sometimes I go swimming.,我经常打乒乓球或篮球，有时去游泳。,,,practice/dialogues/grade6b/grade6b_unit3_lesson1_c_line09.mp3,data/dialogues/textbook/grade6b/unit3.json
+dialogue,六年级下册,Unit 3 Lesson 1 C课文,line,10,B,Bill,male,I never do homework on Sunday nights.,周日晚上我从不做作业。,,,practice/dialogues/grade6b/grade6b_unit3_lesson1_c_line10.mp3,data/dialogues/textbook/grade6b/unit3.json
+dialogue,六年级下册,Unit 3 Lesson 1 C课文,line,11,A,Ted,male,"Wow, you're so busy on weekends!",哇，你周末真忙！,,,practice/dialogues/grade6b/grade6b_unit3_lesson1_c_line11.mp3,data/dialogues/textbook/grade6b/unit3.json
+dialogue,六年级下册,Unit 3 Lesson 1 C课文,line,12,B,Bill,male,"Yes, I never have enough time. What do you do on weekends?",是的，我总觉得时间不够。你周末做什么？,,,practice/dialogues/grade6b/grade6b_unit3_lesson1_c_line12.mp3,data/dialogues/textbook/grade6b/unit3.json
+dialogue,六年级下册,Unit 3 Lesson 1 C课文,line,13,A,Ted,male,"I don't have much homework, but I often do some volunteer work in my community.",我周末作业不多，但我经常在社区做志愿服务。,,,practice/dialogues/grade6b/grade6b_unit3_lesson1_c_line13.mp3,data/dialogues/textbook/grade6b/unit3.json
+dialogue,六年级下册,Unit 3 Lesson 1 C课文,line,14,B,Bill,male,That's great.,那真好。,,,practice/dialogues/grade6b/grade6b_unit3_lesson1_c_line14.mp3,data/dialogues/textbook/grade6b/unit3.json
+dialogue,六年级下册,Unit 3 Lesson 2 B环节,line,1,A,A,male,What does Ted want for breakfast?,Ted 早餐想吃什么？,,,practice/dialogues/grade6b/grade6b_unit3_lesson2_b_line01.mp3,data/dialogues/textbook/grade6b/unit3.json
+dialogue,六年级下册,Unit 3 Lesson 2 B环节,line,2,B,B,female,"He wants bread, milk and bananas.",他想要面包、牛奶和香蕉。,,,practice/dialogues/grade6b/grade6b_unit3_lesson2_b_line02.mp3,data/dialogues/textbook/grade6b/unit3.json
+dialogue,六年级下册,Unit 3 Lesson 2 B环节,line,3,A,A,male,What does Bill want for breakfast?,Bill 早餐想吃什么？,,,practice/dialogues/grade6b/grade6b_unit3_lesson2_b_line03.mp3,data/dialogues/textbook/grade6b/unit3.json
+dialogue,六年级下册,Unit 3 Lesson 2 B环节,line,4,B,B,female,"He wants eggs, meat and a cake.",他想要鸡蛋、肉和一个蛋糕。,,,practice/dialogues/grade6b/grade6b_unit3_lesson2_b_line04.mp3,data/dialogues/textbook/grade6b/unit3.json
+dialogue,六年级下册,Unit 3 Lesson 2 B环节,line,5,A,A,male,What do you have for breakfast?,你早餐吃什么？,,,practice/dialogues/grade6b/grade6b_unit3_lesson2_b_line05.mp3,data/dialogues/textbook/grade6b/unit3.json
+dialogue,六年级下册,Unit 3 Lesson 2 B环节,line,6,B,B,female,"I often have milk, eggs and bread.",我经常喝牛奶，吃鸡蛋和面包。,,,practice/dialogues/grade6b/grade6b_unit3_lesson2_b_line06.mp3,data/dialogues/textbook/grade6b/unit3.json
+dialogue,六年级下册,Unit 3 Lesson 2 B环节,line,7,A,A,male,"Do you like eggs, meat and juice?",你喜欢鸡蛋、肉和果汁吗？,,,practice/dialogues/grade6b/grade6b_unit3_lesson2_b_line07.mp3,data/dialogues/textbook/grade6b/unit3.json
+dialogue,六年级下册,Unit 3 Lesson 2 B环节,line,8,B,B,female,"Yes, I do. But I like fruit more.",是的，我喜欢。但我更喜欢水果。,,,practice/dialogues/grade6b/grade6b_unit3_lesson2_b_line08.mp3,data/dialogues/textbook/grade6b/unit3.json
+dialogue,六年级下册,Unit 3 Lesson 2 B环节,line,9,A,A,male,What's your favourite food?,你最喜欢的食物是什么？,,,practice/dialogues/grade6b/grade6b_unit3_lesson2_b_line09.mp3,data/dialogues/textbook/grade6b/unit3.json
+dialogue,六年级下册,Unit 3 Lesson 2 B环节,line,10,B,B,female,My favourite food is sandwiches.,我最喜欢的食物是三明治。,,,practice/dialogues/grade6b/grade6b_unit3_lesson2_b_line10.mp3,data/dialogues/textbook/grade6b/unit3.json
+dialogue,六年级下册,Unit 3 Lesson 3 B环节,line,1,A,A,male,What's wrong with the girl?,这个女孩怎么了？,,,practice/dialogues/grade6b/grade6b_unit3_lesson3_b_line01.mp3,data/dialogues/textbook/grade6b/unit3.json
+dialogue,六年级下册,Unit 3 Lesson 3 B环节,line,2,B,B,female,She has a bad cold.,她得了重感冒。,,,practice/dialogues/grade6b/grade6b_unit3_lesson3_b_line02.mp3,data/dialogues/textbook/grade6b/unit3.json
+dialogue,六年级下册,Unit 3 Lesson 3 B环节,line,3,A,A,male,Oh! That's too bad. She should drink a lot of water.,噢，太糟了。她应该多喝水。,,,practice/dialogues/grade6b/grade6b_unit3_lesson3_b_line03.mp3,data/dialogues/textbook/grade6b/unit3.json
+dialogue,六年级下册,Unit 3 Lesson 3 B环节,line,4,B,B,female,Yes! She should also see a doctor.,是的！她还应该去看医生。,,,practice/dialogues/grade6b/grade6b_unit3_lesson3_b_line04.mp3,data/dialogues/textbook/grade6b/unit3.json
+dialogue,六年级下册,Unit 3 Lesson 3 B环节,line,5,A,A,male,Should she eat too much candy?,她应该吃很多糖吗？,,,practice/dialogues/grade6b/grade6b_unit3_lesson3_b_line05.mp3,data/dialogues/textbook/grade6b/unit3.json
+dialogue,六年级下册,Unit 3 Lesson 3 B环节,line,6,B,B,female,"No, she shouldn't eat too much candy.",不，她不应该吃太多糖果。,,,practice/dialogues/grade6b/grade6b_unit3_lesson3_b_line06.mp3,data/dialogues/textbook/grade6b/unit3.json
+dialogue,六年级下册,Unit 3 Lesson 3 B环节,line,7,A,A,male,Should she eat more fruit and vegetables?,她应该多吃水果和蔬菜吗？,,,practice/dialogues/grade6b/grade6b_unit3_lesson3_b_line07.mp3,data/dialogues/textbook/grade6b/unit3.json
+dialogue,六年级下册,Unit 3 Lesson 3 B环节,line,8,B,B,female,"Yes, she should eat fruit and vegetables every day.",是的，她应该每天吃水果和蔬菜。,,,practice/dialogues/grade6b/grade6b_unit3_lesson3_b_line08.mp3,data/dialogues/textbook/grade6b/unit3.json
+dialogue,六年级下册,Unit 3 Lesson 3 C课文,line,1,A,Teacher,male,"Hello, kids. Today we're going to talk about healthy habits. What should we do to keep healthy?",孩子们好。今天我们来谈谈健康习惯。我们该怎么做才能保持健康？,,,practice/dialogues/grade6b/grade6b_unit3_lesson3_c_line01.mp3,data/dialogues/textbook/grade6b/unit3.json
+dialogue,六年级下册,Unit 3 Lesson 3 C课文,line,2,B,Students,female,"We shouldn't eat hamburgers, sandwiches and ice-cream every day.",我们不应该每天都吃汉堡、三明治和冰淇淋。,,,practice/dialogues/grade6b/grade6b_unit3_lesson3_c_line02.mp3,data/dialogues/textbook/grade6b/unit3.json
+dialogue,六年级下册,Unit 3 Lesson 3 C课文,line,3,B,Students,female,"We should eat more fruit and vegetables, and less meat and candy.",我们应该多吃水果和蔬菜，少吃肉和糖果。,,,practice/dialogues/grade6b/grade6b_unit3_lesson3_c_line03.mp3,data/dialogues/textbook/grade6b/unit3.json
+dialogue,六年级下册,Unit 3 Lesson 3 C课文,line,4,B,Students,female,We should keep clean: wash our hands before eating and brush our teeth twice a day.,我们要保持清洁：饭前洗手，每天刷牙两次。,,,practice/dialogues/grade6b/grade6b_unit3_lesson3_c_line04.mp3,data/dialogues/textbook/grade6b/unit3.json
+dialogue,六年级下册,Unit 3 Lesson 3 C课文,line,5,B,Students,female,"We should exercise often, at least one hour a day.",我们应该经常锻炼，每天至少一小时。,,,practice/dialogues/grade6b/grade6b_unit3_lesson3_c_line05.mp3,data/dialogues/textbook/grade6b/unit3.json
+dialogue,六年级下册,Unit 3 Lesson 3 C课文,line,6,B,Students,female,We shouldn't watch too much TV or play computer games for too long.,我们不应看太多电视，也不应长时间玩电脑游戏。,,,practice/dialogues/grade6b/grade6b_unit3_lesson3_c_line06.mp3,data/dialogues/textbook/grade6b/unit3.json
+dialogue,六年级下册,Unit 3 Lesson 3 C课文,line,7,B,Students,female,We should get enough sleep and be happy every day.,我们应该有充足睡眠，并且每天保持快乐。,,,practice/dialogues/grade6b/grade6b_unit3_lesson3_c_line07.mp3,data/dialogues/textbook/grade6b/unit3.json
+dialogue,六年级下册,Unit 3 Lesson 3 C课文,line,8,A,Teacher,male,Great ideas! We should always be healthy and happy.,好主意！我们要一直健康、快乐。,,,practice/dialogues/grade6b/grade6b_unit3_lesson3_c_line08.mp3,data/dialogues/textbook/grade6b/unit3.json
+dialogue,六年级下册,Unit 3 Project Time A环节,line,1,A,A,male,Here's my list for keeping healthy.,这是我的健康清单。,,,practice/dialogues/grade6b/grade6b_unit3_project_time_a_line01.mp3,data/dialogues/textbook/grade6b/unit3.json
+dialogue,六年级下册,Unit 3 Project Time A环节,line,2,B,B,female,Drink a lot of water.,多喝水。,,,practice/dialogues/grade6b/grade6b_unit3_project_time_a_line02.mp3,data/dialogues/textbook/grade6b/unit3.json
+dialogue,六年级下册,Unit 3 Project Time A环节,line,3,A,A,male,Do not eat too much junk food.,不要吃太多垃圾食品。,,,practice/dialogues/grade6b/grade6b_unit3_project_time_a_line03.mp3,data/dialogues/textbook/grade6b/unit3.json
+dialogue,六年级下册,Unit 3 Project Time A环节,line,4,B,B,female,Eat fruit and vegetables often.,经常吃水果和蔬菜。,,,practice/dialogues/grade6b/grade6b_unit3_project_time_a_line04.mp3,data/dialogues/textbook/grade6b/unit3.json
+dialogue,六年级下册,Unit 3 Project Time A环节,line,5,A,A,male,Get enough sleep.,保证充足睡眠。,,,practice/dialogues/grade6b/grade6b_unit3_project_time_a_line05.mp3,data/dialogues/textbook/grade6b/unit3.json
+dialogue,六年级下册,Unit 3 Project Time A环节,line,6,B,B,female,Brush your teeth every day.,每天刷牙。,,,practice/dialogues/grade6b/grade6b_unit3_project_time_a_line06.mp3,data/dialogues/textbook/grade6b/unit3.json
+dialogue,六年级下册,Unit 3 Project Time A环节,line,7,A,A,male,Exercise often.,经常锻炼。,,,practice/dialogues/grade6b/grade6b_unit3_project_time_a_line07.mp3,data/dialogues/textbook/grade6b/unit3.json
+dialogue,六年级下册,Unit 3 Project Time A环节,line,8,B,B,female,We should exercise every day.,我们应该每天锻炼。,,,practice/dialogues/grade6b/grade6b_unit3_project_time_a_line08.mp3,data/dialogues/textbook/grade6b/unit3.json
+dialogue,六年级下册,Unit 3 Project Time A环节,line,9,A,A,male,We should get enough sleep.,我们应该有充足睡眠。,,,practice/dialogues/grade6b/grade6b_unit3_project_time_a_line09.mp3,data/dialogues/textbook/grade6b/unit3.json
+dialogue,六年级下册,Unit 3 Project Time A环节,line,10,B,B,female,We should brush our teeth every day.,我们应该每天刷牙。,,,practice/dialogues/grade6b/grade6b_unit3_project_time_a_line10.mp3,data/dialogues/textbook/grade6b/unit3.json
+dialogue,六年级下册,Unit 3 Project Time A环节,line,11,A,A,male,"Yes, twice a day.",是的，一天两次。,,,practice/dialogues/grade6b/grade6b_unit3_project_time_a_line11.mp3,data/dialogues/textbook/grade6b/unit3.json
+dialogue,六年级下册,Unit 4 Lesson 2 B环节,line,1,A,A,male,What does Ted usually do for fun on weekends?,Ted 周末通常做什么娱乐活动？,,,practice/dialogues/grade6b/grade6b_unit4_lesson2_b_line01.mp3,data/dialogues/textbook/grade6b/unit4.json
+dialogue,六年级下册,Unit 4 Lesson 2 B环节,line,2,B,B,female,He often watches nature shows and reads books.,他经常看自然节目和读书。,,,practice/dialogues/grade6b/grade6b_unit4_lesson2_b_line02.mp3,data/dialogues/textbook/grade6b/unit4.json
+dialogue,六年级下册,Unit 4 Lesson 2 B环节,line,3,A,A,male,What are Bill and Ted going to do tomorrow?,Bill 和 Ted 明天打算做什么？,,,practice/dialogues/grade6b/grade6b_unit4_lesson2_b_line03.mp3,data/dialogues/textbook/grade6b/unit4.json
+dialogue,六年级下册,Unit 4 Lesson 2 B环节,line,4,B,B,female,They are going to go swimming together.,他们打算一起去游泳。,,,practice/dialogues/grade6b/grade6b_unit4_lesson2_b_line04.mp3,data/dialogues/textbook/grade6b/unit4.json
+dialogue,六年级下册,Unit 4 Lesson 2 B环节,line,5,A,A,male,What chores does Ted do on weekends?,Ted 周末做哪些家务？,,,practice/dialogues/grade6b/grade6b_unit4_lesson2_b_line05.mp3,data/dialogues/textbook/grade6b/unit4.json
+dialogue,六年级下册,Unit 4 Lesson 2 B环节,line,6,B,B,female,He often does the dishes and makes his bed.,他经常洗碗和整理床铺。,,,practice/dialogues/grade6b/grade6b_unit4_lesson2_b_line06.mp3,data/dialogues/textbook/grade6b/unit4.json
+dialogue,六年级下册,Unit 4 Lesson 2 B环节,line,7,A,A,male,What do you do for fun?,你平时做什么娱乐活动？,,,practice/dialogues/grade6b/grade6b_unit4_lesson2_b_line07.mp3,data/dialogues/textbook/grade6b/unit4.json
+dialogue,六年级下册,Unit 4 Lesson 2 B环节,line,8,B,B,female,I often read books.,我经常读书。,,,practice/dialogues/grade6b/grade6b_unit4_lesson2_b_line08.mp3,data/dialogues/textbook/grade6b/unit4.json
+dialogue,六年级下册,Unit 4 Lesson 2 B环节,line,9,A,A,male,What chores do you do at home?,你在家做什么家务？,,,practice/dialogues/grade6b/grade6b_unit4_lesson2_b_line09.mp3,data/dialogues/textbook/grade6b/unit4.json
+dialogue,六年级下册,Unit 4 Lesson 2 B环节,line,10,B,B,female,I clean my room and wash the dishes.,我会打扫房间和洗碗。,,,practice/dialogues/grade6b/grade6b_unit4_lesson2_b_line10.mp3,data/dialogues/textbook/grade6b/unit4.json
+dialogue,六年级下册,Unit 4 Lesson 2 B环节,line,11,A,A,male,What are you going to do this weekend?,你这个周末打算做什么？,,,practice/dialogues/grade6b/grade6b_unit4_lesson2_b_line11.mp3,data/dialogues/textbook/grade6b/unit4.json
+dialogue,六年级下册,Unit 4 Lesson 2 B环节,line,12,B,B,female,I'm going to visit a park with my family.,我打算和家人去公园。,,,practice/dialogues/grade6b/grade6b_unit4_lesson2_b_line12.mp3,data/dialogues/textbook/grade6b/unit4.json
+dialogue,六年级下册,Unit 4 Lesson 3 B环节,line,1,A,A,male,How was Tony's weekend?,Tony 的周末怎么样？,,,practice/dialogues/grade6b/grade6b_unit4_lesson3_b_line01.mp3,data/dialogues/textbook/grade6b/unit4.json
+dialogue,六年级下册,Unit 4 Lesson 3 B环节,line,2,B,B,female,It was great. He went to a park and had a barbecue.,很棒。他去了公园并且烧烤了。,,,practice/dialogues/grade6b/grade6b_unit4_lesson3_b_line02.mp3,data/dialogues/textbook/grade6b/unit4.json
+dialogue,六年级下册,Unit 4 Lesson 3 B环节,line,3,A,A,male,How was Sherry's weekend?,Sherry 的周末怎么样？,,,practice/dialogues/grade6b/grade6b_unit4_lesson3_b_line03.mp3,data/dialogues/textbook/grade6b/unit4.json
+dialogue,六年级下册,Unit 4 Lesson 3 B环节,line,4,B,B,female,It was special. She had a birthday party with her friends.,很特别。她和朋友们开了生日派对。,,,practice/dialogues/grade6b/grade6b_unit4_lesson3_b_line04.mp3,data/dialogues/textbook/grade6b/unit4.json
+dialogue,六年级下册,Unit 4 Lesson 3 B环节,line,5,A,A,male,How was Bill's weekend?,Bill 的周末怎么样？,,,practice/dialogues/grade6b/grade6b_unit4_lesson3_b_line05.mp3,data/dialogues/textbook/grade6b/unit4.json
+dialogue,六年级下册,Unit 4 Lesson 3 B环节,line,6,B,B,female,It was relaxing. He watched TV and read storybooks at home.,很轻松。他在家看电视、读故事书。,,,practice/dialogues/grade6b/grade6b_unit4_lesson3_b_line06.mp3,data/dialogues/textbook/grade6b/unit4.json
+dialogue,六年级下册,Unit 4 Lesson 3 B环节,line,7,A,A,male,How was your weekend?,你的周末怎么样？,,,practice/dialogues/grade6b/grade6b_unit4_lesson3_b_line07.mp3,data/dialogues/textbook/grade6b/unit4.json
+dialogue,六年级下册,Unit 4 Lesson 3 B环节,line,8,B,B,female,It was great. I went to a park with my friends.,很棒。我和朋友去了公园。,,,practice/dialogues/grade6b/grade6b_unit4_lesson3_b_line08.mp3,data/dialogues/textbook/grade6b/unit4.json
+dialogue,六年级下册,Unit 4 Lesson 3 B环节,line,9,A,A,male,Did you have a special weekend?,你过了一个特别的周末吗？,,,practice/dialogues/grade6b/grade6b_unit4_lesson3_b_line09.mp3,data/dialogues/textbook/grade6b/unit4.json
+dialogue,六年级下册,Unit 4 Lesson 3 B环节,line,10,B,B,female,"Yes, I did. We had fun together.",是的。我们一起玩得很开心。,,,practice/dialogues/grade6b/grade6b_unit4_lesson3_b_line10.mp3,data/dialogues/textbook/grade6b/unit4.json
+dialogue,六年级下册,Unit 4 Project Time A环节,line,1,A,A,male,What did you do on Saturday?,你周六做了什么？,,,practice/dialogues/grade6b/grade6b_unit4_project_time_a_bills_quiz_line01.mp3,data/dialogues/textbook/grade6b/unit4.json
+dialogue,六年级下册,Unit 4 Project Time A环节,line,2,B,B,female,I went swimming on Saturday.,我周六去游泳了。,,,practice/dialogues/grade6b/grade6b_unit4_project_time_a_bills_quiz_line02.mp3,data/dialogues/textbook/grade6b/unit4.json
+dialogue,六年级下册,Unit 4 Project Time A环节,line,3,A,A,male,How was your weekend?,你的周末过得怎么样？,,,practice/dialogues/grade6b/grade6b_unit4_project_time_a_bills_quiz_line03.mp3,data/dialogues/textbook/grade6b/unit4.json
+dialogue,六年级下册,Unit 4 Project Time A环节,line,4,B,B,female,My weekend was great.,我的周末很棒。,,,practice/dialogues/grade6b/grade6b_unit4_project_time_a_bills_quiz_line04.mp3,data/dialogues/textbook/grade6b/unit4.json
+dialogue,六年级下册,Unit 4 Project Time A环节,line,5,A,A,male,Did you study on Sunday?,你周日学习了吗？,,,practice/dialogues/grade6b/grade6b_unit4_project_time_a_bills_quiz_line05.mp3,data/dialogues/textbook/grade6b/unit4.json
+dialogue,六年级下册,Unit 4 Project Time A环节,line,6,B,B,female,"Yes, I studied on Sunday.",是的，我周日学习了。,,,practice/dialogues/grade6b/grade6b_unit4_project_time_a_bills_quiz_line06.mp3,data/dialogues/textbook/grade6b/unit4.json
+dialogue,六年级下册,Unit 4 Project Time A环节,line,7,A,A,male,What did you watch on Sunday evening?,你周日晚上看了什么？,,,practice/dialogues/grade6b/grade6b_unit4_project_time_a_bills_quiz_line07.mp3,data/dialogues/textbook/grade6b/unit4.json
+dialogue,六年级下册,Unit 4 Project Time A环节,line,8,B,B,female,I watched a nature show on Sunday evening.,我周日晚上看了自然节目。,,,practice/dialogues/grade6b/grade6b_unit4_project_time_a_bills_quiz_line08.mp3,data/dialogues/textbook/grade6b/unit4.json
+dialogue,六年级下册,Unit 4 Project Time A环节,line,9,A,A,male,What chores did you do?,你做了什么家务？,,,practice/dialogues/grade6b/grade6b_unit4_project_time_a_bills_quiz_line09.mp3,data/dialogues/textbook/grade6b/unit4.json
+dialogue,六年级下册,Unit 4 Project Time A环节,line,10,B,B,female,I did the dishes.,我洗了碗。,,,practice/dialogues/grade6b/grade6b_unit4_project_time_a_bills_quiz_line10.mp3,data/dialogues/textbook/grade6b/unit4.json
+dialogue,六年级下册,Unit 4 Project Time A环节,line,11,A,A,male,You get a star.,你得到一颗星。,,,practice/dialogues/grade6b/grade6b_unit4_project_time_a_bills_quiz_line11.mp3,data/dialogues/textbook/grade6b/unit4.json
+dialogue,六年级下册,Unit 4 Project Time A环节,line,1,A,A,male,What kind of TV shows do you like?,你喜欢哪类电视节目？,,,practice/dialogues/grade6b/grade6b_unit4_project_time_a_teds_quiz_line01.mp3,data/dialogues/textbook/grade6b/unit4.json
+dialogue,六年级下册,Unit 4 Project Time A环节,line,2,B,B,female,My favourite TV shows are nature shows.,我最喜欢自然节目。,,,practice/dialogues/grade6b/grade6b_unit4_project_time_a_teds_quiz_line02.mp3,data/dialogues/textbook/grade6b/unit4.json
+dialogue,六年级下册,Unit 4 Project Time A环节,line,3,A,A,male,What sport do you like best?,你最喜欢什么运动？,,,practice/dialogues/grade6b/grade6b_unit4_project_time_a_teds_quiz_line03.mp3,data/dialogues/textbook/grade6b/unit4.json
+dialogue,六年级下册,Unit 4 Project Time A环节,line,4,B,B,female,I like skiing best.,我最喜欢滑雪。,,,practice/dialogues/grade6b/grade6b_unit4_project_time_a_teds_quiz_line04.mp3,data/dialogues/textbook/grade6b/unit4.json
+dialogue,六年级下册,Unit 4 Project Time A环节,line,5,A,A,male,What do you often make in your free time?,你空闲时经常做什么模型？,,,practice/dialogues/grade6b/grade6b_unit4_project_time_a_teds_quiz_line05.mp3,data/dialogues/textbook/grade6b/unit4.json
+dialogue,六年级下册,Unit 4 Project Time A环节,line,6,B,B,female,I often make models.,我经常做模型。,,,practice/dialogues/grade6b/grade6b_unit4_project_time_a_teds_quiz_line06.mp3,data/dialogues/textbook/grade6b/unit4.json
+dialogue,六年级下册,Unit 4 Project Time A环节,line,7,A,A,male,What are you good at?,你擅长什么？,,,practice/dialogues/grade6b/grade6b_unit4_project_time_a_teds_quiz_line07.mp3,data/dialogues/textbook/grade6b/unit4.json
+dialogue,六年级下册,Unit 4 Project Time A环节,line,8,B,B,female,I am good at hockey.,我擅长曲棍球。,,,practice/dialogues/grade6b/grade6b_unit4_project_time_a_teds_quiz_line08.mp3,data/dialogues/textbook/grade6b/unit4.json
+dialogue,六年级下册,Unit 4 Project Time A环节,line,9,A,A,male,How often do you go to the chess club?,你多久去一次国际象棋俱乐部？,,,practice/dialogues/grade6b/grade6b_unit4_project_time_a_teds_quiz_line09.mp3,data/dialogues/textbook/grade6b/unit4.json
+dialogue,六年级下册,Unit 4 Project Time A环节,line,10,B,B,female,I go to a chess club three times a week.,我一周去三次国际象棋俱乐部。,,,practice/dialogues/grade6b/grade6b_unit4_project_time_a_teds_quiz_line10.mp3,data/dialogues/textbook/grade6b/unit4.json
+dialogue,六年级下册,Unit 4 Project Time A环节,line,11,A,A,male,Great answer. You get a star.,回答很好。你得到一颗星。,,,practice/dialogues/grade6b/grade6b_unit4_project_time_a_teds_quiz_line11.mp3,data/dialogues/textbook/grade6b/unit4.json
+dialogue,六年级下册,Unit 4 Project Time C环节,line,1,A,A,male,Pick a card and ask me a question.,抽一张卡片，然后问我一个问题。,,,practice/dialogues/grade6b/grade6b_unit4_project_time_c_line01.mp3,data/dialogues/textbook/grade6b/unit4.json
+dialogue,六年级下册,Unit 4 Project Time C环节,line,2,B,B,female,What did you do on Sunday?,你星期天做了什么？,,,practice/dialogues/grade6b/grade6b_unit4_project_time_c_line02.mp3,data/dialogues/textbook/grade6b/unit4.json
+dialogue,六年级下册,Unit 4 Project Time C环节,line,3,A,A,male,I went shopping on Sunday.,我星期天去购物了。,,,practice/dialogues/grade6b/grade6b_unit4_project_time_c_line03.mp3,data/dialogues/textbook/grade6b/unit4.json
+dialogue,六年级下册,Unit 4 Project Time C环节,line,4,B,B,female,You get a star.,你得到一颗星。,,,practice/dialogues/grade6b/grade6b_unit4_project_time_c_line04.mp3,data/dialogues/textbook/grade6b/unit4.json
+dialogue,六年级下册,Unit 4 Project Time C环节,line,5,A,A,male,Now let's talk about your card.,现在我们来谈谈你的卡片。,,,practice/dialogues/grade6b/grade6b_unit4_project_time_c_line05.mp3,data/dialogues/textbook/grade6b/unit4.json
+dialogue,六年级下册,Unit 4 Project Time C环节,line,6,B,B,female,What did you buy?,你买了什么？,,,practice/dialogues/grade6b/grade6b_unit4_project_time_c_line06.mp3,data/dialogues/textbook/grade6b/unit4.json
+dialogue,六年级下册,Unit 4 Project Time C环节,line,7,A,A,male,I bought a special gift for my mum.,我给妈妈买了一份特别的礼物。,,,practice/dialogues/grade6b/grade6b_unit4_project_time_c_line07.mp3,data/dialogues/textbook/grade6b/unit4.json
+dialogue,六年级下册,Unit 4 Project Time C环节,line,8,B,B,female,Great. You get another star.,很好。你再得一颗星。,,,practice/dialogues/grade6b/grade6b_unit4_project_time_c_line08.mp3,data/dialogues/textbook/grade6b/unit4.json
+dialogue,六年级下册,Unit 5 Lesson 1 B环节,line,1,A,A,male,What's Ted's favourite season?,Ted 最喜欢的季节是什么？,,,practice/dialogues/grade6b/grade6b_unit5_lesson1_b_line01.mp3,data/dialogues/textbook/grade6b/unit5.json
+dialogue,六年级下册,Unit 5 Lesson 1 B环节,line,2,B,B,female,Summer.,夏天。,,,practice/dialogues/grade6b/grade6b_unit5_lesson1_b_line02.mp3,data/dialogues/textbook/grade6b/unit5.json
+dialogue,六年级下册,Unit 5 Lesson 1 B环节,line,3,A,A,male,What's the weather like in summer in Toronto?,多伦多夏天的天气怎么样？,,,practice/dialogues/grade6b/grade6b_unit5_lesson1_b_line03.mp3,data/dialogues/textbook/grade6b/unit5.json
+dialogue,六年级下册,Unit 5 Lesson 1 B环节,line,4,B,B,female,It's hot and rainy.,炎热又多雨。,,,practice/dialogues/grade6b/grade6b_unit5_lesson1_b_line04.mp3,data/dialogues/textbook/grade6b/unit5.json
+dialogue,六年级下册,Unit 5 Lesson 1 B环节,line,5,A,A,male,What does Ted do in summer in Toronto?,Ted 在多伦多夏天会做什么？,,,practice/dialogues/grade6b/grade6b_unit5_lesson1_b_line05.mp3,data/dialogues/textbook/grade6b/unit5.json
+dialogue,六年级下册,Unit 5 Lesson 1 B环节,line,6,B,B,female,He goes swimming and plays baseball.,他去游泳，还打棒球。,,,practice/dialogues/grade6b/grade6b_unit5_lesson1_b_line06.mp3,data/dialogues/textbook/grade6b/unit5.json
+dialogue,六年级下册,Unit 5 Lesson 1 B环节,line,7,A,A,male,What's Tina's favourite season?,Tina 最喜欢哪个季节？,,,practice/dialogues/grade6b/grade6b_unit5_lesson1_b_line07.mp3,data/dialogues/textbook/grade6b/unit5.json
+dialogue,六年级下册,Unit 5 Lesson 1 B环节,line,8,B,B,female,Her favourite season is spring.,她最喜欢春天。,,,practice/dialogues/grade6b/grade6b_unit5_lesson1_b_line08.mp3,data/dialogues/textbook/grade6b/unit5.json
+dialogue,六年级下册,Unit 5 Lesson 1 B环节,line,9,A,A,male,What does she do in spring?,她在春天做什么？,,,practice/dialogues/grade6b/grade6b_unit5_lesson1_b_line09.mp3,data/dialogues/textbook/grade6b/unit5.json
+dialogue,六年级下册,Unit 5 Lesson 1 B环节,line,10,B,B,female,She often goes boating with her friends.,她经常和朋友去划船。,,,practice/dialogues/grade6b/grade6b_unit5_lesson1_b_line10.mp3,data/dialogues/textbook/grade6b/unit5.json
+dialogue,六年级下册,Unit 5 Lesson 1 B环节,line,11,A,A,male,What's Tony's favourite season?,Tony 最喜欢哪个季节？,,,practice/dialogues/grade6b/grade6b_unit5_lesson1_b_line11.mp3,data/dialogues/textbook/grade6b/unit5.json
+dialogue,六年级下册,Unit 5 Lesson 1 B环节,line,12,B,B,female,His favourite season is autumn.,他最喜欢秋天。,,,practice/dialogues/grade6b/grade6b_unit5_lesson1_b_line12.mp3,data/dialogues/textbook/grade6b/unit5.json
+dialogue,六年级下册,Unit 5 Lesson 1 B环节,line,13,A,A,male,What's Sherry's favourite season?,Sherry 最喜欢哪个季节？,,,practice/dialogues/grade6b/grade6b_unit5_lesson1_b_line13.mp3,data/dialogues/textbook/grade6b/unit5.json
+dialogue,六年级下册,Unit 5 Lesson 1 B环节,line,14,B,B,female,Her favourite season is winter. She often goes skating.,她最喜欢冬天，她经常去滑冰。,,,practice/dialogues/grade6b/grade6b_unit5_lesson1_b_line14.mp3,data/dialogues/textbook/grade6b/unit5.json
+dialogue,六年级下册,Unit 5 Lesson 2 B环节,line,1,A,A,male,What's your favourite holiday?,你最喜欢的节日是什么？,,,practice/dialogues/grade6b/grade6b_unit5_lesson2_b_line01.mp3,data/dialogues/textbook/grade6b/unit5.json
+dialogue,六年级下册,Unit 5 Lesson 2 B环节,line,2,B,B,female,Children's Day is my favourite holiday.,儿童节是我最喜欢的节日。,,,practice/dialogues/grade6b/grade6b_unit5_lesson2_b_line02.mp3,data/dialogues/textbook/grade6b/unit5.json
+dialogue,六年级下册,Unit 5 Lesson 2 B环节,line,3,A,A,male,When is it?,它在什么时候？,,,practice/dialogues/grade6b/grade6b_unit5_lesson2_b_line03.mp3,data/dialogues/textbook/grade6b/unit5.json
+dialogue,六年级下册,Unit 5 Lesson 2 B环节,line,4,B,B,female,It's on June 1.,在 6 月 1 日。,,,practice/dialogues/grade6b/grade6b_unit5_lesson2_b_line04.mp3,data/dialogues/textbook/grade6b/unit5.json
+dialogue,六年级下册,Unit 5 Lesson 2 B环节,line,5,A,A,male,How do people celebrate it?,人们怎么庆祝它？,,,practice/dialogues/grade6b/grade6b_unit5_lesson2_b_line05.mp3,data/dialogues/textbook/grade6b/unit5.json
+dialogue,六年级下册,Unit 5 Lesson 2 B环节,line,6,B,B,female,We often have a party at school or play in the park.,我们经常在学校开派对，或在公园玩。,,,practice/dialogues/grade6b/grade6b_unit5_lesson2_b_line06.mp3,data/dialogues/textbook/grade6b/unit5.json
+dialogue,六年级下册,Unit 5 Lesson 2 B环节,line,7,A,A,male,What do you say on that day?,那天你会说什么？,,,practice/dialogues/grade6b/grade6b_unit5_lesson2_b_line07.mp3,data/dialogues/textbook/grade6b/unit5.json
+dialogue,六年级下册,Unit 5 Lesson 2 B环节,line,8,B,B,female,"I say ""Happy Children's Day"" to my friends.",我会对朋友说“儿童节快乐”。,,,practice/dialogues/grade6b/grade6b_unit5_lesson2_b_line08.mp3,data/dialogues/textbook/grade6b/unit5.json
+dialogue,六年级下册,Unit 5 Lesson 2 B环节,line,9,A,A,male,What do people do at Chinese New Year?,人们在春节会做什么？,,,practice/dialogues/grade6b/grade6b_unit5_lesson2_b_line09.mp3,data/dialogues/textbook/grade6b/unit5.json
+dialogue,六年级下册,Unit 5 Lesson 2 B环节,line,10,B,B,female,"They visit families and say ""Happy New Year"".",他们会走亲访友，并说“新年快乐”。,,,practice/dialogues/grade6b/grade6b_unit5_lesson2_b_line10.mp3,data/dialogues/textbook/grade6b/unit5.json
+dialogue,六年级下册,Unit 5 Lesson 2 B环节,line,11,A,A,male,How do people celebrate Christmas?,人们怎样庆祝圣诞节？,,,practice/dialogues/grade6b/grade6b_unit5_lesson2_b_line11.mp3,data/dialogues/textbook/grade6b/unit5.json
+dialogue,六年级下册,Unit 5 Lesson 2 B环节,line,12,B,B,female,They put up a Christmas tree and give presents.,他们会装饰圣诞树，还会送礼物。,,,practice/dialogues/grade6b/grade6b_unit5_lesson2_b_line12.mp3,data/dialogues/textbook/grade6b/unit5.json
+dialogue,六年级下册,Unit 5 Lesson 2 B环节,line,13,A,A,male,What do children do on Halloween?,孩子们在万圣节会做什么？,,,practice/dialogues/grade6b/grade6b_unit5_lesson2_b_line13.mp3,data/dialogues/textbook/grade6b/unit5.json
+dialogue,六年级下册,Unit 5 Lesson 2 B环节,line,14,B,B,female,They wear costumes and ask for candy.,他们会穿上装扮并去要糖果。,,,practice/dialogues/grade6b/grade6b_unit5_lesson2_b_line14.mp3,data/dialogues/textbook/grade6b/unit5.json
+dialogue,六年级下册,Unit 5 Lesson 3 B环节,line,1,A,A,male,What animals did the children see at Animal World?,孩子们在动物世界看到了什么动物？,,,practice/dialogues/grade6b/grade6b_unit5_lesson3_b_line01.mp3,data/dialogues/textbook/grade6b/unit5.json
+dialogue,六年级下册,Unit 5 Lesson 3 B环节,line,2,B,B,female,"They saw many mammals, reptiles, fish, insects and birds.",他们看到了很多哺乳动物、爬行动物、鱼类、昆虫和鸟类。,,,practice/dialogues/grade6b/grade6b_unit5_lesson3_b_line02.mp3,data/dialogues/textbook/grade6b/unit5.json
+dialogue,六年级下册,Unit 5 Lesson 3 B环节,line,3,A,A,male,What mammals did they see?,他们看到了哪些哺乳动物？,,,practice/dialogues/grade6b/grade6b_unit5_lesson3_b_line03.mp3,data/dialogues/textbook/grade6b/unit5.json
+dialogue,六年级下册,Unit 5 Lesson 3 B环节,line,4,B,B,female,"They saw elephants, bears, monkeys and tigers.",他们看到了大象、熊、猴子和老虎。,,,practice/dialogues/grade6b/grade6b_unit5_lesson3_b_line04.mp3,data/dialogues/textbook/grade6b/unit5.json
+dialogue,六年级下册,Unit 5 Lesson 3 B环节,line,5,A,A,male,What reptiles did they see?,他们看到了哪些爬行动物？,,,practice/dialogues/grade6b/grade6b_unit5_lesson3_b_line05.mp3,data/dialogues/textbook/grade6b/unit5.json
+dialogue,六年级下册,Unit 5 Lesson 3 B环节,line,6,B,B,female,They saw snakes and crocodiles.,他们看到了蛇和鳄鱼。,,,practice/dialogues/grade6b/grade6b_unit5_lesson3_b_line06.mp3,data/dialogues/textbook/grade6b/unit5.json
+dialogue,六年级下册,Unit 5 Lesson 3 B环节,line,7,A,A,male,What insects did they see?,他们看到了哪些昆虫？,,,practice/dialogues/grade6b/grade6b_unit5_lesson3_b_line07.mp3,data/dialogues/textbook/grade6b/unit5.json
+dialogue,六年级下册,Unit 5 Lesson 3 B环节,line,8,B,B,female,They saw butterflies and bees.,他们看到了蝴蝶和蜜蜂。,,,practice/dialogues/grade6b/grade6b_unit5_lesson3_b_line08.mp3,data/dialogues/textbook/grade6b/unit5.json
+dialogue,六年级下册,Unit 5 Lesson 3 B环节,line,9,A,A,male,What animal do you like best? Why?,你最喜欢什么动物？为什么？,,,practice/dialogues/grade6b/grade6b_unit5_lesson3_b_line09.mp3,data/dialogues/textbook/grade6b/unit5.json
+dialogue,六年级下册,Unit 5 Lesson 3 B环节,line,10,B,B,female,I like penguins best because they are cute.,我最喜欢企鹅，因为它们很可爱。,,,practice/dialogues/grade6b/grade6b_unit5_lesson3_b_line10.mp3,data/dialogues/textbook/grade6b/unit5.json
+dialogue,六年级下册,Unit 5 Project Time A环节,line,1,A,A,male,It is very big. It is a mammal. It has a long nose and two big ears. What animal is it?,它很大，是哺乳动物。它有长鼻子和两只大耳朵。它是什么？,,,practice/dialogues/grade6b/grade6b_unit5_project_time_a_line01.mp3,data/dialogues/textbook/grade6b/unit5.json
+dialogue,六年级下册,Unit 5 Project Time A环节,line,2,B,B,female,It's an elephant.,它是大象。,,,practice/dialogues/grade6b/grade6b_unit5_project_time_a_line02.mp3,data/dialogues/textbook/grade6b/unit5.json
+dialogue,六年级下册,Unit 5 Project Time A环节,line,3,A,A,male,It is small. It is an insect. It is black and yellow. It likes flowers and can make honey. What animal is it?,它很小，是昆虫。它是黑黄相间的，喜欢花，还会产蜜。它是什么？,,,practice/dialogues/grade6b/grade6b_unit5_project_time_a_line03.mp3,data/dialogues/textbook/grade6b/unit5.json
+dialogue,六年级下册,Unit 5 Project Time A环节,line,4,B,B,female,It's a bee.,它是蜜蜂。,,,practice/dialogues/grade6b/grade6b_unit5_project_time_a_line04.mp3,data/dialogues/textbook/grade6b/unit5.json
+dialogue,六年级下册,Unit 5 Project Time A环节,line,5,A,A,male,"It is a bird, but it can't fly. It is black and white. It lives on the ice. What animal is it?",它是鸟，但不会飞。它是黑白色的，生活在冰上。它是什么？,,,practice/dialogues/grade6b/grade6b_unit5_project_time_a_line05.mp3,data/dialogues/textbook/grade6b/unit5.json
+dialogue,六年级下册,Unit 5 Project Time A环节,line,6,B,B,female,It's a penguin.,它是企鹅。,,,practice/dialogues/grade6b/grade6b_unit5_project_time_a_line06.mp3,data/dialogues/textbook/grade6b/unit5.json
+dialogue,六年级下册,Unit 5 Project Time A环节,line,7,A,A,male,It is a mammal. It has four legs. It can help keep your home safe. What animal is it?,它是哺乳动物，有四条腿，还能保护你的家。它是什么？,,,practice/dialogues/grade6b/grade6b_unit5_project_time_a_line07.mp3,data/dialogues/textbook/grade6b/unit5.json
+dialogue,六年级下册,Unit 5 Project Time A环节,line,8,B,B,female,It's a dog.,它是狗。,,,practice/dialogues/grade6b/grade6b_unit5_project_time_a_line08.mp3,data/dialogues/textbook/grade6b/unit5.json
+dialogue,六年级下册,Unit 5 Project Time A环节,line,9,A,A,male,It is big. It is a mammal. It can make milk for us. What animal is it?,它很大，是哺乳动物。它能给我们产奶。它是什么？,,,practice/dialogues/grade6b/grade6b_unit5_project_time_a_line09.mp3,data/dialogues/textbook/grade6b/unit5.json
+dialogue,六年级下册,Unit 5 Project Time A环节,line,10,B,B,female,It's a cow.,它是奶牛。,,,practice/dialogues/grade6b/grade6b_unit5_project_time_a_line10.mp3,data/dialogues/textbook/grade6b/unit5.json
+dialogue,六年级下册,Unit 5 Project Time A环节,line,11,A,A,male,It is a mammal. It is very clever. It is good at climbing trees. What animal is it?,它是哺乳动物，很聪明，擅长爬树。它是什么？,,,practice/dialogues/grade6b/grade6b_unit5_project_time_a_line11.mp3,data/dialogues/textbook/grade6b/unit5.json
+dialogue,六年级下册,Unit 5 Project Time A环节,line,12,B,B,female,It's a monkey.,它是猴子。,,,practice/dialogues/grade6b/grade6b_unit5_project_time_a_line12.mp3,data/dialogues/textbook/grade6b/unit5.json
+dialogue,六年级下册,Unit 5 Project Time A环节,line,13,A,A,male,It is a reptile. It has no legs. It can be long or short. What animal is it?,它是爬行动物，没有腿。它可能长也可能短。它是什么？,,,practice/dialogues/grade6b/grade6b_unit5_project_time_a_line13.mp3,data/dialogues/textbook/grade6b/unit5.json
+dialogue,六年级下册,Unit 5 Project Time A环节,line,14,B,B,female,It's a snake.,它是蛇。,,,practice/dialogues/grade6b/grade6b_unit5_project_time_a_line14.mp3,data/dialogues/textbook/grade6b/unit5.json
+dialogue,六年级下册,Unit 5 Project Time A环节,line,15,A,A,male,This is a mammal. It is big and can run very fast. Some people like to ride it. What animal is it?,这是一种哺乳动物，体型较大，跑得很快。有些人喜欢骑它。它是什么？,,,practice/dialogues/grade6b/grade6b_unit5_project_time_a_line15.mp3,data/dialogues/textbook/grade6b/unit5.json
+dialogue,六年级下册,Unit 5 Project Time A环节,line,16,B,B,female,It's a horse.,它是马。,,,practice/dialogues/grade6b/grade6b_unit5_project_time_a_line16.mp3,data/dialogues/textbook/grade6b/unit5.json
+dialogue,六年级下册,Unit 5 Project Time A环节,line,17,A,A,male,"This is a reptile. It has four legs, but it walks very slowly. What animal is it?",这是一种爬行动物，有四条腿，但走得很慢。它是什么？,,,practice/dialogues/grade6b/grade6b_unit5_project_time_a_line17.mp3,data/dialogues/textbook/grade6b/unit5.json
+dialogue,六年级下册,Unit 5 Project Time A环节,line,18,B,B,female,It's a turtle.,它是乌龟。,,,practice/dialogues/grade6b/grade6b_unit5_project_time_a_line18.mp3,data/dialogues/textbook/grade6b/unit5.json
+dialogue,六年级下册,Unit 5 Project Time C环节,line,1,A,A,male,Let's play Animal Bingo together.,我们一起玩动物宾果吧。,,,practice/dialogues/grade6b/grade6b_unit5_project_time_c_line01.mp3,data/dialogues/textbook/grade6b/unit5.json
+dialogue,六年级下册,Unit 5 Project Time C环节,line,2,B,B,female,Great! Pick a square and ask a question.,好呀！选一个格子然后提问。,,,practice/dialogues/grade6b/grade6b_unit5_project_time_c_line02.mp3,data/dialogues/textbook/grade6b/unit5.json
+dialogue,六年级下册,Unit 5 Project Time C环节,line,3,A,A,male,It is a mammal. It has four legs. It can help keep your home safe. What animal is it?,它是哺乳动物，有四条腿，能保护你的家。它是什么？,,,practice/dialogues/grade6b/grade6b_unit5_project_time_c_line03.mp3,data/dialogues/textbook/grade6b/unit5.json
+dialogue,六年级下册,Unit 5 Project Time C环节,line,4,B,B,female,It's a dog.,是狗。,,,practice/dialogues/grade6b/grade6b_unit5_project_time_c_line04.mp3,data/dialogues/textbook/grade6b/unit5.json
+dialogue,六年级下册,Unit 5 Project Time C环节,line,5,A,A,male,Right! You can put a tick on your card.,答对了！你可以在卡上打勾。,,,practice/dialogues/grade6b/grade6b_unit5_project_time_c_line05.mp3,data/dialogues/textbook/grade6b/unit5.json
+dialogue,六年级下册,Unit 5 Project Time C环节,line,6,B,B,female,"Now it's my turn. It is a reptile. It has four legs, but it walks very slowly. What animal is it?",现在轮到我了。它是爬行动物，有四条腿，但走得很慢。它是什么？,,,practice/dialogues/grade6b/grade6b_unit5_project_time_c_line06.mp3,data/dialogues/textbook/grade6b/unit5.json
+dialogue,六年级下册,Unit 5 Project Time C环节,line,7,A,A,male,It's a turtle.,是乌龟。,,,practice/dialogues/grade6b/grade6b_unit5_project_time_c_line07.mp3,data/dialogues/textbook/grade6b/unit5.json
+dialogue,六年级下册,Unit 5 Project Time C环节,line,8,B,B,female,"Right! You can put a tick on your card, too.",答对了！你也可以在卡上打勾。,,,practice/dialogues/grade6b/grade6b_unit5_project_time_c_line08.mp3,data/dialogues/textbook/grade6b/unit5.json
+dialogue,六年级下册,Unit 5 Project Time C环节,line,9,A,A,male,BINGO!,宾果！,,,practice/dialogues/grade6b/grade6b_unit5_project_time_c_line09.mp3,data/dialogues/textbook/grade6b/unit5.json
+dialogue,六年级下册,Unit 5 Project Time C环节,line,10,B,B,female,Great game!,游戏太棒了！,,,practice/dialogues/grade6b/grade6b_unit5_project_time_c_line10.mp3,data/dialogues/textbook/grade6b/unit5.json
+dialogue,六年级下册,Unit 6 Lesson 1 B环节,line,1,A,A,male,Where is Tina going on her summer vacation?,Tina 暑假要去哪里？,,,practice/dialogues/grade6b/grade6b_unit6_lesson1_b_line01.mp3,data/dialogues/textbook/grade6b/unit6.json
+dialogue,六年级下册,Unit 6 Lesson 1 B环节,line,2,B,B,female,She is going to Sydney.,她要去悉尼。,,,practice/dialogues/grade6b/grade6b_unit6_lesson1_b_line02.mp3,data/dialogues/textbook/grade6b/unit6.json
+dialogue,六年级下册,Unit 6 Lesson 1 B环节,line,3,A,A,male,How is Tina going there?,Tina 怎么去那里？,,,practice/dialogues/grade6b/grade6b_unit6_lesson1_b_line03.mp3,data/dialogues/textbook/grade6b/unit6.json
+dialogue,六年级下册,Unit 6 Lesson 1 B环节,line,4,B,B,female,She is going there by plane.,她坐飞机去。,,,practice/dialogues/grade6b/grade6b_unit6_lesson1_b_line04.mp3,data/dialogues/textbook/grade6b/unit6.json
+dialogue,六年级下册,Unit 6 Lesson 1 B环节,line,5,A,A,male,What is she going to do there?,她打算在那里做什么？,,,practice/dialogues/grade6b/grade6b_unit6_lesson1_b_line05.mp3,data/dialogues/textbook/grade6b/unit6.json
+dialogue,六年级下册,Unit 6 Lesson 1 B环节,line,6,B,B,female,She is going to visit the Opera House.,她打算去参观歌剧院。,,,practice/dialogues/grade6b/grade6b_unit6_lesson1_b_line06.mp3,data/dialogues/textbook/grade6b/unit6.json
+dialogue,六年级下册,Unit 6 Lesson 1 B环节,line,7,A,A,male,Where is Linda going?,Linda 要去哪里？,,,practice/dialogues/grade6b/grade6b_unit6_lesson1_b_line07.mp3,data/dialogues/textbook/grade6b/unit6.json
+dialogue,六年级下册,Unit 6 Lesson 1 B环节,line,8,B,B,female,"She is going to Washington, D.C.",她要去华盛顿。,,,practice/dialogues/grade6b/grade6b_unit6_lesson1_b_line08.mp3,data/dialogues/textbook/grade6b/unit6.json
+dialogue,六年级下册,Unit 6 Lesson 1 B环节,line,9,A,A,male,How is Linda going there?,Linda 怎么去那里？,,,practice/dialogues/grade6b/grade6b_unit6_lesson1_b_line09.mp3,data/dialogues/textbook/grade6b/unit6.json
+dialogue,六年级下册,Unit 6 Lesson 1 B环节,line,10,B,B,female,She is going there by car.,她坐汽车去。,,,practice/dialogues/grade6b/grade6b_unit6_lesson1_b_line10.mp3,data/dialogues/textbook/grade6b/unit6.json
+dialogue,六年级下册,Unit 6 Lesson 1 B环节,line,11,A,A,male,What is Linda going to do there?,Linda 打算在那里做什么？,,,practice/dialogues/grade6b/grade6b_unit6_lesson1_b_line11.mp3,data/dialogues/textbook/grade6b/unit6.json
+dialogue,六年级下册,Unit 6 Lesson 1 B环节,line,12,B,B,female,She is going to visit the White House.,她打算去参观白宫。,,,practice/dialogues/grade6b/grade6b_unit6_lesson1_b_line12.mp3,data/dialogues/textbook/grade6b/unit6.json
+dialogue,六年级下册,Unit 6 Lesson 1 B环节,line,13,A,A,male,Where is Sherry going?,Sherry 要去哪里？,,,practice/dialogues/grade6b/grade6b_unit6_lesson1_b_line13.mp3,data/dialogues/textbook/grade6b/unit6.json
+dialogue,六年级下册,Unit 6 Lesson 1 B环节,line,14,B,B,female,She is going to London to visit the British Museum.,她要去伦敦参观大英博物馆。,,,practice/dialogues/grade6b/grade6b_unit6_lesson1_b_line14.mp3,data/dialogues/textbook/grade6b/unit6.json
+dialogue,六年级下册,Unit 6 Lesson 2 B环节,line,1,A,A,male,What did Ted buy for his mum?,Ted 给妈妈买了什么？,,,practice/dialogues/grade6b/grade6b_unit6_lesson2_b_line01.mp3,data/dialogues/textbook/grade6b/unit6.json
+dialogue,六年级下册,Unit 6 Lesson 2 B环节,line,2,B,B,female,He bought a pink scarf.,他买了一条粉色围巾。,,,practice/dialogues/grade6b/grade6b_unit6_lesson2_b_line02.mp3,data/dialogues/textbook/grade6b/unit6.json
+dialogue,六年级下册,Unit 6 Lesson 2 B环节,line,3,A,A,male,How much was it?,它多少钱？,,,practice/dialogues/grade6b/grade6b_unit6_lesson2_b_line03.mp3,data/dialogues/textbook/grade6b/unit6.json
+dialogue,六年级下册,Unit 6 Lesson 2 B环节,line,4,B,B,female,It was ninety yuan.,九十元。,,,practice/dialogues/grade6b/grade6b_unit6_lesson2_b_line04.mp3,data/dialogues/textbook/grade6b/unit6.json
+dialogue,六年级下册,Unit 6 Lesson 2 B环节,line,5,A,A,male,What did Ted buy for his dad?,Ted 给爸爸买了什么？,,,practice/dialogues/grade6b/grade6b_unit6_lesson2_b_line05.mp3,data/dialogues/textbook/grade6b/unit6.json
+dialogue,六年级下册,Unit 6 Lesson 2 B环节,line,6,B,B,female,He bought a white shirt.,他买了一件白衬衫。,,,practice/dialogues/grade6b/grade6b_unit6_lesson2_b_line06.mp3,data/dialogues/textbook/grade6b/unit6.json
+dialogue,六年级下册,Unit 6 Lesson 2 B环节,line,7,A,A,male,How much was it?,它多少钱？,,,practice/dialogues/grade6b/grade6b_unit6_lesson2_b_line07.mp3,data/dialogues/textbook/grade6b/unit6.json
+dialogue,六年级下册,Unit 6 Lesson 2 B环节,line,8,B,B,female,It was one hundred and eighty yuan.,一百八十元。,,,practice/dialogues/grade6b/grade6b_unit6_lesson2_b_line08.mp3,data/dialogues/textbook/grade6b/unit6.json
+dialogue,六年级下册,Unit 6 Lesson 2 B环节,line,9,A,A,male,What did Ted buy for his sister Tina?,Ted 给妹妹 Tina 买了什么？,,,practice/dialogues/grade6b/grade6b_unit6_lesson2_b_line09.mp3,data/dialogues/textbook/grade6b/unit6.json
+dialogue,六年级下册,Unit 6 Lesson 2 B环节,line,10,B,B,female,He bought a panda doll in a pink dress.,他买了一个穿粉裙子的熊猫玩偶。,,,practice/dialogues/grade6b/grade6b_unit6_lesson2_b_line10.mp3,data/dialogues/textbook/grade6b/unit6.json
+dialogue,六年级下册,Unit 6 Lesson 2 B环节,line,11,A,A,male,How much was it?,它多少钱？,,,practice/dialogues/grade6b/grade6b_unit6_lesson2_b_line11.mp3,data/dialogues/textbook/grade6b/unit6.json
+dialogue,六年级下册,Unit 6 Lesson 2 B环节,line,12,B,B,female,It was two hundred yuan.,两百元。,,,practice/dialogues/grade6b/grade6b_unit6_lesson2_b_line12.mp3,data/dialogues/textbook/grade6b/unit6.json
+dialogue,六年级下册,Unit 6 Lesson 2 B环节,line,13,A,A,male,What did Ted buy for his cousin Jenny?,Ted 给表妹 Jenny 买了什么？,,,practice/dialogues/grade6b/grade6b_unit6_lesson2_b_line13.mp3,data/dialogues/textbook/grade6b/unit6.json
+dialogue,六年级下册,Unit 6 Lesson 2 B环节,line,14,B,B,female,He bought a panda doll.,他买了一个熊猫玩偶。,,,practice/dialogues/grade6b/grade6b_unit6_lesson2_b_line14.mp3,data/dialogues/textbook/grade6b/unit6.json
+dialogue,六年级下册,Unit 6 Lesson 2 B环节,line,15,A,A,male,How much was it?,它多少钱？,,,practice/dialogues/grade6b/grade6b_unit6_lesson2_b_line15.mp3,data/dialogues/textbook/grade6b/unit6.json
+dialogue,六年级下册,Unit 6 Lesson 2 B环节,line,16,B,B,female,It was one hundred and fifty yuan.,一百五十元。,,,practice/dialogues/grade6b/grade6b_unit6_lesson2_b_line16.mp3,data/dialogues/textbook/grade6b/unit6.json
+dialogue,六年级下册,Unit 6 Lesson 3 B环节,line,1,A,A,male,What can you do in Sichuan?,在四川你可以做什么？,,,practice/dialogues/grade6b/grade6b_unit6_lesson3_b_line01.mp3,data/dialogues/textbook/grade6b/unit6.json
+dialogue,六年级下册,Unit 6 Lesson 3 B环节,line,2,B,B,female,We can see pandas and eat hot pot there.,我们可以看熊猫，还能吃火锅。,,,practice/dialogues/grade6b/grade6b_unit6_lesson3_b_line02.mp3,data/dialogues/textbook/grade6b/unit6.json
+dialogue,六年级下册,Unit 6 Lesson 3 B环节,line,3,A,A,male,How far is Sichuan from Beijing?,四川离北京有多远？,,,practice/dialogues/grade6b/grade6b_unit6_lesson3_b_line03.mp3,data/dialogues/textbook/grade6b/unit6.json
+dialogue,六年级下册,Unit 6 Lesson 3 B环节,line,4,B,B,female,It's three hours by plane from Beijing.,从北京坐飞机三小时。,,,practice/dialogues/grade6b/grade6b_unit6_lesson3_b_line04.mp3,data/dialogues/textbook/grade6b/unit6.json
+dialogue,六年级下册,Unit 6 Lesson 3 B环节,line,5,A,A,male,How far is Henan from Beijing?,河南离北京有多远？,,,practice/dialogues/grade6b/grade6b_unit6_lesson3_b_line05.mp3,data/dialogues/textbook/grade6b/unit6.json
+dialogue,六年级下册,Unit 6 Lesson 3 B环节,line,6,B,B,female,It's four hours by train from Beijing.,从北京坐火车四小时。,,,practice/dialogues/grade6b/grade6b_unit6_lesson3_b_line06.mp3,data/dialogues/textbook/grade6b/unit6.json
+dialogue,六年级下册,Unit 6 Lesson 3 B环节,line,7,A,A,male,How long is the trip to Shaanxi?,去陕西要多久？,,,practice/dialogues/grade6b/grade6b_unit6_lesson3_b_line07.mp3,data/dialogues/textbook/grade6b/unit6.json
+dialogue,六年级下册,Unit 6 Lesson 3 B环节,line,8,B,B,female,It's about eight hours by train.,坐火车大约八小时。,,,practice/dialogues/grade6b/grade6b_unit6_lesson3_b_line08.mp3,data/dialogues/textbook/grade6b/unit6.json
+dialogue,六年级下册,Unit 6 Lesson 3 B环节,line,9,A,A,male,How can we get to Tibet?,我们怎么去西藏？,,,practice/dialogues/grade6b/grade6b_unit6_lesson3_b_line09.mp3,data/dialogues/textbook/grade6b/unit6.json
+dialogue,六年级下册,Unit 6 Lesson 3 B环节,line,10,B,B,female,We can go there by plane. It's more than four hours.,我们可以坐飞机去，超过四小时。,,,practice/dialogues/grade6b/grade6b_unit6_lesson3_b_line10.mp3,data/dialogues/textbook/grade6b/unit6.json
+dialogue,六年级下册,Unit 6 Lesson 3 B环节,line,11,A,A,male,Where do you want to go most?,你最想去哪里？,,,practice/dialogues/grade6b/grade6b_unit6_lesson3_b_line11.mp3,data/dialogues/textbook/grade6b/unit6.json
+dialogue,六年级下册,Unit 6 Lesson 3 B环节,line,12,B,B,female,I want to go to Tibet and see the Potala Palace.,我想去西藏看布达拉宫。,,,practice/dialogues/grade6b/grade6b_unit6_lesson3_b_line12.mp3,data/dialogues/textbook/grade6b/unit6.json
+dialogue,六年级下册,Unit 6 Lesson 3 C课文,line,1,A,A,male,What places did Ted visit in Beijing?,Ted 在北京参观了哪些地方？,,,practice/dialogues/grade6b/grade6b_unit6_lesson3_c_line01.mp3,data/dialogues/textbook/grade6b/unit6.json
+dialogue,六年级下册,Unit 6 Lesson 3 C课文,line,2,B,B,female,"He visited the Great Wall, the Forbidden City, Tian'anmen Square and the Summer Palace.",他参观了长城、故宫、天安门广场和颐和园。,,,practice/dialogues/grade6b/grade6b_unit6_lesson3_c_line02.mp3,data/dialogues/textbook/grade6b/unit6.json
+dialogue,六年级下册,Unit 6 Lesson 3 C课文,line,3,A,A,male,Where did Ted go last week?,Ted 上周去了哪里？,,,practice/dialogues/grade6b/grade6b_unit6_lesson3_c_line03.mp3,data/dialogues/textbook/grade6b/unit6.json
+dialogue,六年级下册,Unit 6 Lesson 3 C课文,line,4,B,B,female,Bill's family took him to Xi'an by train.,Bill 一家带他坐火车去了西安。,,,practice/dialogues/grade6b/grade6b_unit6_lesson3_c_line04.mp3,data/dialogues/textbook/grade6b/unit6.json
+dialogue,六年级下册,Unit 6 Lesson 3 C课文,line,5,A,A,male,What did they do in Xi'an?,他们在西安做了什么？,,,practice/dialogues/grade6b/grade6b_unit6_lesson3_c_line05.mp3,data/dialogues/textbook/grade6b/unit6.json
+dialogue,六年级下册,Unit 6 Lesson 3 C课文,line,6,B,B,female,They visited the Terracotta Army and ate delicious noodles.,他们参观了兵马俑，还吃了好吃的面。,,,practice/dialogues/grade6b/grade6b_unit6_lesson3_c_line06.mp3,data/dialogues/textbook/grade6b/unit6.json
+dialogue,六年级下册,Unit 6 Lesson 3 C课文,line,7,A,A,male,What is Sichuan famous for?,四川以什么闻名？,,,practice/dialogues/grade6b/grade6b_unit6_lesson3_c_line07.mp3,data/dialogues/textbook/grade6b/unit6.json
+dialogue,六年级下册,Unit 6 Lesson 3 C课文,line,8,B,B,female,Sichuan is famous for hot pot.,四川以火锅闻名。,,,practice/dialogues/grade6b/grade6b_unit6_lesson3_c_line08.mp3,data/dialogues/textbook/grade6b/unit6.json
+dialogue,六年级下册,Unit 6 Lesson 3 C课文,line,9,A,A,male,What did they see on Mount Emei?,他们在峨眉山看到了什么？,,,practice/dialogues/grade6b/grade6b_unit6_lesson3_c_line09.mp3,data/dialogues/textbook/grade6b/unit6.json
+dialogue,六年级下册,Unit 6 Lesson 3 C课文,line,10,B,B,female,They saw many funny monkeys.,他们看到了很多有趣的猴子。,,,practice/dialogues/grade6b/grade6b_unit6_lesson3_c_line10.mp3,data/dialogues/textbook/grade6b/unit6.json
+dialogue,六年级下册,Unit 6 Lesson 3 C课文,line,11,A,A,male,Where is Tibet?,西藏在哪里？,,,practice/dialogues/grade6b/grade6b_unit6_lesson3_c_line11.mp3,data/dialogues/textbook/grade6b/unit6.json
+dialogue,六年级下册,Unit 6 Lesson 3 C课文,line,12,B,B,female,It's in the southwest of China.,它在中国西南部。,,,practice/dialogues/grade6b/grade6b_unit6_lesson3_c_line12.mp3,data/dialogues/textbook/grade6b/unit6.json
+dialogue,六年级下册,Unit 6 Lesson 3 C课文,line,13,A,A,male,What did they do in Tibet?,他们在西藏做了什么？,,,practice/dialogues/grade6b/grade6b_unit6_lesson3_c_line13.mp3,data/dialogues/textbook/grade6b/unit6.json
+dialogue,六年级下册,Unit 6 Lesson 3 C课文,line,14,B,B,female,They visited the Potala Palace and took many photos.,他们参观了布达拉宫，还拍了很多照片。,,,practice/dialogues/grade6b/grade6b_unit6_lesson3_c_line14.mp3,data/dialogues/textbook/grade6b/unit6.json
+dialogue,六年级下册,Unit 6 Project Time B环节,line,1,A,A,male,Let's make a postcard from London.,我们来做一张来自伦敦的明信片吧。,,,practice/dialogues/grade6b/grade6b_unit6_project_time_b_line01.mp3,data/dialogues/textbook/grade6b/unit6.json
+dialogue,六年级下册,Unit 6 Project Time B环节,line,2,B,B,female,Great! What is London famous for?,好啊！伦敦以什么闻名？,,,practice/dialogues/grade6b/grade6b_unit6_project_time_b_line02.mp3,data/dialogues/textbook/grade6b/unit6.json
+dialogue,六年级下册,Unit 6 Project Time B环节,line,3,A,A,male,"It is famous for Big Ben, Tower Bridge and Buckingham Palace.",它以大本钟、塔桥和白金汉宫闻名。,,,practice/dialogues/grade6b/grade6b_unit6_project_time_b_line03.mp3,data/dialogues/textbook/grade6b/unit6.json
+dialogue,六年级下册,Unit 6 Project Time B环节,line,4,B,B,female,How can we get there?,我们怎么去那里？,,,practice/dialogues/grade6b/grade6b_unit6_project_time_b_line04.mp3,data/dialogues/textbook/grade6b/unit6.json
+dialogue,六年级下册,Unit 6 Project Time B环节,line,5,A,A,male,We can get there by plane.,我们可以坐飞机去。,,,practice/dialogues/grade6b/grade6b_unit6_project_time_b_line05.mp3,data/dialogues/textbook/grade6b/unit6.json
+dialogue,六年级下册,Unit 6 Project Time B环节,line,6,B,B,female,What can we do there?,我们在那里可以做什么？,,,practice/dialogues/grade6b/grade6b_unit6_project_time_b_line06.mp3,data/dialogues/textbook/grade6b/unit6.json
+dialogue,六年级下册,Unit 6 Project Time B环节,line,7,A,A,male,We can visit museums and buy English books.,我们可以参观博物馆，还可以买英文书。,,,practice/dialogues/grade6b/grade6b_unit6_project_time_b_line07.mp3,data/dialogues/textbook/grade6b/unit6.json
+dialogue,六年级下册,Unit 6 Project Time B环节,line,8,B,B,female,What food can we eat there?,我们在那里可以吃什么？,,,practice/dialogues/grade6b/grade6b_unit6_project_time_b_line08.mp3,data/dialogues/textbook/grade6b/unit6.json
+dialogue,六年级下册,Unit 6 Project Time B环节,line,9,A,A,male,We can try fish and chips.,我们可以尝试炸鱼薯条。,,,practice/dialogues/grade6b/grade6b_unit6_project_time_b_line09.mp3,data/dialogues/textbook/grade6b/unit6.json
+dialogue,六年级下册,Unit 6 Project Time B环节,line,10,B,B,female,Great! Let's write our postcard now.,太好了！现在我们来写明信片。,,,practice/dialogues/grade6b/grade6b_unit6_project_time_b_line10.mp3,data/dialogues/textbook/grade6b/unit6.json
+dialogue,六年级下册,Unit 6 Project Time C环节,line,1,A,A,male,"Hi Yaoyao, I'm now in Haikou.",嗨，Yaoyao，我现在在海口。,,,practice/dialogues/grade6b/grade6b_unit6_project_time_c_line01.mp3,data/dialogues/textbook/grade6b/unit6.json
+dialogue,六年级下册,Unit 6 Project Time C环节,line,2,B,B,female,What did you do there?,你在那里做了什么？,,,practice/dialogues/grade6b/grade6b_unit6_project_time_c_line02.mp3,data/dialogues/textbook/grade6b/unit6.json
+dialogue,六年级下册,Unit 6 Project Time C环节,line,3,A,A,male,I went for a walk by the seaside this morning.,今天早上我去海边散步了。,,,practice/dialogues/grade6b/grade6b_unit6_project_time_c_line03.mp3,data/dialogues/textbook/grade6b/unit6.json
+dialogue,六年级下册,Unit 6 Project Time C环节,line,4,A,A,male,I didn't swim in the sea. I just sat by the seaside and put my feet in the sea.,我没有下海游泳，只是坐在海边把脚放进海水里。,,,practice/dialogues/grade6b/grade6b_unit6_project_time_c_line04.mp3,data/dialogues/textbook/grade6b/unit6.json
+dialogue,六年级下册,Unit 6 Project Time C环节,line,5,A,A,male,The sea water was so warm. A wave came and got me all wet.,海水很温暖。一个浪打来，把我全身弄湿了。,,,practice/dialogues/grade6b/grade6b_unit6_project_time_c_line05.mp3,data/dialogues/textbook/grade6b/unit6.json
+dialogue,六年级下册,Unit 6 Project Time C环节,line,6,B,B,female,"Hi Lily, I'm now in London.",嗨，Lily，我现在在伦敦。,,,practice/dialogues/grade6b/grade6b_unit6_project_time_c_line06.mp3,data/dialogues/textbook/grade6b/unit6.json
+dialogue,六年级下册,Unit 6 Project Time C环节,line,7,B,B,female,There are lots of interesting places to see here.,这里有很多有趣的地方可以看。,,,practice/dialogues/grade6b/grade6b_unit6_project_time_c_line07.mp3,data/dialogues/textbook/grade6b/unit6.json
+dialogue,六年级下册,Unit 6 Project Time C环节,line,8,B,B,female,"I visited Big Ben, Tower Bridge and Buckingham Palace.",我参观了大本钟、塔桥和白金汉宫。,,,practice/dialogues/grade6b/grade6b_unit6_project_time_c_line08.mp3,data/dialogues/textbook/grade6b/unit6.json
+dialogue,六年级下册,Unit 6 Project Time C环节,line,9,B,B,female,"There are lots of bookshops here, too. I bought many English books.",这里还有很多书店。我买了很多英文书。,,,practice/dialogues/grade6b/grade6b_unit6_project_time_c_line09.mp3,data/dialogues/textbook/grade6b/unit6.json
+dialogue,六年级下册,Unit 6 Project Time C环节,line,10,B,B,female,I will give you some of them when I'm back.,我回来后会送你几本。,,,practice/dialogues/grade6b/grade6b_unit6_project_time_c_line10.mp3,data/dialogues/textbook/grade6b/unit6.json

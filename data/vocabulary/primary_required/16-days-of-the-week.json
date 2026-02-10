@@ -1,0 +1,77 @@
+{
+  "subCategory": "小学必背单词 星期 (Days of the Week)",
+  "words": [
+    {
+      "word": "Monday",
+      "phonetic": "/'mʌndeɪ/",
+      "translation": "星期一",
+      "word_audio": "practice/primary_required/words/16-days-of-the-week-monday.mp3",
+      "sentence": "We have a music class on Monday.",
+      "sentence_translation": "星期一我们有一节音乐课。",
+      "sentence_audio": "practice/primary_required/sentences/16-days-of-the-week-monday.mp3"
+    },
+    {
+      "word": "Tuesday",
+      "phonetic": "/'tju:zdeɪ/",
+      "translation": "星期二",
+      "word_audio": "practice/primary_required/words/16-days-of-the-week-tuesday.mp3",
+      "sentence": "My birthday is on Tuesday.",
+      "sentence_translation": "我的生日在星期二。",
+      "sentence_audio": "practice/primary_required/sentences/16-days-of-the-week-tuesday.mp3"
+    },
+    {
+      "word": "Wednesday",
+      "phonetic": "/'wenzdeɪ/",
+      "translation": "星期三",
+      "word_audio": "practice/primary_required/words/16-days-of-the-week-wednesday.mp3",
+      "sentence": "Wednesday is a great day!",
+      "sentence_translation": "星期三是很棒的一天！",
+      "sentence_audio": "practice/primary_required/sentences/16-days-of-the-week-wednesday.mp3"
+    },
+    {
+      "word": "Thursday",
+      "phonetic": "/'θzz:deɪ/",
+      "translation": "星期四",
+      "word_audio": "practice/primary_required/words/16-days-of-the-week-thursday.mp3",
+      "sentence": "There is a farewell party on Thursday.",
+      "sentence_translation": "星期四有一场告别派对。",
+      "sentence_audio": "practice/primary_required/sentences/16-days-of-the-week-thursday.mp3"
+    },
+    {
+      "word": "Friday",
+      "phonetic": "/'fraɪdeɪ/",
+      "translation": "星期五",
+      "word_audio": "practice/primary_required/words/16-days-of-the-week-friday.mp3",
+      "sentence": "We will come back this Friday.",
+      "sentence_translation": "我们将在这个星期五回来。",
+      "sentence_audio": "practice/primary_required/sentences/16-days-of-the-week-friday.mp3"
+    },
+    {
+      "word": "Saturday",
+      "phonetic": "/'sætədeɪ/",
+      "translation": "星期六",
+      "word_audio": "practice/primary_required/words/16-days-of-the-week-saturday.mp3",
+      "sentence": "I'm going to read a book this Saturday.",
+      "sentence_translation": "我这个星期六打算读书。",
+      "sentence_audio": "practice/primary_required/sentences/16-days-of-the-week-saturday.mp3"
+    },
+    {
+      "word": "Sunday",
+      "phonetic": "/'sʌndeɪ/",
+      "translation": "星期日",
+      "word_audio": "practice/primary_required/words/16-days-of-the-week-sunday.mp3",
+      "sentence": "Sunday is the first day of a week.",
+      "sentence_translation": "星期日是一周的第一天。",
+      "sentence_audio": "practice/primary_required/sentences/16-days-of-the-week-sunday.mp3"
+    },
+    {
+      "word": "weekend",
+      "phonetic": "/ˌwi:k'end/",
+      "translation": "周末",
+      "word_audio": "practice/primary_required/words/16-days-of-the-week-weekend.mp3",
+      "sentence": "I will visit my grandpa this weekend.",
+      "sentence_translation": "这个周末我将去看望我的(外)祖父。",
+      "sentence_audio": "practice/primary_required/sentences/16-days-of-the-week-weekend.mp3"
+    }
+  ]
+}

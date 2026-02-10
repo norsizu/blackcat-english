@@ -1,0 +1,473 @@
+{
+  "subCategory": "高频词汇 Level 2",
+  "words": [
+    {
+      "word": "this",
+      "phonetic": "",
+      "translation": "这个",
+      "word_audio": "practice/high_frequency/words/02-level-2-this.mp3",
+      "sentence": "I sit at this desk.",
+      "sentence_translation": "我坐在这张桌子旁。",
+      "sentence_audio": "practice/high_frequency/sentences/02-level-2-this.mp3"
+    },
+    {
+      "word": "that",
+      "phonetic": "",
+      "translation": "那个",
+      "word_audio": "practice/high_frequency/words/02-level-2-that.mp3",
+      "sentence": "That cat is in a box.",
+      "sentence_translation": "那只猫在盒子里。",
+      "sentence_audio": "practice/high_frequency/sentences/02-level-2-that.mp3"
+    },
+    {
+      "word": "who",
+      "phonetic": "",
+      "translation": "谁",
+      "word_audio": "practice/high_frequency/words/02-level-2-who.mp3",
+      "sentence": "Who says, \"Hoot\"? The answer is an owl!",
+      "sentence_translation": "谁说“Hoot”？答案是猫头鹰！",
+      "sentence_audio": "practice/high_frequency/sentences/02-level-2-who.mp3"
+    },
+    {
+      "word": "there",
+      "phonetic": "",
+      "translation": "那里",
+      "word_audio": "practice/high_frequency/words/02-level-2-there.mp3",
+      "sentence": "There is a bus in the street.",
+      "sentence_translation": "街上有一辆公共汽车。",
+      "sentence_audio": "practice/high_frequency/sentences/02-level-2-there.mp3"
+    },
+    {
+      "word": "was",
+      "phonetic": "",
+      "translation": "是，is/am的过去式",
+      "word_audio": "practice/high_frequency/words/02-level-2-was.mp3",
+      "sentence": "I was dressed like a cat for Halloween.",
+      "sentence_translation": "万圣节我打扮成了一只猫。",
+      "sentence_audio": "practice/high_frequency/sentences/02-level-2-was.mp3"
+    },
+    {
+      "word": "they",
+      "phonetic": "",
+      "translation": "他们",
+      "word_audio": "practice/high_frequency/words/02-level-2-they.mp3",
+      "sentence": "They are my parents.",
+      "sentence_translation": "他们是我的父母。",
+      "sentence_audio": "practice/high_frequency/sentences/02-level-2-they.mp3"
+    },
+    {
+      "word": "white",
+      "phonetic": "",
+      "translation": "白色",
+      "word_audio": "practice/high_frequency/words/02-level-2-white.mp3",
+      "sentence": "The zebra is black and white.",
+      "sentence_translation": "斑马是黑白相间的。",
+      "sentence_audio": "practice/high_frequency/sentences/02-level-2-white.mp3"
+    },
+    {
+      "word": "too",
+      "phonetic": "",
+      "translation": "也；太",
+      "word_audio": "practice/high_frequency/words/02-level-2-too.mp3",
+      "sentence": "It is too hot.",
+      "sentence_translation": "太热了。",
+      "sentence_audio": "practice/high_frequency/sentences/02-level-2-too.mp3"
+    },
+    {
+      "word": "under",
+      "phonetic": "",
+      "translation": "在……下面",
+      "word_audio": "practice/high_frequency/words/02-level-2-under.mp3",
+      "sentence": "The dog is under the chair.",
+      "sentence_translation": "狗在椅子下面。",
+      "sentence_audio": "practice/high_frequency/sentences/02-level-2-under.mp3"
+    },
+    {
+      "word": "am",
+      "phonetic": "",
+      "translation": "是",
+      "word_audio": "practice/high_frequency/words/02-level-2-am.mp3",
+      "sentence": "I am a crocodile.",
+      "sentence_translation": "我是一只鳄鱼。",
+      "sentence_audio": "practice/high_frequency/sentences/02-level-2-am.mp3"
+    },
+    {
+      "word": "want",
+      "phonetic": "",
+      "translation": "想要",
+      "word_audio": "practice/high_frequency/words/02-level-2-want.mp3",
+      "sentence": "I want to buy some drinks.",
+      "sentence_translation": "我想买些饮料。",
+      "sentence_audio": "practice/high_frequency/sentences/02-level-2-want.mp3"
+    },
+    {
+      "word": "are",
+      "phonetic": "",
+      "translation": "是",
+      "word_audio": "practice/high_frequency/words/02-level-2-are.mp3",
+      "sentence": "We are dancers.",
+      "sentence_translation": "我们是舞者。",
+      "sentence_audio": "practice/high_frequency/sentences/02-level-2-are.mp3"
+    },
+    {
+      "word": "well",
+      "phonetic": "",
+      "translation": "好",
+      "word_audio": "practice/high_frequency/words/02-level-2-well.mp3",
+      "sentence": "I can sing very well.",
+      "sentence_translation": "我歌唱得很好。",
+      "sentence_audio": "practice/high_frequency/sentences/02-level-2-well.mp3"
+    },
+    {
+      "word": "at",
+      "phonetic": "",
+      "translation": "在",
+      "word_audio": "practice/high_frequency/words/02-level-2-at.mp3",
+      "sentence": "There are books at school.",
+      "sentence_translation": "学校里有书。",
+      "sentence_audio": "practice/high_frequency/sentences/02-level-2-at.mp3"
+    },
+    {
+      "word": "all",
+      "phonetic": "",
+      "translation": "全部",
+      "word_audio": "practice/high_frequency/words/02-level-2-all.mp3",
+      "sentence": "We all love reading.",
+      "sentence_translation": "我们都爱阅读。",
+      "sentence_audio": "practice/high_frequency/sentences/02-level-2-all.mp3"
+    },
+    {
+      "word": "ate",
+      "phonetic": "",
+      "translation": "吃，eat的过去式",
+      "word_audio": "practice/high_frequency/words/02-level-2-ate.mp3",
+      "sentence": "I ate all the cake.",
+      "sentence_translation": "我吃了所有的蛋糕。",
+      "sentence_audio": "practice/high_frequency/sentences/02-level-2-ate.mp3"
+    },
+    {
+      "word": "be",
+      "phonetic": "",
+      "translation": "成为；是",
+      "word_audio": "practice/high_frequency/words/02-level-2-be.mp3",
+      "sentence": "I want to be a fireman!",
+      "sentence_translation": "我想成为一名消防员！",
+      "sentence_audio": "practice/high_frequency/sentences/02-level-2-be.mp3"
+    },
+    {
+      "word": "come",
+      "phonetic": "",
+      "translation": "来",
+      "word_audio": "practice/high_frequency/words/02-level-2-come.mp3",
+      "sentence": "I want you to come to my house.",
+      "sentence_translation": "我想让你来我家。",
+      "sentence_audio": "practice/high_frequency/sentences/02-level-2-come.mp3"
+    },
+    {
+      "word": "black",
+      "phonetic": "",
+      "translation": "黑色",
+      "word_audio": "practice/high_frequency/words/02-level-2-black.mp3",
+      "sentence": "I saw a black bear.",
+      "sentence_translation": "我看见了一只黑熊。",
+      "sentence_audio": "practice/high_frequency/sentences/02-level-2-black.mp3"
+    },
+    {
+      "word": "did",
+      "phonetic": "",
+      "translation": "做，do的过去式",
+      "word_audio": "practice/high_frequency/words/02-level-2-did.mp3",
+      "sentence": "The dog did it.",
+      "sentence_translation": "是狗干的。",
+      "sentence_audio": "practice/high_frequency/sentences/02-level-2-did.mp3"
+    },
+    {
+      "word": "brown",
+      "phonetic": "",
+      "translation": "棕色",
+      "word_audio": "practice/high_frequency/words/02-level-2-brown.mp3",
+      "sentence": "The peanuts are brown.",
+      "sentence_translation": "花生是棕色的。",
+      "sentence_audio": "practice/high_frequency/sentences/02-level-2-brown.mp3"
+    },
+    {
+      "word": "do",
+      "phonetic": "",
+      "translation": "做",
+      "word_audio": "practice/high_frequency/words/02-level-2-do.mp3",
+      "sentence": "Do you like to baa? Yes, I do!",
+      "sentence_translation": "你喜欢咩咩叫吗？是的，我喜欢！",
+      "sentence_audio": "practice/high_frequency/sentences/02-level-2-do.mp3"
+    },
+    {
+      "word": "but",
+      "phonetic": "",
+      "translation": "但是",
+      "word_audio": "practice/high_frequency/words/02-level-2-but.mp3",
+      "sentence": "It is snowy, but I love it.",
+      "sentence_translation": "下雪了，但我喜欢。",
+      "sentence_audio": "practice/high_frequency/sentences/02-level-2-but.mp3"
+    },
+    {
+      "word": "eat",
+      "phonetic": "",
+      "translation": "吃",
+      "word_audio": "practice/high_frequency/words/02-level-2-eat.mp3",
+      "sentence": "It's time to eat.",
+      "sentence_translation": "该吃饭了。",
+      "sentence_audio": "practice/high_frequency/sentences/02-level-2-eat.mp3"
+    },
+    {
+      "word": "four",
+      "phonetic": "",
+      "translation": "四",
+      "word_audio": "practice/high_frequency/words/02-level-2-four.mp3",
+      "sentence": "I am four years old.",
+      "sentence_translation": "我四岁了。",
+      "sentence_audio": "practice/high_frequency/sentences/02-level-2-four.mp3"
+    },
+    {
+      "word": "he",
+      "phonetic": "",
+      "translation": "他",
+      "word_audio": "practice/high_frequency/words/02-level-2-he.mp3",
+      "sentence": "He is my brother.",
+      "sentence_translation": "他是我的哥哥。",
+      "sentence_audio": "practice/high_frequency/sentences/02-level-2-he.mp3"
+    },
+    {
+      "word": "get",
+      "phonetic": "",
+      "translation": "得到",
+      "word_audio": "practice/high_frequency/words/02-level-2-get.mp3",
+      "sentence": "Can I get a lollipop?",
+      "sentence_translation": "我能得到一根棒棒糖吗？",
+      "sentence_audio": "practice/high_frequency/sentences/02-level-2-get.mp3"
+    },
+    {
+      "word": "into",
+      "phonetic": "",
+      "translation": "进入……里面",
+      "word_audio": "practice/high_frequency/words/02-level-2-into.mp3",
+      "sentence": "I fall into the hole.",
+      "sentence_translation": "我掉进了洞里。",
+      "sentence_audio": "practice/high_frequency/sentences/02-level-2-into.mp3"
+    },
+    {
+      "word": "good",
+      "phonetic": "",
+      "translation": "好的",
+      "word_audio": "practice/high_frequency/words/02-level-2-good.mp3",
+      "sentence": "My lunch is good.",
+      "sentence_translation": "我的午餐很好吃。",
+      "sentence_audio": "practice/high_frequency/sentences/02-level-2-good.mp3"
+    },
+    {
+      "word": "like",
+      "phonetic": "",
+      "translation": "喜欢；像",
+      "word_audio": "practice/high_frequency/words/02-level-2-like.mp3",
+      "sentence": "She looks like a student.",
+      "sentence_translation": "她看起来像个学生。",
+      "sentence_audio": "practice/high_frequency/sentences/02-level-2-like.mp3"
+    },
+    {
+      "word": "have",
+      "phonetic": "",
+      "translation": "有",
+      "word_audio": "practice/high_frequency/words/02-level-2-have.mp3",
+      "sentence": "Do you have a pet dog?",
+      "sentence_translation": "你有一只宠物狗吗？",
+      "sentence_audio": "practice/high_frequency/sentences/02-level-2-have.mp3"
+    },
+    {
+      "word": "must",
+      "phonetic": "",
+      "translation": "必须",
+      "word_audio": "practice/high_frequency/words/02-level-2-must.mp3",
+      "sentence": "You must brush your teeth before going to bed.",
+      "sentence_translation": "你睡觉前必须刷牙。",
+      "sentence_audio": "practice/high_frequency/sentences/02-level-2-must.mp3"
+    },
+    {
+      "word": "no",
+      "phonetic": "",
+      "translation": "不；没有",
+      "word_audio": "practice/high_frequency/words/02-level-2-no.mp3",
+      "sentence": "There are no pets allowed.",
+      "sentence_translation": "不允许携带宠物。",
+      "sentence_audio": "practice/high_frequency/sentences/02-level-2-no.mp3"
+    },
+    {
+      "word": "new",
+      "phonetic": "",
+      "translation": "新的",
+      "word_audio": "practice/high_frequency/words/02-level-2-new.mp3",
+      "sentence": "I got a new bike.",
+      "sentence_translation": "我有一辆新自行车。",
+      "sentence_audio": "practice/high_frequency/sentences/02-level-2-new.mp3"
+    },
+    {
+      "word": "on",
+      "phonetic": "",
+      "translation": "在……上面",
+      "word_audio": "practice/high_frequency/words/02-level-2-on.mp3",
+      "sentence": "It rains on me.",
+      "sentence_translation": "雨淋在我身上。",
+      "sentence_audio": "practice/high_frequency/sentences/02-level-2-on.mp3"
+    },
+    {
+      "word": "now",
+      "phonetic": "",
+      "translation": "现在",
+      "word_audio": "practice/high_frequency/words/02-level-2-now.mp3",
+      "sentence": "It's time to sleep now.",
+      "sentence_translation": "现在该睡觉了。",
+      "sentence_audio": "practice/high_frequency/sentences/02-level-2-now.mp3"
+    },
+    {
+      "word": "our",
+      "phonetic": "",
+      "translation": "我们的",
+      "word_audio": "practice/high_frequency/words/02-level-2-our.mp3",
+      "sentence": "This is our room.",
+      "sentence_translation": "这是我们的房间。",
+      "sentence_audio": "practice/high_frequency/sentences/02-level-2-our.mp3"
+    },
+    {
+      "word": "out",
+      "phonetic": "",
+      "translation": "外面",
+      "word_audio": "practice/high_frequency/words/02-level-2-out.mp3",
+      "sentence": "Let's go out and see the sunset.",
+      "sentence_translation": "让我们出去看日落。",
+      "sentence_audio": "practice/high_frequency/sentences/02-level-2-out.mp3"
+    },
+    {
+      "word": "please",
+      "phonetic": "",
+      "translation": "请",
+      "word_audio": "practice/high_frequency/words/02-level-2-please.mp3",
+      "sentence": "May I please have some more?",
+      "sentence_translation": "请问我可以再要一点吗？",
+      "sentence_audio": "practice/high_frequency/sentences/02-level-2-please.mp3"
+    },
+    {
+      "word": "pretty",
+      "phonetic": "",
+      "translation": "漂亮的",
+      "word_audio": "practice/high_frequency/words/02-level-2-pretty.mp3",
+      "sentence": "You look pretty.",
+      "sentence_translation": "你看起来很漂亮。",
+      "sentence_audio": "practice/high_frequency/sentences/02-level-2-pretty.mp3"
+    },
+    {
+      "word": "ran",
+      "phonetic": "",
+      "translation": "跑，run的过去式",
+      "word_audio": "practice/high_frequency/words/02-level-2-ran.mp3",
+      "sentence": "I ran very fast before.",
+      "sentence_translation": "我以前跑得很快。",
+      "sentence_audio": "practice/high_frequency/sentences/02-level-2-ran.mp3"
+    },
+    {
+      "word": "she",
+      "phonetic": "",
+      "translation": "她",
+      "word_audio": "practice/high_frequency/words/02-level-2-she.mp3",
+      "sentence": "She is my sister.",
+      "sentence_translation": "她是我的姐姐。",
+      "sentence_audio": "practice/high_frequency/sentences/02-level-2-she.mp3"
+    },
+    {
+      "word": "ride",
+      "phonetic": "",
+      "translation": "骑",
+      "word_audio": "practice/high_frequency/words/02-level-2-ride.mp3",
+      "sentence": "I can ride my bike.",
+      "sentence_translation": "我会骑自行车。",
+      "sentence_audio": "practice/high_frequency/sentences/02-level-2-ride.mp3"
+    },
+    {
+      "word": "so",
+      "phonetic": "",
+      "translation": "如此；所以",
+      "word_audio": "practice/high_frequency/words/02-level-2-so.mp3",
+      "sentence": "The rainbow is so beautiful.",
+      "sentence_translation": "彩虹真漂亮。",
+      "sentence_audio": "practice/high_frequency/sentences/02-level-2-so.mp3"
+    },
+    {
+      "word": "saw",
+      "phonetic": "",
+      "translation": "看见，see的过去式",
+      "word_audio": "practice/high_frequency/words/02-level-2-saw.mp3",
+      "sentence": "I saw a giraffe.",
+      "sentence_translation": "我看见了一只长颈鹿。",
+      "sentence_audio": "practice/high_frequency/sentences/02-level-2-saw.mp3"
+    },
+    {
+      "word": "with",
+      "phonetic": "",
+      "translation": "和……一起",
+      "word_audio": "practice/high_frequency/words/02-level-2-with.mp3",
+      "sentence": "Here is a dog with a phone.",
+      "sentence_translation": "这是一只拿着电话的狗。",
+      "sentence_audio": "practice/high_frequency/sentences/02-level-2-with.mp3"
+    },
+    {
+      "word": "say",
+      "phonetic": "",
+      "translation": "说",
+      "word_audio": "practice/high_frequency/words/02-level-2-say.mp3",
+      "sentence": "Mom let me say hello to that uncle.",
+      "sentence_translation": "妈妈让我向那个叔叔问好。",
+      "sentence_audio": "practice/high_frequency/sentences/02-level-2-say.mp3"
+    },
+    {
+      "word": "yes",
+      "phonetic": "",
+      "translation": "是的",
+      "word_audio": "practice/high_frequency/words/02-level-2-yes.mp3",
+      "sentence": "Yes, I'd like more.",
+      "sentence_translation": "是的，我还想要。",
+      "sentence_audio": "practice/high_frequency/sentences/02-level-2-yes.mp3"
+    },
+    {
+      "word": "what",
+      "phonetic": "",
+      "translation": "什么",
+      "word_audio": "practice/high_frequency/words/02-level-2-what.mp3",
+      "sentence": "What time is it? It is time to paint.",
+      "sentence_translation": "现在几点了？是画画的时间了。",
+      "sentence_audio": "practice/high_frequency/sentences/02-level-2-what.mp3"
+    },
+    {
+      "word": "went",
+      "phonetic": "",
+      "translation": "去，go的过去式",
+      "word_audio": "practice/high_frequency/words/02-level-2-went.mp3",
+      "sentence": "I went down the slide.",
+      "sentence_translation": "我滑下了滑梯。",
+      "sentence_audio": "practice/high_frequency/sentences/02-level-2-went.mp3"
+    },
+    {
+      "word": "soon",
+      "phonetic": "",
+      "translation": "很快；不久",
+      "word_audio": "practice/high_frequency/words/02-level-2-soon.mp3",
+      "sentence": "The cake will be done soon.",
+      "sentence_translation": "蛋糕很快就做好了。",
+      "sentence_audio": "practice/high_frequency/sentences/02-level-2-soon.mp3"
+    },
+    {
+      "word": "will",
+      "phonetic": "",
+      "translation": "将要",
+      "word_audio": "practice/high_frequency/words/02-level-2-will.mp3",
+      "sentence": "A caterpillar will grow up to be a butterfly.",
+      "sentence_translation": "毛毛虫会长大变成蝴蝶。",
+      "sentence_audio": "practice/high_frequency/sentences/02-level-2-will.mp3"
+    }
+  ]
+}

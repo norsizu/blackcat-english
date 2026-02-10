@@ -1,0 +1,158 @@
+{
+  "subCategory": "小学必背单词 景物 (Scenery) / 自然 (Nature)",
+  "words": [
+    {
+      "word": "river",
+      "phonetic": "/'rɪvə(r)/",
+      "translation": "河流",
+      "word_audio": "practice/primary_required/words/12-scenery-river.mp3",
+      "sentence": "There is a boat on the river.",
+      "sentence_translation": "河面上有一只小船。",
+      "sentence_audio": "practice/primary_required/sentences/12-scenery-river.mp3"
+    },
+    {
+      "word": "lake",
+      "phonetic": "/leɪk/",
+      "translation": "湖泊",
+      "word_audio": "practice/primary_required/words/12-scenery-lake.mp3",
+      "sentence": "There is a restaurant beside the lake.",
+      "sentence_translation": "湖边有个饭店。",
+      "sentence_audio": "practice/primary_required/sentences/12-scenery-lake.mp3"
+    },
+    {
+      "word": "stream",
+      "phonetic": "/stri:m/",
+      "translation": "小溪",
+      "word_audio": "practice/primary_required/words/12-scenery-stream.mp3",
+      "sentence": "The stream is very clean.",
+      "sentence_translation": "这条小溪非常清澈。",
+      "sentence_audio": "practice/primary_required/sentences/12-scenery-stream.mp3"
+    },
+    {
+      "word": "forest",
+      "phonetic": "/'fɒrɪst/",
+      "translation": "森林",
+      "word_audio": "practice/primary_required/words/12-scenery-forest.mp3",
+      "sentence": "Mr Tiger lives in the forest.",
+      "sentence_translation": "老虎先生住在森林里。",
+      "sentence_audio": "practice/primary_required/sentences/12-scenery-forest.mp3"
+    },
+    {
+      "word": "path",
+      "phonetic": "/pɑ:θ/",
+      "translation": "小路",
+      "word_audio": "practice/primary_required/words/12-scenery-path.mp3",
+      "sentence": "There is a path near our school.",
+      "sentence_translation": "我们学校附近有一条小路。",
+      "sentence_audio": "practice/primary_required/sentences/12-scenery-path.mp3"
+    },
+    {
+      "word": "road",
+      "phonetic": "/rəʊd/",
+      "translation": "马路",
+      "word_audio": "practice/primary_required/words/12-scenery-road.mp3",
+      "sentence": "I saw a little rabbit beside the road.",
+      "sentence_translation": "我在路边看到了一只小兔子。",
+      "sentence_audio": "practice/primary_required/sentences/12-scenery-road.mp3"
+    },
+    {
+      "word": "house",
+      "phonetic": "/haʊs/",
+      "translation": "房子",
+      "word_audio": "practice/primary_required/words/12-scenery-house.mp3",
+      "sentence": "There is a nature park near the house.",
+      "sentence_translation": "这个房子附近有个自然公园。",
+      "sentence_audio": "practice/primary_required/sentences/12-scenery-house.mp3"
+    },
+    {
+      "word": "bridge",
+      "phonetic": "/brɪdʒ/",
+      "translation": "桥",
+      "word_audio": "practice/primary_required/words/12-scenery-bridge.mp3",
+      "sentence": "There is a bridge over the river.",
+      "sentence_translation": "河面上有一座桥。",
+      "sentence_audio": "practice/primary_required/sentences/12-scenery-bridge.mp3"
+    },
+    {
+      "word": "building",
+      "phonetic": "/'bɪldɪŋ/",
+      "translation": "建筑物",
+      "word_audio": "practice/primary_required/words/12-scenery-building.mp3",
+      "sentence": "There are some tall buildings in the nature park.",
+      "sentence_translation": "自然公园有些高楼。",
+      "sentence_audio": "practice/primary_required/sentences/12-scenery-building.mp3"
+    },
+    {
+      "word": "rain",
+      "phonetic": "/reɪn/",
+      "translation": "雨",
+      "word_audio": "practice/primary_required/words/12-scenery-rain.mp3",
+      "sentence": "I want to walk in the rain.",
+      "sentence_translation": "我想在雨中漫步。",
+      "sentence_audio": "practice/primary_required/sentences/12-scenery-rain.mp3"
+    },
+    {
+      "word": "cloud",
+      "phonetic": "/klaʊd/",
+      "translation": "云",
+      "word_audio": "practice/primary_required/words/12-scenery-cloud.mp3",
+      "sentence": "There are many dark clouds in the sky.",
+      "sentence_translation": "天空乌云密布。",
+      "sentence_audio": "practice/primary_required/sentences/12-scenery-cloud.mp3"
+    },
+    {
+      "word": "sun",
+      "phonetic": "/sʌn/",
+      "translation": "太阳",
+      "word_audio": "practice/primary_required/words/12-scenery-sun.mp3",
+      "sentence": "The sun is shining.",
+      "sentence_translation": "阳光明媚。",
+      "sentence_audio": "practice/primary_required/sentences/12-scenery-sun.mp3"
+    },
+    {
+      "word": "mountain",
+      "phonetic": "/'maʊntən/",
+      "translation": "大山",
+      "word_audio": "practice/primary_required/words/12-scenery-mountain.mp3",
+      "sentence": "In the park there is a high mountain.",
+      "sentence_translation": "公园里有一座高山。",
+      "sentence_audio": "practice/primary_required/sentences/12-scenery-mountain.mp3"
+    },
+    {
+      "word": "sky",
+      "phonetic": "/skaɪ/",
+      "translation": "天空",
+      "word_audio": "practice/primary_required/words/12-scenery-sky.mp3",
+      "sentence": "Look at the blue sky.",
+      "sentence_translation": "看那蓝蓝的天。",
+      "sentence_audio": "practice/primary_required/sentences/12-scenery-sky.mp3"
+    },
+    {
+      "word": "rainbow",
+      "phonetic": "/'reɪnbəʊ/",
+      "translation": "彩虹",
+      "word_audio": "practice/primary_required/words/12-scenery-rainbow.mp3",
+      "sentence": "The little girl can draw a rainbow.",
+      "sentence_translation": "这个小女孩会画彩虹。",
+      "sentence_audio": "practice/primary_required/sentences/12-scenery-rainbow.mp3"
+    },
+    {
+      "word": "wind",
+      "phonetic": "/wɪnd/",
+      "translation": "风",
+      "word_audio": "practice/primary_required/words/12-scenery-wind.mp3",
+      "sentence": "The wind is so strong today.",
+      "sentence_translation": "今天风很大。",
+      "sentence_audio": "practice/primary_required/sentences/12-scenery-wind.mp3"
+    },
+    {
+      "word": "air",
+      "phonetic": "/eə(r)/",
+      "translation": "空气",
+      "word_audio": "practice/primary_required/words/12-scenery-air.mp3",
+      "sentence": "The air is fresh in the countryside.",
+      "sentence_translation": "乡下的空气很新鲜。",
+      "sentence_audio": "practice/primary_required/sentences/12-scenery-air.mp3"
+    }
+  ]
+}

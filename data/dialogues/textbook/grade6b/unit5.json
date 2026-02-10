@@ -1,0 +1,599 @@
+{
+  "grade": "六年级",
+  "semester": "下册",
+  "unit": "Unit 5",
+  "dialogues": [
+    {
+      "id": "grade6b_unit5_lesson1_lets_talk_b_favourite_seasons",
+      "title": "Let's Talk B - Favourite Seasons",
+      "category": "六年级",
+      "grade": "六年级",
+      "semester": "下册",
+      "unit": "Unit 5",
+      "lesson": "Lesson 1",
+      "scene": "B环节",
+      "roles": [
+        {
+          "id": "A",
+          "name": "A",
+          "avatar": null,
+          "voice_gender": "male"
+        },
+        {
+          "id": "B",
+          "name": "B",
+          "avatar": null,
+          "voice_gender": "female"
+        }
+      ],
+      "lines": [
+        {
+          "role": "A",
+          "voice_gender": "male",
+          "text": "What's Ted's favourite season?",
+          "translation": "Ted 最喜欢的季节是什么？",
+          "audio": "practice/dialogues/grade6b/grade6b_unit5_lesson1_b_line01.mp3"
+        },
+        {
+          "role": "B",
+          "voice_gender": "female",
+          "text": "Summer.",
+          "translation": "夏天。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit5_lesson1_b_line02.mp3"
+        },
+        {
+          "role": "A",
+          "voice_gender": "male",
+          "text": "What's the weather like in summer in Toronto?",
+          "translation": "多伦多夏天的天气怎么样？",
+          "audio": "practice/dialogues/grade6b/grade6b_unit5_lesson1_b_line03.mp3"
+        },
+        {
+          "role": "B",
+          "voice_gender": "female",
+          "text": "It's hot and rainy.",
+          "translation": "炎热又多雨。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit5_lesson1_b_line04.mp3"
+        },
+        {
+          "role": "A",
+          "voice_gender": "male",
+          "text": "What does Ted do in summer in Toronto?",
+          "translation": "Ted 在多伦多夏天会做什么？",
+          "audio": "practice/dialogues/grade6b/grade6b_unit5_lesson1_b_line05.mp3"
+        },
+        {
+          "role": "B",
+          "voice_gender": "female",
+          "text": "He goes swimming and plays baseball.",
+          "translation": "他去游泳，还打棒球。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit5_lesson1_b_line06.mp3"
+        },
+        {
+          "role": "A",
+          "voice_gender": "male",
+          "text": "What's Tina's favourite season?",
+          "translation": "Tina 最喜欢哪个季节？",
+          "audio": "practice/dialogues/grade6b/grade6b_unit5_lesson1_b_line07.mp3"
+        },
+        {
+          "role": "B",
+          "voice_gender": "female",
+          "text": "Her favourite season is spring.",
+          "translation": "她最喜欢春天。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit5_lesson1_b_line08.mp3"
+        },
+        {
+          "role": "A",
+          "voice_gender": "male",
+          "text": "What does she do in spring?",
+          "translation": "她在春天做什么？",
+          "audio": "practice/dialogues/grade6b/grade6b_unit5_lesson1_b_line09.mp3"
+        },
+        {
+          "role": "B",
+          "voice_gender": "female",
+          "text": "She often goes boating with her friends.",
+          "translation": "她经常和朋友去划船。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit5_lesson1_b_line10.mp3"
+        },
+        {
+          "role": "A",
+          "voice_gender": "male",
+          "text": "What's Tony's favourite season?",
+          "translation": "Tony 最喜欢哪个季节？",
+          "audio": "practice/dialogues/grade6b/grade6b_unit5_lesson1_b_line11.mp3"
+        },
+        {
+          "role": "B",
+          "voice_gender": "female",
+          "text": "His favourite season is autumn.",
+          "translation": "他最喜欢秋天。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit5_lesson1_b_line12.mp3"
+        },
+        {
+          "role": "A",
+          "voice_gender": "male",
+          "text": "What's Sherry's favourite season?",
+          "translation": "Sherry 最喜欢哪个季节？",
+          "audio": "practice/dialogues/grade6b/grade6b_unit5_lesson1_b_line13.mp3"
+        },
+        {
+          "role": "B",
+          "voice_gender": "female",
+          "text": "Her favourite season is winter. She often goes skating.",
+          "translation": "她最喜欢冬天，她经常去滑冰。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit5_lesson1_b_line14.mp3"
+        }
+      ]
+    },
+    {
+      "id": "grade6b_unit5_lesson2_think_talk_b_festivals",
+      "title": "Think and Talk B - Festivals",
+      "category": "六年级",
+      "grade": "六年级",
+      "semester": "下册",
+      "unit": "Unit 5",
+      "lesson": "Lesson 2",
+      "scene": "B环节",
+      "roles": [
+        {
+          "id": "A",
+          "name": "A",
+          "avatar": null,
+          "voice_gender": "male"
+        },
+        {
+          "id": "B",
+          "name": "B",
+          "avatar": null,
+          "voice_gender": "female"
+        }
+      ],
+      "lines": [
+        {
+          "role": "A",
+          "voice_gender": "male",
+          "text": "What's your favourite holiday?",
+          "translation": "你最喜欢的节日是什么？",
+          "audio": "practice/dialogues/grade6b/grade6b_unit5_lesson2_b_line01.mp3"
+        },
+        {
+          "role": "B",
+          "voice_gender": "female",
+          "text": "Children's Day is my favourite holiday.",
+          "translation": "儿童节是我最喜欢的节日。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit5_lesson2_b_line02.mp3"
+        },
+        {
+          "role": "A",
+          "voice_gender": "male",
+          "text": "When is it?",
+          "translation": "它在什么时候？",
+          "audio": "practice/dialogues/grade6b/grade6b_unit5_lesson2_b_line03.mp3"
+        },
+        {
+          "role": "B",
+          "voice_gender": "female",
+          "text": "It's on June 1.",
+          "translation": "在 6 月 1 日。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit5_lesson2_b_line04.mp3"
+        },
+        {
+          "role": "A",
+          "voice_gender": "male",
+          "text": "How do people celebrate it?",
+          "translation": "人们怎么庆祝它？",
+          "audio": "practice/dialogues/grade6b/grade6b_unit5_lesson2_b_line05.mp3"
+        },
+        {
+          "role": "B",
+          "voice_gender": "female",
+          "text": "We often have a party at school or play in the park.",
+          "translation": "我们经常在学校开派对，或在公园玩。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit5_lesson2_b_line06.mp3"
+        },
+        {
+          "role": "A",
+          "voice_gender": "male",
+          "text": "What do you say on that day?",
+          "translation": "那天你会说什么？",
+          "audio": "practice/dialogues/grade6b/grade6b_unit5_lesson2_b_line07.mp3"
+        },
+        {
+          "role": "B",
+          "voice_gender": "female",
+          "text": "I say \"Happy Children's Day\" to my friends.",
+          "translation": "我会对朋友说“儿童节快乐”。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit5_lesson2_b_line08.mp3"
+        },
+        {
+          "role": "A",
+          "voice_gender": "male",
+          "text": "What do people do at Chinese New Year?",
+          "translation": "人们在春节会做什么？",
+          "audio": "practice/dialogues/grade6b/grade6b_unit5_lesson2_b_line09.mp3"
+        },
+        {
+          "role": "B",
+          "voice_gender": "female",
+          "text": "They visit families and say \"Happy New Year\".",
+          "translation": "他们会走亲访友，并说“新年快乐”。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit5_lesson2_b_line10.mp3"
+        },
+        {
+          "role": "A",
+          "voice_gender": "male",
+          "text": "How do people celebrate Christmas?",
+          "translation": "人们怎样庆祝圣诞节？",
+          "audio": "practice/dialogues/grade6b/grade6b_unit5_lesson2_b_line11.mp3"
+        },
+        {
+          "role": "B",
+          "voice_gender": "female",
+          "text": "They put up a Christmas tree and give presents.",
+          "translation": "他们会装饰圣诞树，还会送礼物。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit5_lesson2_b_line12.mp3"
+        },
+        {
+          "role": "A",
+          "voice_gender": "male",
+          "text": "What do children do on Halloween?",
+          "translation": "孩子们在万圣节会做什么？",
+          "audio": "practice/dialogues/grade6b/grade6b_unit5_lesson2_b_line13.mp3"
+        },
+        {
+          "role": "B",
+          "voice_gender": "female",
+          "text": "They wear costumes and ask for candy.",
+          "translation": "他们会穿上装扮并去要糖果。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit5_lesson2_b_line14.mp3"
+        }
+      ]
+    },
+    {
+      "id": "grade6b_unit5_lesson3_lets_talk_b_animal_world",
+      "title": "Let's Talk B - Animal World",
+      "category": "六年级",
+      "grade": "六年级",
+      "semester": "下册",
+      "unit": "Unit 5",
+      "lesson": "Lesson 3",
+      "scene": "B环节",
+      "roles": [
+        {
+          "id": "A",
+          "name": "A",
+          "avatar": null,
+          "voice_gender": "male"
+        },
+        {
+          "id": "B",
+          "name": "B",
+          "avatar": null,
+          "voice_gender": "female"
+        }
+      ],
+      "lines": [
+        {
+          "role": "A",
+          "voice_gender": "male",
+          "text": "What animals did the children see at Animal World?",
+          "translation": "孩子们在动物世界看到了什么动物？",
+          "audio": "practice/dialogues/grade6b/grade6b_unit5_lesson3_b_line01.mp3"
+        },
+        {
+          "role": "B",
+          "voice_gender": "female",
+          "text": "They saw many mammals, reptiles, fish, insects and birds.",
+          "translation": "他们看到了很多哺乳动物、爬行动物、鱼类、昆虫和鸟类。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit5_lesson3_b_line02.mp3"
+        },
+        {
+          "role": "A",
+          "voice_gender": "male",
+          "text": "What mammals did they see?",
+          "translation": "他们看到了哪些哺乳动物？",
+          "audio": "practice/dialogues/grade6b/grade6b_unit5_lesson3_b_line03.mp3"
+        },
+        {
+          "role": "B",
+          "voice_gender": "female",
+          "text": "They saw elephants, bears, monkeys and tigers.",
+          "translation": "他们看到了大象、熊、猴子和老虎。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit5_lesson3_b_line04.mp3"
+        },
+        {
+          "role": "A",
+          "voice_gender": "male",
+          "text": "What reptiles did they see?",
+          "translation": "他们看到了哪些爬行动物？",
+          "audio": "practice/dialogues/grade6b/grade6b_unit5_lesson3_b_line05.mp3"
+        },
+        {
+          "role": "B",
+          "voice_gender": "female",
+          "text": "They saw snakes and crocodiles.",
+          "translation": "他们看到了蛇和鳄鱼。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit5_lesson3_b_line06.mp3"
+        },
+        {
+          "role": "A",
+          "voice_gender": "male",
+          "text": "What insects did they see?",
+          "translation": "他们看到了哪些昆虫？",
+          "audio": "practice/dialogues/grade6b/grade6b_unit5_lesson3_b_line07.mp3"
+        },
+        {
+          "role": "B",
+          "voice_gender": "female",
+          "text": "They saw butterflies and bees.",
+          "translation": "他们看到了蝴蝶和蜜蜂。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit5_lesson3_b_line08.mp3"
+        },
+        {
+          "role": "A",
+          "voice_gender": "male",
+          "text": "What animal do you like best? Why?",
+          "translation": "你最喜欢什么动物？为什么？",
+          "audio": "practice/dialogues/grade6b/grade6b_unit5_lesson3_b_line09.mp3"
+        },
+        {
+          "role": "B",
+          "voice_gender": "female",
+          "text": "I like penguins best because they are cute.",
+          "translation": "我最喜欢企鹅，因为它们很可爱。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit5_lesson3_b_line10.mp3"
+        }
+      ]
+    },
+    {
+      "id": "grade6b_unit5_project_time_a_animal_bingo",
+      "title": "Project Time A - Animal Bingo",
+      "category": "六年级",
+      "grade": "六年级",
+      "semester": "下册",
+      "unit": "Unit 5",
+      "lesson": "Project Time",
+      "scene": "A环节",
+      "roles": [
+        {
+          "id": "A",
+          "name": "A",
+          "avatar": null,
+          "voice_gender": "male"
+        },
+        {
+          "id": "B",
+          "name": "B",
+          "avatar": null,
+          "voice_gender": "female"
+        }
+      ],
+      "lines": [
+        {
+          "role": "A",
+          "voice_gender": "male",
+          "text": "It is very big. It is a mammal. It has a long nose and two big ears. What animal is it?",
+          "translation": "它很大，是哺乳动物。它有长鼻子和两只大耳朵。它是什么？",
+          "audio": "practice/dialogues/grade6b/grade6b_unit5_project_time_a_line01.mp3"
+        },
+        {
+          "role": "B",
+          "voice_gender": "female",
+          "text": "It's an elephant.",
+          "translation": "它是大象。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit5_project_time_a_line02.mp3"
+        },
+        {
+          "role": "A",
+          "voice_gender": "male",
+          "text": "It is small. It is an insect. It is black and yellow. It likes flowers and can make honey. What animal is it?",
+          "translation": "它很小，是昆虫。它是黑黄相间的，喜欢花，还会产蜜。它是什么？",
+          "audio": "practice/dialogues/grade6b/grade6b_unit5_project_time_a_line03.mp3"
+        },
+        {
+          "role": "B",
+          "voice_gender": "female",
+          "text": "It's a bee.",
+          "translation": "它是蜜蜂。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit5_project_time_a_line04.mp3"
+        },
+        {
+          "role": "A",
+          "voice_gender": "male",
+          "text": "It is a bird, but it can't fly. It is black and white. It lives on the ice. What animal is it?",
+          "translation": "它是鸟，但不会飞。它是黑白色的，生活在冰上。它是什么？",
+          "audio": "practice/dialogues/grade6b/grade6b_unit5_project_time_a_line05.mp3"
+        },
+        {
+          "role": "B",
+          "voice_gender": "female",
+          "text": "It's a penguin.",
+          "translation": "它是企鹅。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit5_project_time_a_line06.mp3"
+        },
+        {
+          "role": "A",
+          "voice_gender": "male",
+          "text": "It is a mammal. It has four legs. It can help keep your home safe. What animal is it?",
+          "translation": "它是哺乳动物，有四条腿，还能保护你的家。它是什么？",
+          "audio": "practice/dialogues/grade6b/grade6b_unit5_project_time_a_line07.mp3"
+        },
+        {
+          "role": "B",
+          "voice_gender": "female",
+          "text": "It's a dog.",
+          "translation": "它是狗。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit5_project_time_a_line08.mp3"
+        },
+        {
+          "role": "A",
+          "voice_gender": "male",
+          "text": "It is big. It is a mammal. It can make milk for us. What animal is it?",
+          "translation": "它很大，是哺乳动物。它能给我们产奶。它是什么？",
+          "audio": "practice/dialogues/grade6b/grade6b_unit5_project_time_a_line09.mp3"
+        },
+        {
+          "role": "B",
+          "voice_gender": "female",
+          "text": "It's a cow.",
+          "translation": "它是奶牛。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit5_project_time_a_line10.mp3"
+        },
+        {
+          "role": "A",
+          "voice_gender": "male",
+          "text": "It is a mammal. It is very clever. It is good at climbing trees. What animal is it?",
+          "translation": "它是哺乳动物，很聪明，擅长爬树。它是什么？",
+          "audio": "practice/dialogues/grade6b/grade6b_unit5_project_time_a_line11.mp3"
+        },
+        {
+          "role": "B",
+          "voice_gender": "female",
+          "text": "It's a monkey.",
+          "translation": "它是猴子。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit5_project_time_a_line12.mp3"
+        },
+        {
+          "role": "A",
+          "voice_gender": "male",
+          "text": "It is a reptile. It has no legs. It can be long or short. What animal is it?",
+          "translation": "它是爬行动物，没有腿。它可能长也可能短。它是什么？",
+          "audio": "practice/dialogues/grade6b/grade6b_unit5_project_time_a_line13.mp3"
+        },
+        {
+          "role": "B",
+          "voice_gender": "female",
+          "text": "It's a snake.",
+          "translation": "它是蛇。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit5_project_time_a_line14.mp3"
+        },
+        {
+          "role": "A",
+          "voice_gender": "male",
+          "text": "This is a mammal. It is big and can run very fast. Some people like to ride it. What animal is it?",
+          "translation": "这是一种哺乳动物，体型较大，跑得很快。有些人喜欢骑它。它是什么？",
+          "audio": "practice/dialogues/grade6b/grade6b_unit5_project_time_a_line15.mp3"
+        },
+        {
+          "role": "B",
+          "voice_gender": "female",
+          "text": "It's a horse.",
+          "translation": "它是马。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit5_project_time_a_line16.mp3"
+        },
+        {
+          "role": "A",
+          "voice_gender": "male",
+          "text": "This is a reptile. It has four legs, but it walks very slowly. What animal is it?",
+          "translation": "这是一种爬行动物，有四条腿，但走得很慢。它是什么？",
+          "audio": "practice/dialogues/grade6b/grade6b_unit5_project_time_a_line17.mp3"
+        },
+        {
+          "role": "B",
+          "voice_gender": "female",
+          "text": "It's a turtle.",
+          "translation": "它是乌龟。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit5_project_time_a_line18.mp3"
+        }
+      ]
+    },
+    {
+      "id": "grade6b_unit5_project_time_c_lets_share",
+      "title": "Project Time C - Let's Share",
+      "category": "六年级",
+      "grade": "六年级",
+      "semester": "下册",
+      "unit": "Unit 5",
+      "lesson": "Project Time",
+      "scene": "C环节",
+      "roles": [
+        {
+          "id": "A",
+          "name": "A",
+          "avatar": null,
+          "voice_gender": "male"
+        },
+        {
+          "id": "B",
+          "name": "B",
+          "avatar": null,
+          "voice_gender": "female"
+        }
+      ],
+      "lines": [
+        {
+          "role": "A",
+          "voice_gender": "male",
+          "text": "Let's play Animal Bingo together.",
+          "translation": "我们一起玩动物宾果吧。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit5_project_time_c_line01.mp3"
+        },
+        {
+          "role": "B",
+          "voice_gender": "female",
+          "text": "Great! Pick a square and ask a question.",
+          "translation": "好呀！选一个格子然后提问。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit5_project_time_c_line02.mp3"
+        },
+        {
+          "role": "A",
+          "voice_gender": "male",
+          "text": "It is a mammal. It has four legs. It can help keep your home safe. What animal is it?",
+          "translation": "它是哺乳动物，有四条腿，能保护你的家。它是什么？",
+          "audio": "practice/dialogues/grade6b/grade6b_unit5_project_time_c_line03.mp3"
+        },
+        {
+          "role": "B",
+          "voice_gender": "female",
+          "text": "It's a dog.",
+          "translation": "是狗。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit5_project_time_c_line04.mp3"
+        },
+        {
+          "role": "A",
+          "voice_gender": "male",
+          "text": "Right! You can put a tick on your card.",
+          "translation": "答对了！你可以在卡上打勾。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit5_project_time_c_line05.mp3"
+        },
+        {
+          "role": "B",
+          "voice_gender": "female",
+          "text": "Now it's my turn. It is a reptile. It has four legs, but it walks very slowly. What animal is it?",
+          "translation": "现在轮到我了。它是爬行动物，有四条腿，但走得很慢。它是什么？",
+          "audio": "practice/dialogues/grade6b/grade6b_unit5_project_time_c_line06.mp3"
+        },
+        {
+          "role": "A",
+          "voice_gender": "male",
+          "text": "It's a turtle.",
+          "translation": "是乌龟。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit5_project_time_c_line07.mp3"
+        },
+        {
+          "role": "B",
+          "voice_gender": "female",
+          "text": "Right! You can put a tick on your card, too.",
+          "translation": "答对了！你也可以在卡上打勾。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit5_project_time_c_line08.mp3"
+        },
+        {
+          "role": "A",
+          "voice_gender": "male",
+          "text": "BINGO!",
+          "translation": "宾果！",
+          "audio": "practice/dialogues/grade6b/grade6b_unit5_project_time_c_line09.mp3"
+        },
+        {
+          "role": "B",
+          "voice_gender": "female",
+          "text": "Great game!",
+          "translation": "游戏太棒了！",
+          "audio": "practice/dialogues/grade6b/grade6b_unit5_project_time_c_line10.mp3"
+        }
+      ]
+    }
+  ]
+}

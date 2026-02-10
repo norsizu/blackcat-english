@@ -1,0 +1,203 @@
+{
+  "subCategory": "小学必背单词 服饰 (Clothing)",
+  "words": [
+    {
+      "word": "jacket",
+      "phonetic": "/'dʒækɪt/",
+      "translation": "夹克衫",
+      "word_audio": "practice/primary_required/words/09-clothing-jacket.mp3",
+      "sentence": "This jacket is nice.",
+      "sentence_translation": "这件夹克衫很好看。",
+      "sentence_audio": "practice/primary_required/sentences/09-clothing-jacket.mp3"
+    },
+    {
+      "word": "shirt",
+      "phonetic": "/ʃɜ:t/",
+      "translation": "衬衫",
+      "word_audio": "practice/primary_required/words/09-clothing-shirt.mp3",
+      "sentence": "Put on your shirt.",
+      "sentence_translation": "穿上你的衬衫。",
+      "sentence_audio": "practice/primary_required/sentences/09-clothing-shirt.mp3"
+    },
+    {
+      "word": "T-shirt",
+      "phonetic": "/'ti: ʃɜ:t/",
+      "translation": "T恤衫",
+      "word_audio": "practice/primary_required/words/09-clothing-t-shirt.mp3",
+      "sentence": "This is Amy's red T-shirt.",
+      "sentence_translation": "这是埃米的红色T恤衫。",
+      "sentence_audio": "practice/primary_required/sentences/09-clothing-t-shirt.mp3"
+    },
+    {
+      "word": "skirt",
+      "phonetic": "/skɜ:t/",
+      "translation": "短裙；女裙",
+      "word_audio": "practice/primary_required/words/09-clothing-skirt.mp3",
+      "sentence": "Wash your skirt.",
+      "sentence_translation": "把你的短裙洗洗。",
+      "sentence_audio": "practice/primary_required/sentences/09-clothing-skirt.mp3"
+    },
+    {
+      "word": "dress",
+      "phonetic": "/dres/",
+      "translation": "连衣裙",
+      "word_audio": "practice/primary_required/words/09-clothing-dress.mp3",
+      "sentence": "Hang up your dress.",
+      "sentence_translation": "把你的连衣裙挂起来。",
+      "sentence_audio": "practice/primary_required/sentences/09-clothing-dress.mp3"
+    },
+    {
+      "word": "jeans",
+      "phonetic": "/dʒi:nz/",
+      "translation": "牛仔裤",
+      "word_audio": "practice/primary_required/words/09-clothing-jeans.mp3",
+      "sentence": "The jeans are just right.",
+      "sentence_translation": "这条牛仔裤正好合适。",
+      "sentence_audio": "practice/primary_required/sentences/09-clothing-jeans.mp3"
+    },
+    {
+      "word": "pants",
+      "phonetic": "/pænts/",
+      "translation": "裤子",
+      "word_audio": "practice/primary_required/words/09-clothing-pants.mp3",
+      "sentence": "Put away your pants.",
+      "sentence_translation": "把你的裤子收起来。",
+      "sentence_audio": "practice/primary_required/sentences/09-clothing-pants.mp3"
+    },
+    {
+      "word": "trousers",
+      "phonetic": "/'traʊzəz/",
+      "translation": "裤子",
+      "word_audio": "practice/primary_required/words/09-clothing-trousers.mp3",
+      "sentence": "The trousers are too long.",
+      "sentence_translation": "这条裤子太长了。",
+      "sentence_audio": "practice/primary_required/sentences/09-clothing-trousers.mp3"
+    },
+    {
+      "word": "socks",
+      "phonetic": "/sɒks/",
+      "translation": "袜子",
+      "word_audio": "practice/primary_required/words/09-clothing-socks.mp3",
+      "sentence": "Where are my new socks?",
+      "sentence_translation": "我的新袜子在哪？",
+      "sentence_audio": "practice/primary_required/sentences/09-clothing-socks.mp3"
+    },
+    {
+      "word": "shoes",
+      "phonetic": "/ʃu:z/",
+      "translation": "鞋子",
+      "word_audio": "practice/primary_required/words/09-clothing-shoes.mp3",
+      "sentence": "My shoes are green.",
+      "sentence_translation": "我的鞋子是绿色的。",
+      "sentence_audio": "practice/primary_required/sentences/09-clothing-shoes.mp3"
+    },
+    {
+      "word": "sweater",
+      "phonetic": "/'swetə(r)/",
+      "translation": "毛衣",
+      "word_audio": "practice/primary_required/words/09-clothing-sweater.mp3",
+      "sentence": "The sweater is too expensive.",
+      "sentence_translation": "这件毛衣太贵了。",
+      "sentence_audio": "practice/primary_required/sentences/09-clothing-sweater.mp3"
+    },
+    {
+      "word": "coat",
+      "phonetic": "/kəʊt/",
+      "translation": "外套",
+      "word_audio": "practice/primary_required/words/09-clothing-coat.mp3",
+      "sentence": "Whose coat is this?",
+      "sentence_translation": "这是谁的外套？",
+      "sentence_audio": "practice/primary_required/sentences/09-clothing-coat.mp3"
+    },
+    {
+      "word": "raincoat",
+      "phonetic": "/'reɪnkəʊt/",
+      "translation": "雨衣",
+      "word_audio": "practice/primary_required/words/09-clothing-raincoat.mp3",
+      "sentence": "It is raining. Put on your raincoat.",
+      "sentence_translation": "下雨了。穿上你的雨衣。",
+      "sentence_audio": "practice/primary_required/sentences/09-clothing-raincoat.mp3"
+    },
+    {
+      "word": "shorts",
+      "phonetic": "/ʃɔ:ts/",
+      "translation": "短裤",
+      "word_audio": "practice/primary_required/words/09-clothing-shorts.mp3",
+      "sentence": "These are my shorts.",
+      "sentence_translation": "这些是我的短裤。",
+      "sentence_audio": "practice/primary_required/sentences/09-clothing-shorts.mp3"
+    },
+    {
+      "word": "sandals",
+      "phonetic": "/'sændlz/",
+      "translation": "凉鞋",
+      "word_audio": "practice/primary_required/words/09-clothing-sandals.mp3",
+      "sentence": "I like my new sandals.",
+      "sentence_translation": "我喜欢我的新凉鞋。",
+      "sentence_audio": "practice/primary_required/sentences/09-clothing-sandals.mp3"
+    },
+    {
+      "word": "boots",
+      "phonetic": "/bu:ts/",
+      "translation": "靴子",
+      "word_audio": "practice/primary_required/words/09-clothing-boots.mp3",
+      "sentence": "Put away your boots.",
+      "sentence_translation": "把你的靴子收起来。",
+      "sentence_audio": "practice/primary_required/sentences/09-clothing-boots.mp3"
+    },
+    {
+      "word": "hat",
+      "phonetic": "/hæt/",
+      "translation": "(常指带檐的)帽子",
+      "word_audio": "practice/primary_required/words/09-clothing-hat.mp3",
+      "sentence": "Take off your hat.",
+      "sentence_translation": "把你的帽子摘下来。",
+      "sentence_audio": "practice/primary_required/sentences/09-clothing-hat.mp3"
+    },
+    {
+      "word": "cap",
+      "phonetic": "/kæp/",
+      "translation": "帽子",
+      "word_audio": "practice/primary_required/words/09-clothing-cap.mp3",
+      "sentence": "This is my pink cap.",
+      "sentence_translation": "这是我的粉帽子。",
+      "sentence_audio": "practice/primary_required/sentences/09-clothing-cap.mp3"
+    },
+    {
+      "word": "tie",
+      "phonetic": "/taɪ/",
+      "translation": "领带",
+      "word_audio": "practice/primary_required/words/09-clothing-tie.mp3",
+      "sentence": "Today all ties are ten yuan.",
+      "sentence_translation": "今天所有领带都是十元。",
+      "sentence_audio": "practice/primary_required/sentences/09-clothing-tie.mp3"
+    },
+    {
+      "word": "sunglasses",
+      "phonetic": "/'sʌnglɑ:sɪz/",
+      "translation": "太阳镜",
+      "word_audio": "practice/primary_required/words/09-clothing-sunglasses.mp3",
+      "sentence": "Wow! The sunglasses are so cool.",
+      "sentence_translation": "哇！这太阳镜太酷了。",
+      "sentence_audio": "practice/primary_required/sentences/09-clothing-sunglasses.mp3"
+    },
+    {
+      "word": "scarf",
+      "phonetic": "/skɑ:f/",
+      "translation": "围巾",
+      "word_audio": "practice/primary_required/words/09-clothing-scarf.mp3",
+      "sentence": "The scarf is pretty.",
+      "sentence_translation": "这条围巾很好看。",
+      "sentence_audio": "practice/primary_required/sentences/09-clothing-scarf.mp3"
+    },
+    {
+      "word": "gloves",
+      "phonetic": "/glʌvz/",
+      "translation": "(分手指的)手套",
+      "word_audio": "practice/primary_required/words/09-clothing-gloves.mp3",
+      "sentence": "The gloves are nice.",
+      "sentence_translation": "这副手套很好看。",
+      "sentence_audio": "practice/primary_required/sentences/09-clothing-gloves.mp3"
+    }
+  ]
+}

@@ -1,0 +1,515 @@
+{
+  "grade": "六年级",
+  "semester": "下册",
+  "unit": "Unit 2",
+  "dialogues": [
+    {
+      "id": "grade6b_unit2_lesson2_lets_talk_b_school_tour",
+      "title": "Let's Talk B - School Tour",
+      "category": "六年级",
+      "grade": "六年级",
+      "semester": "下册",
+      "unit": "Unit 2",
+      "lesson": "Lesson 2",
+      "scene": "B环节",
+      "roles": [
+        {
+          "id": "A",
+          "name": "A",
+          "avatar": null,
+          "voice_gender": "male"
+        },
+        {
+          "id": "B",
+          "name": "B",
+          "avatar": null,
+          "voice_gender": "female"
+        }
+      ],
+      "lines": [
+        {
+          "role": "A",
+          "voice_gender": "male",
+          "text": "Where are Bill and Ted?",
+          "translation": "Bill 和 Ted 在哪里？",
+          "audio": "practice/dialogues/grade6b/grade6b_unit2_lesson2_b_line01.mp3"
+        },
+        {
+          "role": "B",
+          "voice_gender": "female",
+          "text": "They're in Willow Primary School.",
+          "translation": "他们在 Willow 小学。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit2_lesson2_b_line02.mp3"
+        },
+        {
+          "role": "A",
+          "voice_gender": "male",
+          "text": "What are they doing?",
+          "translation": "他们在做什么？",
+          "audio": "practice/dialogues/grade6b/grade6b_unit2_lesson2_b_line03.mp3"
+        },
+        {
+          "role": "B",
+          "voice_gender": "female",
+          "text": "Ted is showing Bill around the school.",
+          "translation": "Ted 正在带 Bill 参观学校。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit2_lesson2_b_line04.mp3"
+        },
+        {
+          "role": "A",
+          "voice_gender": "male",
+          "text": "Where is the music room in their school?",
+          "translation": "他们学校的音乐教室在哪里？",
+          "audio": "practice/dialogues/grade6b/grade6b_unit2_lesson2_b_line05.mp3"
+        },
+        {
+          "role": "B",
+          "voice_gender": "female",
+          "text": "The music room is on the second floor.",
+          "translation": "音乐教室在二楼。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit2_lesson2_b_line06.mp3"
+        },
+        {
+          "role": "A",
+          "voice_gender": "male",
+          "text": "Where is the library?",
+          "translation": "图书馆在哪里？",
+          "audio": "practice/dialogues/grade6b/grade6b_unit2_lesson2_b_line07.mp3"
+        },
+        {
+          "role": "B",
+          "voice_gender": "female",
+          "text": "The library is near the reading room.",
+          "translation": "图书馆在阅览室附近。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit2_lesson2_b_line08.mp3"
+        },
+        {
+          "role": "A",
+          "voice_gender": "male",
+          "text": "What other rooms do they have in the school?",
+          "translation": "学校里还有哪些教室？",
+          "audio": "practice/dialogues/grade6b/grade6b_unit2_lesson2_b_line09.mp3"
+        },
+        {
+          "role": "B",
+          "voice_gender": "female",
+          "text": "They have an art room, a science lab and a computer room.",
+          "translation": "他们有美术教室、科学实验室和电脑教室。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit2_lesson2_b_line10.mp3"
+        }
+      ]
+    },
+    {
+      "id": "grade6b_unit2_lesson3_lets_talk_b_look_like",
+      "title": "Let's Talk B - What Do They Look Like",
+      "category": "六年级",
+      "grade": "六年级",
+      "semester": "下册",
+      "unit": "Unit 2",
+      "lesson": "Lesson 3",
+      "scene": "B环节",
+      "roles": [
+        {
+          "id": "A",
+          "name": "A",
+          "avatar": null,
+          "voice_gender": "male"
+        },
+        {
+          "id": "B",
+          "name": "B",
+          "avatar": null,
+          "voice_gender": "female"
+        }
+      ],
+      "lines": [
+        {
+          "role": "A",
+          "voice_gender": "male",
+          "text": "What does Miss Jackson look like?",
+          "translation": "Miss Jackson 长什么样？",
+          "audio": "practice/dialogues/grade6b/grade6b_unit2_lesson3_b_line01.mp3"
+        },
+        {
+          "role": "B",
+          "voice_gender": "female",
+          "text": "She has curly black hair. She wears glasses.",
+          "translation": "她有黑色卷发，还戴着眼镜。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit2_lesson3_b_line02.mp3"
+        },
+        {
+          "role": "A",
+          "voice_gender": "male",
+          "text": "What does Tony look like?",
+          "translation": "Tony 长什么样？",
+          "audio": "practice/dialogues/grade6b/grade6b_unit2_lesson3_b_line03.mp3"
+        },
+        {
+          "role": "B",
+          "voice_gender": "female",
+          "text": "He is short but handsome.",
+          "translation": "他个子不高，但很帅。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit2_lesson3_b_line04.mp3"
+        },
+        {
+          "role": "A",
+          "voice_gender": "male",
+          "text": "What does Sherry look like?",
+          "translation": "Sherry 长什么样？",
+          "audio": "practice/dialogues/grade6b/grade6b_unit2_lesson3_b_line05.mp3"
+        },
+        {
+          "role": "B",
+          "voice_gender": "female",
+          "text": "She is very tall and active.",
+          "translation": "她很高，也很活跃。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit2_lesson3_b_line06.mp3"
+        },
+        {
+          "role": "A",
+          "voice_gender": "male",
+          "text": "Who is your favourite teacher?",
+          "translation": "你最喜欢的老师是谁？",
+          "audio": "practice/dialogues/grade6b/grade6b_unit2_lesson3_b_line07.mp3"
+        },
+        {
+          "role": "B",
+          "voice_gender": "female",
+          "text": "My favourite teacher is Miss Jackson.",
+          "translation": "我最喜欢的老师是 Miss Jackson。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit2_lesson3_b_line08.mp3"
+        },
+        {
+          "role": "A",
+          "voice_gender": "male",
+          "text": "What does your best friend look like?",
+          "translation": "你最好的朋友长什么样？",
+          "audio": "practice/dialogues/grade6b/grade6b_unit2_lesson3_b_line09.mp3"
+        },
+        {
+          "role": "B",
+          "voice_gender": "female",
+          "text": "He is friendly and helpful.",
+          "translation": "他很友好，也很乐于助人。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit2_lesson3_b_line10.mp3"
+        }
+      ]
+    },
+    {
+      "id": "grade6b_unit2_lesson3_reading_c_first_day",
+      "title": "Let's Read C - Bill's First Day",
+      "category": "六年级",
+      "grade": "六年级",
+      "semester": "下册",
+      "unit": "Unit 2",
+      "lesson": "Lesson 3",
+      "scene": "C课文",
+      "roles": [
+        {
+          "id": "A",
+          "name": "Mom",
+          "avatar": null,
+          "voice_gender": "female"
+        },
+        {
+          "id": "B",
+          "name": "Bill",
+          "avatar": null,
+          "voice_gender": "male"
+        }
+      ],
+      "lines": [
+        {
+          "role": "A",
+          "voice_gender": "female",
+          "text": "Bill, how was your first day at Willow Primary School?",
+          "translation": "Bill，你在 Willow 小学的第一天怎么样？",
+          "audio": "practice/dialogues/grade6b/grade6b_unit2_lesson3_c_line01.mp3"
+        },
+        {
+          "role": "B",
+          "voice_gender": "male",
+          "text": "It was great. Ted showed me around the school.",
+          "translation": "很棒。Ted 带我参观了学校。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit2_lesson3_c_line02.mp3"
+        },
+        {
+          "role": "A",
+          "voice_gender": "female",
+          "text": "What is Tony like?",
+          "translation": "Tony 是什么样的人？",
+          "audio": "practice/dialogues/grade6b/grade6b_unit2_lesson3_c_line03.mp3"
+        },
+        {
+          "role": "B",
+          "voice_gender": "male",
+          "text": "Tony is short but handsome. He likes playing football and he is helpful.",
+          "translation": "Tony 个子不高但很帅。他喜欢踢足球，也很乐于助人。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit2_lesson3_c_line04.mp3"
+        },
+        {
+          "role": "A",
+          "voice_gender": "female",
+          "text": "What is Miss Jackson like?",
+          "translation": "Miss Jackson 是什么样的？",
+          "audio": "practice/dialogues/grade6b/grade6b_unit2_lesson3_c_line05.mp3"
+        },
+        {
+          "role": "B",
+          "voice_gender": "male",
+          "text": "She is young and pretty. She has curly black hair and wears glasses.",
+          "translation": "她年轻漂亮，有黑色卷发，还戴眼镜。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit2_lesson3_c_line06.mp3"
+        },
+        {
+          "role": "A",
+          "voice_gender": "female",
+          "text": "What is Sherry like?",
+          "translation": "Sherry 是什么样的？",
+          "audio": "practice/dialogues/grade6b/grade6b_unit2_lesson3_c_line07.mp3"
+        },
+        {
+          "role": "B",
+          "voice_gender": "male",
+          "text": "She is very tall and active. She plays basketball very well.",
+          "translation": "她很高，也很活跃，篮球打得很好。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit2_lesson3_c_line08.mp3"
+        },
+        {
+          "role": "A",
+          "voice_gender": "female",
+          "text": "Anything else about Sherry?",
+          "translation": "关于 Sherry 还有别的吗？",
+          "audio": "practice/dialogues/grade6b/grade6b_unit2_lesson3_c_line09.mp3"
+        },
+        {
+          "role": "B",
+          "voice_gender": "male",
+          "text": "She reads science books on the bus. I think she is very hardworking.",
+          "translation": "她会在公交车上看科学书。我觉得她很勤奋。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit2_lesson3_c_line10.mp3"
+        }
+      ]
+    },
+    {
+      "id": "grade6b_unit2_project_time_a_ted_bedroom",
+      "title": "Project Time A - Ted's Bedroom Map",
+      "category": "六年级",
+      "grade": "六年级",
+      "semester": "下册",
+      "unit": "Unit 2",
+      "lesson": "Project Time",
+      "scene": "A环节",
+      "roles": [
+        {
+          "id": "A",
+          "name": "A",
+          "avatar": null,
+          "voice_gender": "male"
+        },
+        {
+          "id": "B",
+          "name": "B",
+          "avatar": null,
+          "voice_gender": "female"
+        }
+      ],
+      "lines": [
+        {
+          "role": "A",
+          "voice_gender": "male",
+          "text": "Where is Ted's desk?",
+          "translation": "Ted 的书桌在哪里？",
+          "audio": "practice/dialogues/grade6b/grade6b_unit2_project_time_a_line01.mp3"
+        },
+        {
+          "role": "B",
+          "voice_gender": "female",
+          "text": "It's under the window.",
+          "translation": "它在窗户下面。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit2_project_time_a_line02.mp3"
+        },
+        {
+          "role": "A",
+          "voice_gender": "male",
+          "text": "Where is the bed?",
+          "translation": "床在哪里？",
+          "audio": "practice/dialogues/grade6b/grade6b_unit2_project_time_a_line03.mp3"
+        },
+        {
+          "role": "B",
+          "voice_gender": "female",
+          "text": "It's on the right side of the room.",
+          "translation": "它在房间右侧。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit2_project_time_a_line04.mp3"
+        },
+        {
+          "role": "A",
+          "voice_gender": "male",
+          "text": "Where is the bookshelf?",
+          "translation": "书架在哪里？",
+          "audio": "practice/dialogues/grade6b/grade6b_unit2_project_time_a_line05.mp3"
+        },
+        {
+          "role": "B",
+          "voice_gender": "female",
+          "text": "It's on the left side of the room.",
+          "translation": "它在房间左侧。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit2_project_time_a_line06.mp3"
+        },
+        {
+          "role": "A",
+          "voice_gender": "male",
+          "text": "Where is the wardrobe?",
+          "translation": "衣柜在哪里？",
+          "audio": "practice/dialogues/grade6b/grade6b_unit2_project_time_a_line07.mp3"
+        },
+        {
+          "role": "B",
+          "voice_gender": "female",
+          "text": "It's near the door.",
+          "translation": "它在门附近。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit2_project_time_a_line08.mp3"
+        },
+        {
+          "role": "A",
+          "voice_gender": "male",
+          "text": "Where is the chair?",
+          "translation": "椅子在哪里？",
+          "audio": "practice/dialogues/grade6b/grade6b_unit2_project_time_a_line09.mp3"
+        },
+        {
+          "role": "B",
+          "voice_gender": "female",
+          "text": "It's in front of the desk.",
+          "translation": "它在书桌前面。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit2_project_time_a_line10.mp3"
+        },
+        {
+          "role": "A",
+          "voice_gender": "male",
+          "text": "Where is the light?",
+          "translation": "台灯在哪里？",
+          "audio": "practice/dialogues/grade6b/grade6b_unit2_project_time_a_line11.mp3"
+        },
+        {
+          "role": "B",
+          "voice_gender": "female",
+          "text": "It's on the desk.",
+          "translation": "它在书桌上。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit2_project_time_a_line12.mp3"
+        }
+      ]
+    },
+    {
+      "id": "grade6b_unit2_project_time_c_share_room",
+      "title": "Project Time C - Let's Share",
+      "category": "六年级",
+      "grade": "六年级",
+      "semester": "下册",
+      "unit": "Unit 2",
+      "lesson": "Project Time",
+      "scene": "C环节",
+      "roles": [
+        {
+          "id": "A",
+          "name": "A",
+          "avatar": null,
+          "voice_gender": "male"
+        },
+        {
+          "id": "B",
+          "name": "B",
+          "avatar": null,
+          "voice_gender": "female"
+        }
+      ],
+      "lines": [
+        {
+          "role": "A",
+          "voice_gender": "male",
+          "text": "This is my living room.",
+          "translation": "这是我的客厅。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit2_project_time_c_line01.mp3"
+        },
+        {
+          "role": "B",
+          "voice_gender": "female",
+          "text": "It's nice.",
+          "translation": "真不错。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit2_project_time_c_line02.mp3"
+        },
+        {
+          "role": "A",
+          "voice_gender": "male",
+          "text": "What's under the window?",
+          "translation": "窗户下面是什么？",
+          "audio": "practice/dialogues/grade6b/grade6b_unit2_project_time_c_line03.mp3"
+        },
+        {
+          "role": "B",
+          "voice_gender": "female",
+          "text": "It's a sofa.",
+          "translation": "是一张沙发。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit2_project_time_c_line04.mp3"
+        },
+        {
+          "role": "A",
+          "voice_gender": "male",
+          "text": "Where is the TV?",
+          "translation": "电视在哪里？",
+          "audio": "practice/dialogues/grade6b/grade6b_unit2_project_time_c_line05.mp3"
+        },
+        {
+          "role": "B",
+          "voice_gender": "female",
+          "text": "It's on the wall.",
+          "translation": "它在墙上。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit2_project_time_c_line06.mp3"
+        },
+        {
+          "role": "A",
+          "voice_gender": "male",
+          "text": "Where are the armchairs?",
+          "translation": "扶手椅在哪里？",
+          "audio": "practice/dialogues/grade6b/grade6b_unit2_project_time_c_line07.mp3"
+        },
+        {
+          "role": "B",
+          "voice_gender": "female",
+          "text": "They are near the sofa.",
+          "translation": "它们在沙发附近。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit2_project_time_c_line08.mp3"
+        },
+        {
+          "role": "A",
+          "voice_gender": "male",
+          "text": "What is your room like?",
+          "translation": "你的房间怎么样？",
+          "audio": "practice/dialogues/grade6b/grade6b_unit2_project_time_c_line09.mp3"
+        },
+        {
+          "role": "B",
+          "voice_gender": "female",
+          "text": "My room is clean and bright.",
+          "translation": "我的房间干净又明亮。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit2_project_time_c_line10.mp3"
+        },
+        {
+          "role": "A",
+          "voice_gender": "male",
+          "text": "Can you show me around your room?",
+          "translation": "你能带我参观一下你的房间吗？",
+          "audio": "practice/dialogues/grade6b/grade6b_unit2_project_time_c_line11.mp3"
+        },
+        {
+          "role": "B",
+          "voice_gender": "female",
+          "text": "Sure. Welcome to my room.",
+          "translation": "当然可以。欢迎来我的房间。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit2_project_time_c_line12.mp3"
+        }
+      ]
+    }
+  ]
+}

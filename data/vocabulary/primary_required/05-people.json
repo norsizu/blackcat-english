@@ -1,0 +1,320 @@
+{
+  "subCategory": "小学必背单词 人物 (People)",
+  "words": [
+    {
+      "word": "friend",
+      "phonetic": "/frend/",
+      "translation": "朋友",
+      "word_audio": "practice/primary_required/words/05-people-friend.mp3",
+      "sentence": "A friend in need is a friend indeed.",
+      "sentence_translation": "患难见真情。",
+      "sentence_audio": "practice/primary_required/sentences/05-people-friend.mp3"
+    },
+    {
+      "word": "boy",
+      "phonetic": "/bɔɪ/",
+      "translation": "男孩",
+      "word_audio": "practice/primary_required/words/05-people-boy.mp3",
+      "sentence": "Who's that boy?",
+      "sentence_translation": "那个男孩是谁？",
+      "sentence_audio": "practice/primary_required/sentences/05-people-boy.mp3"
+    },
+    {
+      "word": "girl",
+      "phonetic": "/gɜ:l/",
+      "translation": "女孩",
+      "word_audio": "practice/primary_required/words/05-people-girl.mp3",
+      "sentence": "The girl is from the UK.",
+      "sentence_translation": "那个女孩来自英国。",
+      "sentence_audio": "practice/primary_required/sentences/05-people-girl.mp3"
+    },
+    {
+      "word": "mother",
+      "phonetic": "/'mʌðə(r)/",
+      "translation": "母亲；妈妈",
+      "word_audio": "practice/primary_required/words/05-people-mother.mp3",
+      "sentence": "She's my mother.",
+      "sentence_translation": "她是我妈妈。",
+      "sentence_audio": "practice/primary_required/sentences/05-people-mother.mp3"
+    },
+    {
+      "word": "father",
+      "phonetic": "/'fɑ:ðə(r)/",
+      "translation": "父亲；爸爸",
+      "word_audio": "practice/primary_required/words/05-people-father.mp3",
+      "sentence": "They are your father's.",
+      "sentence_translation": "它们是你爸爸的。",
+      "sentence_audio": "practice/primary_required/sentences/05-people-father.mp3"
+    },
+    {
+      "word": "sister",
+      "phonetic": "/'sɪstə(r)/",
+      "translation": "姐；妹",
+      "word_audio": "practice/primary_required/words/05-people-sister.mp3",
+      "sentence": "This is my sister.",
+      "sentence_translation": "这是我的姐姐/妹妹。",
+      "sentence_audio": "practice/primary_required/sentences/05-people-sister.mp3"
+    },
+    {
+      "word": "brother",
+      "phonetic": "/'brʌðə(r)/",
+      "translation": "兄；弟",
+      "word_audio": "practice/primary_required/words/05-people-brother.mp3",
+      "sentence": "Is this your baby brother?",
+      "sentence_translation": "这是你的小弟弟吗？",
+      "sentence_audio": "practice/primary_required/sentences/05-people-brother.mp3"
+    },
+    {
+      "word": "uncle",
+      "phonetic": "/'ʌŋkl/",
+      "translation": "叔父；舅父；伯父；姑父；姨夫",
+      "word_audio": "practice/primary_required/words/05-people-uncle.mp3",
+      "sentence": "My uncle is a pilot.",
+      "sentence_translation": "我的叔叔是一位飞行员。",
+      "sentence_audio": "practice/primary_required/sentences/05-people-uncle.mp3"
+    },
+    {
+      "word": "man",
+      "phonetic": "/mæn/",
+      "translation": "男人",
+      "word_audio": "practice/primary_required/words/05-people-man.mp3",
+      "sentence": "The man is our new PE teacher.",
+      "sentence_translation": "那个男人是我们的新体育老师。",
+      "sentence_audio": "practice/primary_required/sentences/05-people-man.mp3"
+    },
+    {
+      "word": "woman",
+      "phonetic": "/'wʊmən/",
+      "translation": "女人",
+      "word_audio": "practice/primary_required/words/05-people-woman.mp3",
+      "sentence": "Who's that woman?",
+      "sentence_translation": "那个女人是谁？",
+      "sentence_audio": "practice/primary_required/sentences/05-people-woman.mp3"
+    },
+    {
+      "word": "Mr",
+      "phonetic": "/mɪstə(r)/",
+      "translation": "先生",
+      "word_audio": "practice/primary_required/words/05-people-mr.mp3",
+      "sentence": "This is Mr Jones.",
+      "sentence_translation": "这是琼斯先生。",
+      "sentence_audio": "practice/primary_required/sentences/05-people-mr.mp3"
+    },
+    {
+      "word": "Miss",
+      "phonetic": "/mɪs/",
+      "translation": "小姐",
+      "word_audio": "practice/primary_required/words/05-people-miss.mp3",
+      "sentence": "Thank you, Miss White.",
+      "sentence_translation": "谢谢你，怀特小姐。",
+      "sentence_audio": "practice/primary_required/sentences/05-people-miss.mp3"
+    },
+    {
+      "word": "lady",
+      "phonetic": "/'leɪdi/",
+      "translation": "女士",
+      "word_audio": "practice/primary_required/words/05-people-lady.mp3",
+      "sentence": "Ladies first.",
+      "sentence_translation": "女士优先。",
+      "sentence_audio": "practice/primary_required/sentences/05-people-lady.mp3"
+    },
+    {
+      "word": "mom",
+      "phonetic": "/mɒm/",
+      "translation": "(口语) 妈妈",
+      "word_audio": "practice/primary_required/words/05-people-mom.mp3",
+      "sentence": "Mom, where are my crayons?",
+      "sentence_translation": "妈妈，我的蜡笔在哪里？",
+      "sentence_audio": "practice/primary_required/sentences/05-people-mom.mp3"
+    },
+    {
+      "word": "dad",
+      "phonetic": "/dæd/",
+      "translation": "(口语) 爸爸",
+      "word_audio": "practice/primary_required/words/05-people-dad.mp3",
+      "sentence": "Where's the cat, Dad?",
+      "sentence_translation": "爸爸，猫在哪里？",
+      "sentence_audio": "practice/primary_required/sentences/05-people-dad.mp3"
+    },
+    {
+      "word": "parents",
+      "phonetic": "/'peərənts/",
+      "translation": "父母",
+      "word_audio": "practice/primary_required/words/05-people-parents.mp3",
+      "sentence": "My parents like playing badminton.",
+      "sentence_translation": "我的父母喜欢打羽毛球。",
+      "sentence_audio": "practice/primary_required/sentences/05-people-parents.mp3"
+    },
+    {
+      "word": "grandma",
+      "phonetic": "/'grænmɑ:/",
+      "translation": "(口语)(外)祖母",
+      "word_audio": "practice/primary_required/words/05-people-grandma.mp3",
+      "sentence": "",
+      "sentence_translation": "",
+      "sentence_audio": "practice/primary_required/sentences/05-people-grandma.mp3"
+    },
+    {
+      "word": "grandmother",
+      "phonetic": "/'grænmʌðə(r)/",
+      "translation": "(外)祖母",
+      "word_audio": "practice/primary_required/words/05-people-grandmother.mp3",
+      "sentence": "My father's mother is my grandma/grandmother.",
+      "sentence_translation": "我爸爸的妈妈是我的祖母。",
+      "sentence_audio": "practice/primary_required/sentences/05-people-grandmother.mp3"
+    },
+    {
+      "word": "grandpa",
+      "phonetic": "/'grænpɑ:/",
+      "translation": "(口语)(外)祖父",
+      "word_audio": "practice/primary_required/words/05-people-grandpa.mp3",
+      "sentence": "",
+      "sentence_translation": "",
+      "sentence_audio": "practice/primary_required/sentences/05-people-grandpa.mp3"
+    },
+    {
+      "word": "grandfather",
+      "phonetic": "/'grænfɑ:ðə(r)/",
+      "translation": "(外)祖父",
+      "word_audio": "practice/primary_required/words/05-people-grandfather.mp3",
+      "sentence": "My mother's father is my grandpa/grandfather.",
+      "sentence_translation": "我妈妈的爸爸是我的外祖父。",
+      "sentence_audio": "practice/primary_required/sentences/05-people-grandfather.mp3"
+    },
+    {
+      "word": "aunt",
+      "phonetic": "/ɑ:nt/",
+      "translation": "姨母；姑母",
+      "word_audio": "practice/primary_required/words/05-people-aunt.mp3",
+      "sentence": "My aunt is a cook.",
+      "sentence_translation": "我的阿姨是一名厨师。",
+      "sentence_audio": "practice/primary_required/sentences/05-people-aunt.mp3"
+    },
+    {
+      "word": "cousin",
+      "phonetic": "/'kʌzn/",
+      "translation": "同辈表亲（或堂亲）",
+      "word_audio": "practice/primary_required/words/05-people-cousin.mp3",
+      "sentence": "My cousin is a student.",
+      "sentence_translation": "我的堂弟是一个学生。",
+      "sentence_audio": "practice/primary_required/sentences/05-people-cousin.mp3"
+    },
+    {
+      "word": "son",
+      "phonetic": "/sʌn/",
+      "translation": "儿子",
+      "word_audio": "practice/primary_required/words/05-people-son.mp3",
+      "sentence": "This is my uncle's son.",
+      "sentence_translation": "这是我叔叔的儿子。",
+      "sentence_audio": "practice/primary_required/sentences/05-people-son.mp3"
+    },
+    {
+      "word": "baby",
+      "phonetic": "/'beɪbi/",
+      "translation": "婴儿",
+      "word_audio": "practice/primary_required/words/05-people-baby.mp3",
+      "sentence": "This is a baby bear.",
+      "sentence_translation": "这是个熊宝宝。",
+      "sentence_audio": "practice/primary_required/sentences/05-people-baby.mp3"
+    },
+    {
+      "word": "daughter",
+      "phonetic": "/'dɔ:tə(r)/",
+      "translation": "女儿",
+      "word_audio": "practice/primary_required/words/05-people-daughter.mp3",
+      "sentence": "Lucy is Mrs Smith's daughter.",
+      "sentence_translation": "露西是史密斯夫人的女儿。",
+      "sentence_audio": "practice/primary_required/sentences/05-people-daughter.mp3"
+    },
+    {
+      "word": "kid",
+      "phonetic": "/kɪd/",
+      "translation": "小孩",
+      "word_audio": "practice/primary_required/words/05-people-kid.mp3",
+      "sentence": "Be quiet, kids.",
+      "sentence_translation": "孩子们，安静些。",
+      "sentence_audio": "practice/primary_required/sentences/05-people-kid.mp3"
+    },
+    {
+      "word": "classmate",
+      "phonetic": "/'klɑ:smeɪt/",
+      "translation": "同学",
+      "word_audio": "practice/primary_required/words/05-people-classmate.mp3",
+      "sentence": "This is my classmate, Amy.",
+      "sentence_translation": "这是我同学埃米。",
+      "sentence_audio": "practice/primary_required/sentences/05-people-classmate.mp3"
+    },
+    {
+      "word": "queen",
+      "phonetic": "/kwi:n/",
+      "translation": "女王；王后",
+      "word_audio": "practice/primary_required/words/05-people-queen.mp3",
+      "sentence": "Kings and queens live in the palace.",
+      "sentence_translation": "国王和王后住在宫殿里。",
+      "sentence_audio": "practice/primary_required/sentences/05-people-queen.mp3"
+    },
+    {
+      "word": "visitor",
+      "phonetic": "/'vɪzɪtə(r)/",
+      "translation": "参观者；游客",
+      "word_audio": "practice/primary_required/words/05-people-visitor.mp3",
+      "sentence": "The visitors visited the Great Wall yesterday.",
+      "sentence_translation": "这些游客昨天游览了长城。",
+      "sentence_audio": "practice/primary_required/sentences/05-people-visitor.mp3"
+    },
+    {
+      "word": "neighbour",
+      "phonetic": "/'neɪbə(r)/",
+      "translation": "邻居",
+      "word_audio": "practice/primary_required/words/05-people-neighbour.mp3",
+      "sentence": "Our neighbours are really friendly.",
+      "sentence_translation": "我们的邻居很友好。",
+      "sentence_audio": "practice/primary_required/sentences/05-people-neighbour.mp3"
+    },
+    {
+      "word": "principal",
+      "phonetic": "/'prɪnsəpl/",
+      "translation": "校长",
+      "word_audio": "practice/primary_required/words/05-people-principal.mp3",
+      "sentence": "That man is our principal.",
+      "sentence_translation": "那个男人是我们的校长。",
+      "sentence_audio": "practice/primary_required/sentences/05-people-principal.mp3"
+    },
+    {
+      "word": "pen pal",
+      "phonetic": "/pen pæl/",
+      "translation": "笔友",
+      "word_audio": "practice/primary_required/words/05-people-pen-pal.mp3",
+      "sentence": "I met my pen pal from Canada last year.",
+      "sentence_translation": "我去年见了我加拿大的笔友。",
+      "sentence_audio": "practice/primary_required/sentences/05-people-pen-pal.mp3"
+    },
+    {
+      "word": "tourist",
+      "phonetic": "/'tʊərɪst/",
+      "translation": "旅行者",
+      "word_audio": "practice/primary_required/words/05-people-tourist.mp3",
+      "sentence": "Many tourists come to China every year.",
+      "sentence_translation": "每年有很多游客来中国。",
+      "sentence_audio": "practice/primary_required/sentences/05-people-tourist.mp3"
+    },
+    {
+      "word": "people",
+      "phonetic": "/'pi:pl/",
+      "translation": "人；人们",
+      "word_audio": "practice/primary_required/words/05-people-people.mp3",
+      "sentence": "There are four people in my family.",
+      "sentence_translation": "我家里有四口人。",
+      "sentence_audio": "practice/primary_required/sentences/05-people-people.mp3"
+    },
+    {
+      "word": "robot",
+      "phonetic": "/'rəʊbɒt/",
+      "translation": "机器人",
+      "word_audio": "practice/primary_required/words/05-people-robot.mp3",
+      "sentence": "The robot can do housework.",
+      "sentence_translation": "这个机器人会做家务。",
+      "sentence_audio": "practice/primary_required/sentences/05-people-robot.mp3"
+    }
+  ]
+}

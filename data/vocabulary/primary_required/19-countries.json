@@ -1,0 +1,77 @@
+{
+  "subCategory": "小学必背单词 国家 (Countries)",
+  "words": [
+    {
+      "word": "China",
+      "phonetic": "/'tʃaɪnə/",
+      "translation": "中国",
+      "word_audio": "practice/primary_required/words/19-countries-china.mp3",
+      "sentence": "Beijing is the capital city of China.",
+      "sentence_translation": "北京是中国的首都。",
+      "sentence_audio": "practice/primary_required/sentences/19-countries-china.mp3"
+    },
+    {
+      "word": "Germany",
+      "phonetic": "/'dʒɜ:məni/",
+      "translation": "德国",
+      "word_audio": "practice/primary_required/words/19-countries-germany.mp3",
+      "sentence": "We're going to Germany for Christmas and New Year.",
+      "sentence_translation": "我们要去德国过圣诞和新年。",
+      "sentence_audio": "practice/primary_required/sentences/19-countries-germany.mp3"
+    },
+    {
+      "word": "France",
+      "phonetic": "/frɑ:ns/",
+      "translation": "法国",
+      "word_audio": "practice/primary_required/words/19-countries-france.mp3",
+      "sentence": "There are many interesting places in France.",
+      "sentence_translation": "法国有许多有趣的地方。",
+      "sentence_audio": "practice/primary_required/sentences/19-countries-france.mp3"
+    },
+    {
+      "word": "America",
+      "phonetic": "/ə'merɪkə/",
+      "translation": "美国",
+      "word_audio": "practice/primary_required/words/19-countries-america.mp3",
+      "sentence": "I am going to America next week.",
+      "sentence_translation": "我打算下周去美国。",
+      "sentence_audio": "practice/primary_required/sentences/19-countries-america.mp3"
+    },
+    {
+      "word": "Japan",
+      "phonetic": "/dʒə'pæn/",
+      "translation": "日本",
+      "word_audio": "practice/primary_required/words/19-countries-japan.mp3",
+      "sentence": "Japan is to the east of China.",
+      "sentence_translation": "日本在中国的东面。",
+      "sentence_audio": "practice/primary_required/sentences/19-countries-japan.mp3"
+    },
+    {
+      "word": "Canada",
+      "phonetic": "/'kænədə/",
+      "translation": "加拿大",
+      "word_audio": "practice/primary_required/words/19-countries-canada.mp3",
+      "sentence": "I'll be in Canada at this time tomorrow.",
+      "sentence_translation": "明天这个时候我就在加拿大了。",
+      "sentence_audio": "practice/primary_required/sentences/19-countries-canada.mp3"
+    },
+    {
+      "word": "England",
+      "phonetic": "/'ɪŋglənd/",
+      "translation": "英格兰；英国",
+      "word_audio": "practice/primary_required/words/19-countries-england.mp3",
+      "sentence": "England is my hometown.",
+      "sentence_translation": "英国是我的故乡。",
+      "sentence_audio": "practice/primary_required/sentences/19-countries-england.mp3"
+    },
+    {
+      "word": "Australia",
+      "phonetic": "/ɒ'streɪlɪə/",
+      "translation": "澳大利亚",
+      "word_audio": "practice/primary_required/words/19-countries-australia.mp3",
+      "sentence": "I want to travel to Australia next time.",
+      "sentence_translation": "我想下次去澳大利亚旅行。",
+      "sentence_audio": "practice/primary_required/sentences/19-countries-australia.mp3"
+    }
+  ]
+}

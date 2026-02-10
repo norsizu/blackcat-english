@@ -1,0 +1,68 @@
+{
+  "subCategory": "小学必背单词 患病 (Illness)",
+  "words": [
+    {
+      "word": "have a fever",
+      "phonetic": "",
+      "translation": "发烧",
+      "word_audio": "practice/primary_required/words/22-illness-have-a-fever.mp3",
+      "sentence": "My brother had a fever yesterday.",
+      "sentence_translation": "我的弟弟(哥哥)昨天发烧了。",
+      "sentence_audio": "practice/primary_required/sentences/22-illness-have-a-fever.mp3"
+    },
+    {
+      "word": "have a cough",
+      "phonetic": "",
+      "translation": "咳嗽",
+      "word_audio": "practice/primary_required/words/22-illness-have-a-cough.mp3",
+      "sentence": "I had a bad cough yesterday.",
+      "sentence_translation": "我昨天咳嗽得厉害。",
+      "sentence_audio": "practice/primary_required/sentences/22-illness-have-a-cough.mp3"
+    },
+    {
+      "word": "have a cold",
+      "phonetic": "",
+      "translation": "感冒",
+      "word_audio": "practice/primary_required/words/22-illness-have-a-cold.mp3",
+      "sentence": "I feel so bad because I have a cold.",
+      "sentence_translation": "我感觉很不好，因为我感冒了。",
+      "sentence_audio": "practice/primary_required/sentences/22-illness-have-a-cold.mp3"
+    },
+    {
+      "word": "have a toothache",
+      "phonetic": "",
+      "translation": "牙疼",
+      "word_audio": "practice/primary_required/words/22-illness-have-a-toothache.mp3",
+      "sentence": "I had a toothache last night.",
+      "sentence_translation": "我昨天晚上牙疼。",
+      "sentence_audio": "practice/primary_required/sentences/22-illness-have-a-toothache.mp3"
+    },
+    {
+      "word": "have a headache",
+      "phonetic": "",
+      "translation": "头疼",
+      "word_audio": "practice/primary_required/words/22-illness-have-a-headache.mp3",
+      "sentence": "She has a headache so she goes to hospital.",
+      "sentence_translation": "她头疼，所以她去了医院。",
+      "sentence_audio": "practice/primary_required/sentences/22-illness-have-a-headache.mp3"
+    },
+    {
+      "word": "have a sore throat",
+      "phonetic": "",
+      "translation": "喉咙疼",
+      "word_audio": "practice/primary_required/words/22-illness-have-a-sore-throat.mp3",
+      "sentence": "I can't speak loudly because I have a sore throat.",
+      "sentence_translation": "我没法大声讲话，因为我喉咙疼。",
+      "sentence_audio": "practice/primary_required/sentences/22-illness-have-a-sore-throat.mp3"
+    },
+    {
+      "word": "have a stomachache",
+      "phonetic": "",
+      "translation": "胃疼",
+      "word_audio": "practice/primary_required/words/22-illness-have-a-stomachache.mp3",
+      "sentence": "I have a stomachache. I want to have some medicine.",
+      "sentence_translation": "我胃疼。我想开点药。",
+      "sentence_audio": "practice/primary_required/sentences/22-illness-have-a-stomachache.mp3"
+    }
+  ]
+}

@@ -1,0 +1,284 @@
+{
+  "subCategory": "小学必背单词 动物 (Animals)",
+  "words": [
+    {
+      "word": "cat",
+      "phonetic": "/kæt/",
+      "translation": "猫",
+      "word_audio": "practice/primary_required/words/04-animals-cat.mp3",
+      "sentence": "I love the small cat.",
+      "sentence_translation": "我喜欢这只小猫。",
+      "sentence_audio": "practice/primary_required/sentences/04-animals-cat.mp3"
+    },
+    {
+      "word": "dog",
+      "phonetic": "/dɒg/",
+      "translation": "狗",
+      "word_audio": "practice/primary_required/words/04-animals-dog.mp3",
+      "sentence": "This is my dog.",
+      "sentence_translation": "这是我的狗。",
+      "sentence_audio": "practice/primary_required/sentences/04-animals-dog.mp3"
+    },
+    {
+      "word": "pig",
+      "phonetic": "/pɪg/",
+      "translation": "猪",
+      "word_audio": "practice/primary_required/words/04-animals-pig.mp3",
+      "sentence": "The pig is very fat.",
+      "sentence_translation": "这只猪非常胖。",
+      "sentence_audio": "practice/primary_required/sentences/04-animals-pig.mp3"
+    },
+    {
+      "word": "duck",
+      "phonetic": "/dʌk/",
+      "translation": "鸭子",
+      "word_audio": "practice/primary_required/words/04-animals-duck.mp3",
+      "sentence": "They're ducks.",
+      "sentence_translation": "它们是鸭子。",
+      "sentence_audio": "practice/primary_required/sentences/04-animals-duck.mp3"
+    },
+    {
+      "word": "rabbit",
+      "phonetic": "/'ræbɪt/",
+      "translation": "兔子",
+      "word_audio": "practice/primary_required/words/04-animals-rabbit.mp3",
+      "sentence": "This is a story about rabbits.",
+      "sentence_translation": "这是一个关于兔子的故事。",
+      "sentence_audio": "practice/primary_required/sentences/04-animals-rabbit.mp3"
+    },
+    {
+      "word": "horse",
+      "phonetic": "/hɔ:s/",
+      "translation": "马",
+      "word_audio": "practice/primary_required/words/04-animals-horse.mp3",
+      "sentence": "My father likes riding a horse.",
+      "sentence_translation": "我爸爸喜欢骑马。",
+      "sentence_audio": "practice/primary_required/sentences/04-animals-horse.mp3"
+    },
+    {
+      "word": "elephant",
+      "phonetic": "/'elɪfənt/",
+      "translation": "大象",
+      "word_audio": "practice/primary_required/words/04-animals-elephant.mp3",
+      "sentence": "The elephant is tall and strong.",
+      "sentence_translation": "这头大象又高又壮。",
+      "sentence_audio": "practice/primary_required/sentences/04-animals-elephant.mp3"
+    },
+    {
+      "word": "ant",
+      "phonetic": "/ænt/",
+      "translation": "蚂蚁",
+      "word_audio": "practice/primary_required/words/04-animals-ant.mp3",
+      "sentence": "The ant is very small.",
+      "sentence_translation": "这只蚂蚁非常小。",
+      "sentence_audio": "practice/primary_required/sentences/04-animals-ant.mp3"
+    },
+    {
+      "word": "fish",
+      "phonetic": "/fɪʃ/",
+      "translation": "鱼",
+      "word_audio": "practice/primary_required/words/04-animals-fish.mp3",
+      "sentence": "There are many fish in the river.",
+      "sentence_translation": "河里有很多鱼。",
+      "sentence_audio": "practice/primary_required/sentences/04-animals-fish.mp3"
+    },
+    {
+      "word": "bird",
+      "phonetic": "/bɜ:d/",
+      "translation": "鸟",
+      "word_audio": "practice/primary_required/words/04-animals-bird.mp3",
+      "sentence": "There are some birds in the tree.",
+      "sentence_translation": "树上有一些鸟。",
+      "sentence_audio": "practice/primary_required/sentences/04-animals-bird.mp3"
+    },
+    {
+      "word": "snake",
+      "phonetic": "/sneɪk/",
+      "translation": "蛇",
+      "word_audio": "practice/primary_required/words/04-animals-snake.mp3",
+      "sentence": "I'm afraid of snakes.",
+      "sentence_translation": "我害怕蛇。",
+      "sentence_audio": "practice/primary_required/sentences/04-animals-snake.mp3"
+    },
+    {
+      "word": "mouse",
+      "phonetic": "/maʊs/",
+      "translation": "老鼠",
+      "word_audio": "practice/primary_required/words/04-animals-mouse.mp3",
+      "sentence": "The mouse runs fast.",
+      "sentence_translation": "这只老鼠跑得很快。",
+      "sentence_audio": "practice/primary_required/sentences/04-animals-mouse.mp3"
+    },
+    {
+      "word": "kangaroo",
+      "phonetic": "/ˌkæŋgə'ru:/",
+      "translation": "袋鼠",
+      "word_audio": "practice/primary_required/words/04-animals-kangaroo.mp3",
+      "sentence": "The kangaroo is from Australia.",
+      "sentence_translation": "袋鼠来自澳大利亚。",
+      "sentence_audio": "practice/primary_required/sentences/04-animals-kangaroo.mp3"
+    },
+    {
+      "word": "monkey",
+      "phonetic": "/'mʌŋki/",
+      "translation": "猴子",
+      "word_audio": "practice/primary_required/words/04-animals-monkey.mp3",
+      "sentence": "Monkeys like bananas.",
+      "sentence_translation": "猴子喜欢香蕉。",
+      "sentence_audio": "practice/primary_required/sentences/04-animals-monkey.mp3"
+    },
+    {
+      "word": "panda",
+      "phonetic": "/'pændə/",
+      "translation": "熊猫",
+      "word_audio": "practice/primary_required/words/04-animals-panda.mp3",
+      "sentence": "The panda is very cute.",
+      "sentence_translation": "这只熊猫非常可爱。",
+      "sentence_audio": "practice/primary_required/sentences/04-animals-panda.mp3"
+    },
+    {
+      "word": "bear",
+      "phonetic": "/beə(r)/",
+      "translation": "熊",
+      "word_audio": "practice/primary_required/words/04-animals-bear.mp3",
+      "sentence": "The bear is sleeping.",
+      "sentence_translation": "这只熊正在睡觉。",
+      "sentence_audio": "practice/primary_required/sentences/04-animals-bear.mp3"
+    },
+    {
+      "word": "lion",
+      "phonetic": "/'laɪən/",
+      "translation": "狮子",
+      "word_audio": "practice/primary_required/words/04-animals-lion.mp3",
+      "sentence": "I can see a lion.",
+      "sentence_translation": "我能看到一头狮子。",
+      "sentence_audio": "practice/primary_required/sentences/04-animals-lion.mp3"
+    },
+    {
+      "word": "tiger",
+      "phonetic": "/'taɪgə(r)/",
+      "translation": "老虎",
+      "word_audio": "practice/primary_required/words/04-animals-tiger.mp3",
+      "sentence": "Tigers eat meat.",
+      "sentence_translation": "老虎吃肉。",
+      "sentence_audio": "practice/primary_required/sentences/04-animals-tiger.mp3"
+    },
+    {
+      "word": "fox",
+      "phonetic": "/fɒks/",
+      "translation": "狐狸",
+      "word_audio": "practice/primary_required/words/04-animals-fox.mp3",
+      "sentence": "The fox is very clever.",
+      "sentence_translation": "这只狐狸很聪明。",
+      "sentence_audio": "practice/primary_required/sentences/04-animals-fox.mp3"
+    },
+    {
+      "word": "zebra",
+      "phonetic": "/'zebrə/",
+      "translation": "斑马",
+      "word_audio": "practice/primary_required/words/04-animals-zebra.mp3",
+      "sentence": "Zebras are black and white.",
+      "sentence_translation": "斑马是黑白相间的。",
+      "sentence_audio": "practice/primary_required/sentences/04-animals-zebra.mp3"
+    },
+    {
+      "word": "deer",
+      "phonetic": "/dɪə(r)/",
+      "translation": "鹿",
+      "word_audio": "practice/primary_required/words/04-animals-deer.mp3",
+      "sentence": "It's a deer.",
+      "sentence_translation": "它是一只鹿。",
+      "sentence_audio": "practice/primary_required/sentences/04-animals-deer.mp3"
+    },
+    {
+      "word": "giraffe",
+      "phonetic": "/dʒə'rɑ:f/",
+      "translation": "长颈鹿",
+      "word_audio": "practice/primary_required/words/04-animals-giraffe.mp3",
+      "sentence": "The giraffe is so tall.",
+      "sentence_translation": "这只长颈鹿真高。",
+      "sentence_audio": "practice/primary_required/sentences/04-animals-giraffe.mp3"
+    },
+    {
+      "word": "goose",
+      "phonetic": "/gu:s/",
+      "translation": "鹅",
+      "word_audio": "practice/primary_required/words/04-animals-goose.mp3",
+      "sentence": "Look at the goose.",
+      "sentence_translation": "看这只鹅。",
+      "sentence_audio": "practice/primary_required/sentences/04-animals-goose.mp3"
+    },
+    {
+      "word": "hen",
+      "phonetic": "/hen/",
+      "translation": "母鸡",
+      "word_audio": "practice/primary_required/words/04-animals-hen.mp3",
+      "sentence": "I see a hen.",
+      "sentence_translation": "我看见一只母鸡。",
+      "sentence_audio": "practice/primary_required/sentences/04-animals-hen.mp3"
+    },
+    {
+      "word": "turkey",
+      "phonetic": "/'tɜ:ki/",
+      "translation": "火鸡",
+      "word_audio": "practice/primary_required/words/04-animals-turkey.mp3",
+      "sentence": "It looks like a turkey.",
+      "sentence_translation": "它看起来像一只火鸡。",
+      "sentence_audio": "practice/primary_required/sentences/04-animals-turkey.mp3"
+    },
+    {
+      "word": "lamb",
+      "phonetic": "/læm/",
+      "translation": "小羊",
+      "word_audio": "practice/primary_required/words/04-animals-lamb.mp3",
+      "sentence": "Mary has a little lamb.",
+      "sentence_translation": "玛丽有只小羊羔。",
+      "sentence_audio": "practice/primary_required/sentences/04-animals-lamb.mp3"
+    },
+    {
+      "word": "sheep",
+      "phonetic": "/ʃi:p/",
+      "translation": "绵羊",
+      "word_audio": "practice/primary_required/words/04-animals-sheep.mp3",
+      "sentence": "This is a sheep.",
+      "sentence_translation": "这是一只绵羊。",
+      "sentence_audio": "practice/primary_required/sentences/04-animals-sheep.mp3"
+    },
+    {
+      "word": "goat",
+      "phonetic": "/gəʊt/",
+      "translation": "山羊",
+      "word_audio": "practice/primary_required/words/04-animals-goat.mp3",
+      "sentence": "It's not a sheep. It's a goat.",
+      "sentence_translation": "它不是一只绵羊。它是一只山羊。",
+      "sentence_audio": "practice/primary_required/sentences/04-animals-goat.mp3"
+    },
+    {
+      "word": "cow",
+      "phonetic": "/kaʊ/",
+      "translation": "奶牛",
+      "word_audio": "practice/primary_required/words/04-animals-cow.mp3",
+      "sentence": "These are cows.",
+      "sentence_translation": "这些是奶牛。",
+      "sentence_audio": "practice/primary_required/sentences/04-animals-cow.mp3"
+    },
+    {
+      "word": "shark",
+      "phonetic": "/ʃɑ:k/",
+      "translation": "鲨鱼",
+      "word_audio": "practice/primary_required/words/04-animals-shark.mp3",
+      "sentence": "Sharks' teeth are sharp.",
+      "sentence_translation": "鲨鱼的牙齿很锋利。",
+      "sentence_audio": "practice/primary_required/sentences/04-animals-shark.mp3"
+    },
+    {
+      "word": "seal",
+      "phonetic": "/si:l/",
+      "translation": "海豹",
+      "word_audio": "practice/primary_required/words/04-animals-seal.mp3",
+      "sentence": "I want to see the seal show.",
+      "sentence_translation": "我想看海豹表演。",
+      "sentence_audio": "practice/primary_required/sentences/04-animals-seal.mp3"
+    }
+  ]
+}

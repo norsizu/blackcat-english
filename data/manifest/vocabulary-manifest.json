@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "series": [
+    {
+      "id": "grade6b",
+      "name": "六年级下册",
+      "dataKey": "六年级下册",
+      "cover": null,
+      "gradient": "from-[#FFD166] to-[#F4A261]",
+      "description": "六年级下册课本词汇与句型练习",
+      "tags": ["课本", "六下"],
+      "units": [
+        {
+          "source": "./data/vocabulary/textbook/grade6b/unit1.json"
+        },
+        {
+          "source": "./data/vocabulary/textbook/grade6b/unit2.json"
+        },
+        {
+          "source": "./data/vocabulary/textbook/grade6b/unit3.json"
+        },
+        {
+          "source": "./data/vocabulary/textbook/grade6b/unit4.json"
+        },
+        {
+          "source": "./data/vocabulary/textbook/grade6b/unit5.json"
+        },
+        {
+          "source": "./data/vocabulary/textbook/grade6b/unit6.json"
+        }
+      ]
+    }
+  ]
+}

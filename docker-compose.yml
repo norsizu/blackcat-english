@@ -1,0 +1,61 @@
+services:
+  asr:
+    build:
+      context: ./asr_server
+    container_name: grace-english-asr
+    restart: unless-stopped
+    environment:
+      WHISPER_MODEL: ${WHISPER_MODEL:-base}
+      WHISPER_MODEL_PATH: ${WHISPER_MODEL_PATH:-}
+      ASR_DEVICE: ${ASR_DEVICE:-cpu}
+      ASR_COMPUTE_TYPE: ${ASR_COMPUTE_TYPE:-int8}
+      CORS_ORIGINS: ${CORS_ORIGINS:-*}
+      HF_ENDPOINT: ${HF_ENDPOINT:-}
+      PROGRESS_DB_PATH: ${PROGRESS_DB_PATH:-/models/grace_progress.sqlite3}
+    expose:
+      - "8000"
+    volumes:
+      - ./asr_models:/models
+      - ./asr_cache/huggingface:/root/.cache/huggingface
+      - ./asr_server/app.py:/app/app.py:ro
+    healthcheck:
+      test: [ "CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/health', timeout=3)" ]
+      interval: 10s
+      timeout: 5s
+      retries: 6
+      start_period: 10s
+
+  web:
+    build:
+      context: .
+      dockerfile: Dockerfile.web
+    container_name: grace-english-web
+    restart: unless-stopped
+    depends_on:
+      asr:
+        condition: service_healthy
+    ports:
+      - "${WEB_PORT:-8080}:80"
+    volumes:
+      # 核心文件
+      - ./index.html:/usr/share/nginx/html/index.html:ro
+      - ./app.js:/usr/share/nginx/html/app.js:ro
+      - ./app-config.js:/usr/share/nginx/html/app-config.js:ro
+      - ./localData.js:/usr/share/nginx/html/localData.js:ro
+      - ./favicon.ico:/usr/share/nginx/html/favicon.ico:ro
+      # 编译输出
+      - ./dist:/usr/share/nginx/html/dist:ro
+      # 代码目录
+      - ./components:/usr/share/nginx/html/components:ro
+      - ./services:/usr/share/nginx/html/services:ro
+      - ./utils:/usr/share/nginx/html/utils:ro
+      # 数据目录
+      - ./data:/usr/share/nginx/html/data:ro
+      # 资源目录
+      - ./practice:/usr/share/nginx/html/practice:ro
+      - ./vendor:/usr/share/nginx/html/vendor:ro
+      - ./audio:/usr/share/nginx/html/audio:ro
+      - ./gallery:/usr/share/nginx/html/gallery:ro
+      - ./pic:/usr/share/nginx/html/pic:ro
+      - ./assets:/usr/share/nginx/html/assets:ro
+      - ./css:/usr/share/nginx/html/css:ro

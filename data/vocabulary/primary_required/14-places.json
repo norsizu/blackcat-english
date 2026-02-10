@@ -1,0 +1,338 @@
+{
+  "subCategory": "小学必背单词 地点 (Places)",
+  "words": [
+    {
+      "word": "home",
+      "phonetic": "/həʊm/",
+      "translation": "家",
+      "word_audio": "practice/primary_required/words/14-places-home.mp3",
+      "sentence": "John is at home.",
+      "sentence_translation": "约翰在家。",
+      "sentence_audio": "practice/primary_required/sentences/14-places-home.mp3"
+    },
+    {
+      "word": "room",
+      "phonetic": "/ru:m/",
+      "translation": "房间",
+      "word_audio": "practice/primary_required/words/14-places-room.mp3",
+      "sentence": "I often clean my room.",
+      "sentence_translation": "我经常打扫我的房间。",
+      "sentence_audio": "practice/primary_required/sentences/14-places-room.mp3"
+    },
+    {
+      "word": "bedroom",
+      "phonetic": "/'bedru:m/",
+      "translation": "卧室",
+      "word_audio": "practice/primary_required/words/14-places-bedroom.mp3",
+      "sentence": "I have a new bedroom.",
+      "sentence_translation": "我有一间新卧室。",
+      "sentence_audio": "practice/primary_required/sentences/14-places-bedroom.mp3"
+    },
+    {
+      "word": "bathroom",
+      "phonetic": "/'bɑ:θru:m/",
+      "translation": "卫生间",
+      "word_audio": "practice/primary_required/words/14-places-bathroom.mp3",
+      "sentence": "The bathroom is on the first floor.",
+      "sentence_translation": "卫生间在一楼。",
+      "sentence_audio": "practice/primary_required/sentences/14-places-bathroom.mp3"
+    },
+    {
+      "word": "living room",
+      "phonetic": "/'lɪvɪŋ ru:m/",
+      "translation": "起居室；客厅",
+      "word_audio": "practice/primary_required/words/14-places-living-room.mp3",
+      "sentence": "Dick is watching TV in the living room.",
+      "sentence_translation": "迪克正在客厅看电视。",
+      "sentence_audio": "practice/primary_required/sentences/14-places-living-room.mp3"
+    },
+    {
+      "word": "kitchen",
+      "phonetic": "/'kɪtʃɪn/",
+      "translation": "厨房",
+      "word_audio": "practice/primary_required/words/14-places-kitchen.mp3",
+      "sentence": "The fridge is in the kitchen.",
+      "sentence_translation": "冰箱在厨房。",
+      "sentence_audio": "practice/primary_required/sentences/14-places-kitchen.mp3"
+    },
+    {
+      "word": "classroom",
+      "phonetic": "/'klɑ:sru:m/",
+      "translation": "教室",
+      "word_audio": "practice/primary_required/words/14-places-classroom.mp3",
+      "sentence": "We have a new classroom.",
+      "sentence_translation": "我们有一间新教室。",
+      "sentence_audio": "practice/primary_required/sentences/14-places-classroom.mp3"
+    },
+    {
+      "word": "school",
+      "phonetic": "/sku:l/",
+      "translation": "学校",
+      "word_audio": "practice/primary_required/words/14-places-school.mp3",
+      "sentence": "I usually go to school by bike.",
+      "sentence_translation": "我通常骑自行车去上学。",
+      "sentence_audio": "practice/primary_required/sentences/14-places-school.mp3"
+    },
+    {
+      "word": "park",
+      "phonetic": "/pɑ:k/",
+      "translation": "公园",
+      "word_audio": "practice/primary_required/words/14-places-park.mp3",
+      "sentence": "It's next to the park on Dongfang Street.",
+      "sentence_translation": "它在东方街公园的旁边。",
+      "sentence_audio": "practice/primary_required/sentences/14-places-park.mp3"
+    },
+    {
+      "word": "library",
+      "phonetic": "/'laɪbrəri/",
+      "translation": "图书馆",
+      "word_audio": "practice/primary_required/words/14-places-library.mp3",
+      "sentence": "There was no library in my old school.",
+      "sentence_translation": "我以前的学校里没有图书馆。",
+      "sentence_audio": "practice/primary_required/sentences/14-places-library.mp3"
+    },
+    {
+      "word": "post office",
+      "phonetic": "/'pəʊst 'ɒfɪs/",
+      "translation": "邮局",
+      "word_audio": "practice/primary_required/words/14-places-post-office.mp3",
+      "sentence": "I'm going to the post office.",
+      "sentence_translation": "我打算去邮局。",
+      "sentence_audio": "practice/primary_required/sentences/14-places-post-office.mp3"
+    },
+    {
+      "word": "hospital",
+      "phonetic": "/'hɒspɪtl/",
+      "translation": "医院",
+      "word_audio": "practice/primary_required/words/14-places-hospital.mp3",
+      "sentence": "Turn right at the hospital.",
+      "sentence_translation": "在医院右转。",
+      "sentence_audio": "practice/primary_required/sentences/14-places-hospital.mp3"
+    },
+    {
+      "word": "cinema",
+      "phonetic": "/'sɪnəmə/",
+      "translation": "电影院",
+      "word_audio": "practice/primary_required/words/14-places-cinema.mp3",
+      "sentence": "We are going to the cinema.",
+      "sentence_translation": "我们将要去电影院。",
+      "sentence_audio": "practice/primary_required/sentences/14-places-cinema.mp3"
+    },
+    {
+      "word": "bookstore",
+      "phonetic": "/'bʊkstɔ:/",
+      "translation": "书店",
+      "word_audio": "practice/primary_required/words/14-places-bookstore.mp3",
+      "sentence": "Turn left at the bookstore.",
+      "sentence_translation": "在书店左转。",
+      "sentence_audio": "practice/primary_required/sentences/14-places-bookstore.mp3"
+    },
+    {
+      "word": "farm",
+      "phonetic": "/fɑ:m/",
+      "translation": "农场",
+      "word_audio": "practice/primary_required/words/14-places-farm.mp3",
+      "sentence": "He lives on a farm.",
+      "sentence_translation": "他住在农场。",
+      "sentence_audio": "practice/primary_required/sentences/14-places-farm.mp3"
+    },
+    {
+      "word": "zoo",
+      "phonetic": "/zu:/",
+      "translation": "动物园",
+      "word_audio": "practice/primary_required/words/14-places-zoo.mp3",
+      "sentence": "There are many animals in the zoo.",
+      "sentence_translation": "动物园里有很多动物。",
+      "sentence_audio": "practice/primary_required/sentences/14-places-zoo.mp3"
+    },
+    {
+      "word": "garden",
+      "phonetic": "/'gɑ:dn/",
+      "translation": "花园",
+      "word_audio": "practice/primary_required/words/14-places-garden.mp3",
+      "sentence": "He is watering flowers in the garden.",
+      "sentence_translation": "他正在花园里浇花。",
+      "sentence_audio": "practice/primary_required/sentences/14-places-garden.mp3"
+    },
+    {
+      "word": "playground",
+      "phonetic": "/'pleɪgraʊnd/",
+      "translation": "操场",
+      "word_audio": "practice/primary_required/words/14-places-playground.mp3",
+      "sentence": "They are having a sports meet on the playground.",
+      "sentence_translation": "他们正在操场开运动会。",
+      "sentence_audio": "practice/primary_required/sentences/14-places-playground.mp3"
+    },
+    {
+      "word": "canteen",
+      "phonetic": "/kæn'ti:n/",
+      "translation": "餐厅",
+      "word_audio": "practice/primary_required/words/14-places-canteen.mp3",
+      "sentence": "Let's go to the canteen to have lunch.",
+      "sentence_translation": "我们去餐厅吃午饭吧。",
+      "sentence_audio": "practice/primary_required/sentences/14-places-canteen.mp3"
+    },
+    {
+      "word": "teachers' office",
+      "phonetic": "/'ti:tʃəz 'ɒfɪs/",
+      "translation": "教师办公室",
+      "word_audio": "practice/primary_required/words/14-places-teachers-office.mp3",
+      "sentence": "I have to go to the teachers' office to hand in my homework.",
+      "sentence_translation": "我必须去办公室交作业。",
+      "sentence_audio": "practice/primary_required/sentences/14-places-teachers-office.mp3"
+    },
+    {
+      "word": "gym",
+      "phonetic": "/dʒɪm/",
+      "translation": "体育馆",
+      "word_audio": "practice/primary_required/words/14-places-gym.mp3",
+      "sentence": "There is a new gym in the school.",
+      "sentence_translation": "这个学校有一个新体育馆。",
+      "sentence_audio": "practice/primary_required/sentences/14-places-gym.mp3"
+    },
+    {
+      "word": "washroom",
+      "phonetic": "/'wɒʃru:m/",
+      "translation": "盥洗室",
+      "word_audio": "practice/primary_required/words/14-places-washroom.mp3",
+      "sentence": "She is washing her face in the washroom.",
+      "sentence_translation": "她正在盥洗室洗脸。",
+      "sentence_audio": "practice/primary_required/sentences/14-places-washroom.mp3"
+    },
+    {
+      "word": "art room",
+      "phonetic": "/ɑ:t ru:m/",
+      "translation": "美术教室",
+      "word_audio": "practice/primary_required/words/14-places-art-room.mp3",
+      "sentence": "Time for art class. Let's go to the art room.",
+      "sentence_translation": "该上美术课了。我们一起去美术教室吧。",
+      "sentence_audio": "practice/primary_required/sentences/14-places-art-room.mp3"
+    },
+    {
+      "word": "computer room",
+      "phonetic": "/kəm'pju:tə ru:m/",
+      "translation": "计算机房",
+      "word_audio": "practice/primary_required/words/14-places-computer-room.mp3",
+      "sentence": "There are fifty computers in our computer room.",
+      "sentence_translation": "我们的计算机房里有50台电脑。",
+      "sentence_audio": "practice/primary_required/sentences/14-places-computer-room.mp3"
+    },
+    {
+      "word": "music room",
+      "phonetic": "/'mju:zɪk ru:m/",
+      "translation": "音乐教室",
+      "word_audio": "practice/primary_required/words/14-places-music-room.mp3",
+      "sentence": "This is our music room.",
+      "sentence_translation": "这是我们的音乐教室。",
+      "sentence_audio": "practice/primary_required/sentences/14-places-music-room.mp3"
+    },
+    {
+      "word": "TV room",
+      "phonetic": "/ˌti:'vi: ru:m/",
+      "translation": "电视房",
+      "word_audio": "practice/primary_required/words/14-places-tv-room.mp3",
+      "sentence": "This is a TV room.",
+      "sentence_translation": "这是一个电视房。",
+      "sentence_audio": "practice/primary_required/sentences/14-places-tv-room.mp3"
+    },
+    {
+      "word": "flat",
+      "phonetic": "/flæt/",
+      "translation": "公寓",
+      "word_audio": "practice/primary_required/words/14-places-flat.mp3",
+      "sentence": "Nick lives in a flat.",
+      "sentence_translation": "尼克住在一栋公寓里。",
+      "sentence_audio": "practice/primary_required/sentences/14-places-flat.mp3"
+    },
+    {
+      "word": "company",
+      "phonetic": "/'kʌmpəni/",
+      "translation": "公司",
+      "word_audio": "practice/primary_required/words/14-places-company.mp3",
+      "sentence": "My father works in a big company.",
+      "sentence_translation": "我的爸爸在一家大公司工作。",
+      "sentence_audio": "practice/primary_required/sentences/14-places-company.mp3"
+    },
+    {
+      "word": "factory",
+      "phonetic": "/'fæktəri/",
+      "translation": "工厂",
+      "word_audio": "practice/primary_required/words/14-places-factory.mp3",
+      "sentence": "This is a car factory.",
+      "sentence_translation": "这是一家汽车制造厂。",
+      "sentence_audio": "practice/primary_required/sentences/14-places-factory.mp3"
+    },
+    {
+      "word": "pet shop",
+      "phonetic": "/pet ʃɒp/",
+      "translation": "宠物店",
+      "word_audio": "practice/primary_required/words/14-places-pet-shop.mp3",
+      "sentence": "I'm going to go to the pet shop.",
+      "sentence_translation": "我打算去宠物店。",
+      "sentence_audio": "practice/primary_required/sentences/14-places-pet-shop.mp3"
+    },
+    {
+      "word": "science museum",
+      "phonetic": "/'saɪəns mju:'zi:əm/",
+      "translation": "科学博物馆",
+      "word_audio": "practice/primary_required/words/14-places-science-museum.mp3",
+      "sentence": "They went to the science museum yesterday.",
+      "sentence_translation": "他们昨天去了科学博物馆。",
+      "sentence_audio": "practice/primary_required/sentences/14-places-science-museum.mp3"
+    },
+    {
+      "word": "the Great Wall",
+      "phonetic": "/ðə greɪt wɔ:l/",
+      "translation": "长城",
+      "word_audio": "practice/primary_required/words/14-places-the-great-wall.mp3",
+      "sentence": "I want to visit the Great Wall.",
+      "sentence_translation": "我想游览长城。",
+      "sentence_audio": "practice/primary_required/sentences/14-places-the-great-wall.mp3"
+    },
+    {
+      "word": "supermarket",
+      "phonetic": "/'su:pəmɑ:kɪt/",
+      "translation": "超市",
+      "word_audio": "practice/primary_required/words/14-places-supermarket.mp3",
+      "sentence": "Is there a supermarket near the house?",
+      "sentence_translation": "这座房子附近有超市吗？",
+      "sentence_audio": "practice/primary_required/sentences/14-places-supermarket.mp3"
+    },
+    {
+      "word": "bank",
+      "phonetic": "/bæŋk/",
+      "translation": "银行",
+      "word_audio": "practice/primary_required/words/14-places-bank.mp3",
+      "sentence": "There is a bank near the shop.",
+      "sentence_translation": "商店附近有一家银行。",
+      "sentence_audio": "practice/primary_required/sentences/14-places-bank.mp3"
+    },
+    {
+      "word": "country",
+      "phonetic": "/'kʌntri/",
+      "translation": "乡村；国家",
+      "word_audio": "practice/primary_required/words/14-places-country.mp3",
+      "sentence": "He often goes to other countries.",
+      "sentence_translation": "他经常去其他国家。",
+      "sentence_audio": "practice/primary_required/sentences/14-places-country.mp3"
+    },
+    {
+      "word": "village",
+      "phonetic": "/'vɪlɪdʒ/",
+      "translation": "村庄",
+      "word_audio": "practice/primary_required/words/14-places-village.mp3",
+      "sentence": "In front of the mountain there is a small village.",
+      "sentence_translation": "山的前面有一个小村庄。",
+      "sentence_audio": "practice/primary_required/sentences/14-places-village.mp3"
+    },
+    {
+      "word": "city",
+      "phonetic": "/'sɪtɪ/",
+      "translation": "城市",
+      "word_audio": "practice/primary_required/words/14-places-city.mp3",
+      "sentence": "There is a pet hospital in my city.",
+      "sentence_translation": "我那座城有一家宠物医院。",
+      "sentence_audio": "practice/primary_required/sentences/14-places-city.mp3"
+    }
+  ]
+}

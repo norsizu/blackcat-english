@@ -1,0 +1,176 @@
+{
+  "subCategory": "小学必背单词 学习用品 (School Supplies)",
+  "words": [
+    {
+      "word": "pen",
+      "phonetic": "/pen/",
+      "translation": "钢笔",
+      "word_audio": "practice/primary_required/words/01-school-supplies-pen.mp3",
+      "sentence": "I have a new pen.",
+      "sentence_translation": "我有一支新钢笔。",
+      "sentence_audio": "practice/primary_required/sentences/01-school-supplies-pen.mp3"
+    },
+    {
+      "word": "pencil",
+      "phonetic": "/'pensl/",
+      "translation": "铅笔",
+      "word_audio": "practice/primary_required/words/01-school-supplies-pencil.mp3",
+      "sentence": "Is this your pencil?",
+      "sentence_translation": "这是你的铅笔吗？",
+      "sentence_audio": "practice/primary_required/sentences/01-school-supplies-pencil.mp3"
+    },
+    {
+      "word": "pencil box",
+      "phonetic": "/'pensl bɒks/",
+      "translation": "铅笔盒",
+      "word_audio": "practice/primary_required/words/01-school-supplies-pencil-box.mp3",
+      "sentence": "Where is your pencil box?",
+      "sentence_translation": "你的铅笔盒在哪里？",
+      "sentence_audio": "practice/primary_required/sentences/01-school-supplies-pencil-box.mp3"
+    },
+    {
+      "word": "ruler",
+      "phonetic": "/'ru:lə(r)/",
+      "translation": "尺子",
+      "word_audio": "practice/primary_required/words/01-school-supplies-ruler.mp3",
+      "sentence": "Can I use your ruler?",
+      "sentence_translation": "我能用你的尺子吗？",
+      "sentence_audio": "practice/primary_required/sentences/01-school-supplies-ruler.mp3"
+    },
+    {
+      "word": "book",
+      "phonetic": "/bʊk/",
+      "translation": "书",
+      "word_audio": "practice/primary_required/words/01-school-supplies-book.mp3",
+      "sentence": "The book is in the desk.",
+      "sentence_translation": "这本书在书桌里。",
+      "sentence_audio": "practice/primary_required/sentences/01-school-supplies-book.mp3"
+    },
+    {
+      "word": "bag",
+      "phonetic": "/bæg/",
+      "translation": "包",
+      "word_audio": "practice/primary_required/words/01-school-supplies-bag.mp3",
+      "sentence": "Whose bag is that?",
+      "sentence_translation": "那是谁的包？",
+      "sentence_audio": "practice/primary_required/sentences/01-school-supplies-bag.mp3"
+    },
+    {
+      "word": "postcard",
+      "phonetic": "/'pəʊstkɑ:d/",
+      "translation": "明信片",
+      "word_audio": "practice/primary_required/words/01-school-supplies-postcard.mp3",
+      "sentence": "I want to buy a postcard.",
+      "sentence_translation": "我想买一张明信片。",
+      "sentence_audio": "practice/primary_required/sentences/01-school-supplies-postcard.mp3"
+    },
+    {
+      "word": "newspaper",
+      "phonetic": "/'nju:zpeɪpə(r)/",
+      "translation": "报纸",
+      "word_audio": "practice/primary_required/words/01-school-supplies-newspaper.mp3",
+      "sentence": "My grandpa is reading the newspaper.",
+      "sentence_translation": "我的爷爷正在看报纸。",
+      "sentence_audio": "practice/primary_required/sentences/01-school-supplies-newspaper.mp3"
+    },
+    {
+      "word": "schoolbag",
+      "phonetic": "/'sku:lbæg/",
+      "translation": "书包",
+      "word_audio": "practice/primary_required/words/01-school-supplies-schoolbag.mp3",
+      "sentence": "What's in your schoolbag?",
+      "sentence_translation": "你的书包里有什么？",
+      "sentence_audio": "practice/primary_required/sentences/01-school-supplies-schoolbag.mp3"
+    },
+    {
+      "word": "eraser",
+      "phonetic": "/ɪ'reɪzə(r)/",
+      "translation": "橡皮",
+      "word_audio": "practice/primary_required/words/01-school-supplies-eraser.mp3",
+      "sentence": "This is an eraser.",
+      "sentence_translation": "这是一块橡皮。",
+      "sentence_audio": "practice/primary_required/sentences/01-school-supplies-eraser.mp3"
+    },
+    {
+      "word": "crayon",
+      "phonetic": "/'kreɪən/",
+      "translation": "蜡笔",
+      "word_audio": "practice/primary_required/words/01-school-supplies-crayon.mp3",
+      "sentence": "How many crayons do you have?",
+      "sentence_translation": "你有多少支蜡笔？",
+      "sentence_audio": "practice/primary_required/sentences/01-school-supplies-crayon.mp3"
+    },
+    {
+      "word": "sharpener",
+      "phonetic": "/'ʃɑ:pnə(r)/",
+      "translation": "卷笔刀",
+      "word_audio": "practice/primary_required/words/01-school-supplies-sharpener.mp3",
+      "sentence": "It's a new sharpener.",
+      "sentence_translation": "这是一个新卷笔刀。",
+      "sentence_audio": "practice/primary_required/sentences/01-school-supplies-sharpener.mp3"
+    },
+    {
+      "word": "storybook",
+      "phonetic": "/'stɔ:rɪbʊk/",
+      "translation": "故事书",
+      "word_audio": "practice/primary_required/words/01-school-supplies-storybook.mp3",
+      "sentence": "Are these your storybooks?",
+      "sentence_translation": "这些是你的故事书吗？",
+      "sentence_audio": "practice/primary_required/sentences/01-school-supplies-storybook.mp3"
+    },
+    {
+      "word": "notebook",
+      "phonetic": "/'nəʊtbʊk/",
+      "translation": "笔记本",
+      "word_audio": "practice/primary_required/words/01-school-supplies-notebook.mp3",
+      "sentence": "She has a new notebook.",
+      "sentence_translation": "她有一个新笔记本。",
+      "sentence_audio": "practice/primary_required/sentences/01-school-supplies-notebook.mp3"
+    },
+    {
+      "word": "Chinese book",
+      "phonetic": "/ˌtʃaɪ'ni:z bʊk/",
+      "translation": "语文书",
+      "word_audio": "practice/primary_required/words/01-school-supplies-chinese-book.mp3",
+      "sentence": "There is a Chinese book in my bag.",
+      "sentence_translation": "我包里有一本语文书。",
+      "sentence_audio": "practice/primary_required/sentences/01-school-supplies-chinese-book.mp3"
+    },
+    {
+      "word": "English book",
+      "phonetic": "/'ɪŋglɪʃ bʊk/",
+      "translation": "英语书",
+      "word_audio": "practice/primary_required/words/01-school-supplies-english-book.mp3",
+      "sentence": "I can't find my English book.",
+      "sentence_translation": "我找不到我的英语书了。",
+      "sentence_audio": "practice/primary_required/sentences/01-school-supplies-english-book.mp3"
+    },
+    {
+      "word": "maths book",
+      "phonetic": "/mæθs bʊk/",
+      "translation": "数学书",
+      "word_audio": "practice/primary_required/words/01-school-supplies-maths-book.mp3",
+      "sentence": "Whose maths book is this?",
+      "sentence_translation": "这是谁的数学书？",
+      "sentence_audio": "practice/primary_required/sentences/01-school-supplies-maths-book.mp3"
+    },
+    {
+      "word": "magazine",
+      "phonetic": "/ˌmægə'zi:n/",
+      "translation": "杂志",
+      "word_audio": "practice/primary_required/words/01-school-supplies-magazine.mp3",
+      "sentence": "I want to buy the new film magazine.",
+      "sentence_translation": "我想买期新的电影杂志。",
+      "sentence_audio": "practice/primary_required/sentences/01-school-supplies-magazine.mp3"
+    },
+    {
+      "word": "dictionary",
+      "phonetic": "/'dɪkʃənri/",
+      "translation": "词典",
+      "word_audio": "practice/primary_required/words/01-school-supplies-dictionary.mp3",
+      "sentence": "Give me the English-Chinese dictionary, please.",
+      "sentence_translation": "请把这本英汉词典给我。",
+      "sentence_audio": "practice/primary_required/sentences/01-school-supplies-dictionary.mp3"
+    }
+  ]
+}

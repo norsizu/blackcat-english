@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "series": [
+    {
+      "id": "grade6b",
+      "name": "六年级下册",
+      "grade": "六年级",
+      "semester": "下册",
+      "units": [
+        {
+          "unit": "Unit 1",
+          "source": "./data/dialogues/textbook/grade6b/unit1.json"
+        },
+        {
+          "unit": "Unit 2",
+          "source": "./data/dialogues/textbook/grade6b/unit2.json"
+        },
+        {
+          "unit": "Unit 3",
+          "source": "./data/dialogues/textbook/grade6b/unit3.json"
+        },
+        {
+          "unit": "Unit 4",
+          "source": "./data/dialogues/textbook/grade6b/unit4.json"
+        },
+        {
+          "unit": "Unit 5",
+          "source": "./data/dialogues/textbook/grade6b/unit5.json"
+        },
+        {
+          "unit": "Unit 6",
+          "source": "./data/dialogues/textbook/grade6b/unit6.json"
+        }
+      ]
+    }
+  ]
+}

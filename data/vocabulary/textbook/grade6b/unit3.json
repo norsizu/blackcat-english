@@ -1,0 +1,68 @@
+{
+  "subCategory": "六年级下册 Unit 3",
+  "words": [
+    {
+      "word": "volunteer",
+      "phonetic": "/ˌvɒlənˈtɪə/",
+      "translation": "志愿者",
+      "word_audio": "practice/textbook/grade6b/words/u3_volunteer.mp3",
+      "sentence": "Ted often does volunteer work in his community.",
+      "sentence_translation": "Ted 经常在社区做志愿服务。",
+      "sentence_audio": "practice/textbook/grade6b/sentences/u3_volunteer.mp3"
+    },
+    {
+      "word": "sandwich",
+      "phonetic": "/ˈsænwɪdʒ/",
+      "translation": "三明治",
+      "word_audio": "practice/textbook/grade6b/words/u3_sandwich.mp3",
+      "sentence": "I want a sandwich for breakfast.",
+      "sentence_translation": "我早餐想吃一个三明治。",
+      "sentence_audio": "practice/textbook/grade6b/sentences/u3_sandwich.mp3"
+    },
+    {
+      "word": "top",
+      "phonetic": "/tɒp/",
+      "translation": "上边；上面",
+      "word_audio": "practice/textbook/grade6b/words/u3_top.mp3",
+      "sentence": "Put the fruit on top of the table.",
+      "sentence_translation": "把水果放在桌子上面。",
+      "sentence_audio": "practice/textbook/grade6b/sentences/u3_top.mp3"
+    },
+    {
+      "word": "habit",
+      "phonetic": "/ˈhæbɪt/",
+      "translation": "习惯",
+      "word_audio": "practice/textbook/grade6b/words/u3_habit.mp3",
+      "sentence": "Brushing your teeth every day is a good habit.",
+      "sentence_translation": "每天刷牙是个好习惯。",
+      "sentence_audio": "practice/textbook/grade6b/sentences/u3_habit.mp3"
+    },
+    {
+      "word": "idea",
+      "phonetic": "/aɪˈdɪə/",
+      "translation": "主意；想法；意见",
+      "word_audio": "practice/textbook/grade6b/words/u3_idea.mp3",
+      "sentence": "That's a great idea for keeping healthy.",
+      "sentence_translation": "那是一个保持健康的好主意。",
+      "sentence_audio": "practice/textbook/grade6b/sentences/u3_idea.mp3"
+    },
+    {
+      "word": "less",
+      "phonetic": "/les/",
+      "translation": "更少",
+      "word_audio": "practice/textbook/grade6b/words/u3_less.mp3",
+      "sentence": "We should eat less candy and less ice-cream.",
+      "sentence_translation": "我们应该少吃糖果和冰淇淋。",
+      "sentence_audio": "practice/textbook/grade6b/sentences/u3_less.mp3"
+    },
+    {
+      "word": "at least",
+      "phonetic": "/æt liːst/",
+      "translation": "至少",
+      "word_audio": "practice/textbook/grade6b/words/u3_at-least.mp3",
+      "sentence": "We should exercise at least one hour a day.",
+      "sentence_translation": "我们每天至少要锻炼一小时。",
+      "sentence_audio": "practice/textbook/grade6b/sentences/u3_at-least.mp3"
+    }
+  ]
+}

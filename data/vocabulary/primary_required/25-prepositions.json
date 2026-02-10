@@ -1,0 +1,77 @@
+{
+  "subCategory": "小学必背单词 介词 (Prepositions)",
+  "words": [
+    {
+      "word": "in",
+      "phonetic": "/ɪn/",
+      "translation": "在……里面",
+      "word_audio": "practice/primary_required/words/25-prepositions-in.mp3",
+      "sentence": "The key is in my pocket.",
+      "sentence_translation": "钥匙在我的口袋里。",
+      "sentence_audio": "practice/primary_required/sentences/25-prepositions-in.mp3"
+    },
+    {
+      "word": "on",
+      "phonetic": "/ɒn/",
+      "translation": "在……上面",
+      "word_audio": "practice/primary_required/words/25-prepositions-on.mp3",
+      "sentence": "Put the book on the desk.",
+      "sentence_translation": "把书放在桌子上。",
+      "sentence_audio": "practice/primary_required/sentences/25-prepositions-on.mp3"
+    },
+    {
+      "word": "under",
+      "phonetic": "/'ʌndə(r)/",
+      "translation": "在……下面",
+      "word_audio": "practice/primary_required/words/25-prepositions-under.mp3",
+      "sentence": "My basketball is under the chair.",
+      "sentence_translation": "我的篮球在椅子下面。",
+      "sentence_audio": "practice/primary_required/sentences/25-prepositions-under.mp3"
+    },
+    {
+      "word": "near",
+      "phonetic": "/nɪə(r)/",
+      "translation": "在……附近",
+      "word_audio": "practice/primary_required/words/25-prepositions-near.mp3",
+      "sentence": "Anna's home is near the park.",
+      "sentence_translation": "安娜家在公园旁边。",
+      "sentence_audio": "practice/primary_required/sentences/25-prepositions-near.mp3"
+    },
+    {
+      "word": "behind",
+      "phonetic": "/bɪ'haɪnd/",
+      "translation": "在……后面",
+      "word_audio": "practice/primary_required/words/25-prepositions-behind.mp3",
+      "sentence": "The little dog hides behind the door.",
+      "sentence_translation": "那只小狗藏在门后。",
+      "sentence_audio": "practice/primary_required/sentences/25-prepositions-behind.mp3"
+    },
+    {
+      "word": "next to",
+      "phonetic": "/nekst tu:/",
+      "translation": "在……旁边",
+      "word_audio": "practice/primary_required/words/25-prepositions-next-to.mp3",
+      "sentence": "We sit next to each other.",
+      "sentence_translation": "我们紧挨着坐在起。",
+      "sentence_audio": "practice/primary_required/sentences/25-prepositions-next-to.mp3"
+    },
+    {
+      "word": "over",
+      "phonetic": "/'əʊvə(r)/",
+      "translation": "悬在……上面",
+      "word_audio": "practice/primary_required/words/25-prepositions-over.mp3",
+      "sentence": "He holds a large umbrella over her.",
+      "sentence_translation": "他给她撑了一把大雨伞。",
+      "sentence_audio": "practice/primary_required/sentences/25-prepositions-over.mp3"
+    },
+    {
+      "word": "in front of",
+      "phonetic": "/ɪn frʌnt əv/",
+      "translation": "在……前面",
+      "word_audio": "practice/primary_required/words/25-prepositions-in-front-of.mp3",
+      "sentence": "Lisa stands in front of me.",
+      "sentence_translation": "丽萨站在我前面。",
+      "sentence_audio": "practice/primary_required/sentences/25-prepositions-in-front-of.mp3"
+    }
+  ]
+}

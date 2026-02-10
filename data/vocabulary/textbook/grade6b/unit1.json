@@ -1,0 +1,77 @@
+{
+  "subCategory": "六年级下册 Unit 1",
+  "words": [
+    {
+      "word": "live",
+      "phonetic": "/lɪv/",
+      "translation": "居住；生活",
+      "word_audio": "practice/textbook/grade6b/words/u1_live.mp3",
+      "sentence": "Ted and his family live in Beijing.",
+      "sentence_translation": "Ted 和他的家人住在北京。",
+      "sentence_audio": "practice/textbook/grade6b/sentences/u1_live.mp3"
+    },
+    {
+      "word": "quite",
+      "phonetic": "/kwaɪt/",
+      "translation": "有点；相当",
+      "word_audio": "practice/textbook/grade6b/words/u1_quite.mp3",
+      "sentence": "The airport is quite busy today.",
+      "sentence_translation": "今天机场有点忙。",
+      "sentence_audio": "practice/textbook/grade6b/sentences/u1_quite.mp3"
+    },
+    {
+      "word": "scarf",
+      "phonetic": "/skɑːf/",
+      "translation": "围巾",
+      "word_audio": "practice/textbook/grade6b/words/u1_scarf.mp3",
+      "sentence": "Bill wears a red scarf in winter.",
+      "sentence_translation": "Bill 在冬天戴一条红色围巾。",
+      "sentence_audio": "practice/textbook/grade6b/sentences/u1_scarf.mp3"
+    },
+    {
+      "word": "airport",
+      "phonetic": "/ˈeəpɔːt/",
+      "translation": "机场",
+      "word_audio": "practice/textbook/grade6b/words/u1_airport.mp3",
+      "sentence": "Ted and his father meet Bill at the airport.",
+      "sentence_translation": "Ted 和他的爸爸在机场接 Bill。",
+      "sentence_audio": "practice/textbook/grade6b/sentences/u1_airport.mp3"
+    },
+    {
+      "word": "pupil",
+      "phonetic": "/ˈpjuːpəl/",
+      "translation": "小学生",
+      "word_audio": "practice/textbook/grade6b/words/u1_pupil.mp3",
+      "sentence": "Jenny is a pupil in Willow Primary School.",
+      "sentence_translation": "Jenny 是 Willow 小学的一名小学生。",
+      "sentence_audio": "practice/textbook/grade6b/sentences/u1_pupil.mp3"
+    },
+    {
+      "word": "arrive",
+      "phonetic": "/əˈraɪv/",
+      "translation": "到达",
+      "word_audio": "practice/textbook/grade6b/words/u1_arrive.mp3",
+      "sentence": "Bill will arrive in Beijing this afternoon.",
+      "sentence_translation": "Bill 今天下午会到达北京。",
+      "sentence_audio": "practice/textbook/grade6b/sentences/u1_arrive.mp3"
+    },
+    {
+      "word": "meet",
+      "phonetic": "/miːt/",
+      "translation": "迎接；遇见；会面",
+      "word_audio": "practice/textbook/grade6b/words/u1_meet.mp3",
+      "sentence": "Nice to meet you, Bill.",
+      "sentence_translation": "很高兴见到你，Bill。",
+      "sentence_audio": "practice/textbook/grade6b/sentences/u1_meet.mp3"
+    },
+    {
+      "word": "wardrobe",
+      "phonetic": "/ˈwɔːdrəʊb/",
+      "translation": "衣柜",
+      "word_audio": "practice/textbook/grade6b/words/u1_wardrobe.mp3",
+      "sentence": "Please put your coat in the wardrobe.",
+      "sentence_translation": "请把你的外套放进衣柜里。",
+      "sentence_audio": "practice/textbook/grade6b/sentences/u1_wardrobe.mp3"
+    }
+  ]
+}

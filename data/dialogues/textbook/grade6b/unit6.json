@@ -1,0 +1,695 @@
+{
+  "grade": "六年级",
+  "semester": "下册",
+  "unit": "Unit 6",
+  "dialogues": [
+    {
+      "id": "grade6b_unit6_lesson1_lets_talk_b_summer_vacation",
+      "title": "Let's Talk B - Summer Vacation Plans",
+      "category": "六年级",
+      "grade": "六年级",
+      "semester": "下册",
+      "unit": "Unit 6",
+      "lesson": "Lesson 1",
+      "scene": "B环节",
+      "roles": [
+        {
+          "id": "A",
+          "name": "A",
+          "avatar": null,
+          "voice_gender": "male"
+        },
+        {
+          "id": "B",
+          "name": "B",
+          "avatar": null,
+          "voice_gender": "female"
+        }
+      ],
+      "lines": [
+        {
+          "role": "A",
+          "voice_gender": "male",
+          "text": "Where is Tina going on her summer vacation?",
+          "translation": "Tina 暑假要去哪里？",
+          "audio": "practice/dialogues/grade6b/grade6b_unit6_lesson1_b_line01.mp3"
+        },
+        {
+          "role": "B",
+          "voice_gender": "female",
+          "text": "She is going to Sydney.",
+          "translation": "她要去悉尼。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit6_lesson1_b_line02.mp3"
+        },
+        {
+          "role": "A",
+          "voice_gender": "male",
+          "text": "How is Tina going there?",
+          "translation": "Tina 怎么去那里？",
+          "audio": "practice/dialogues/grade6b/grade6b_unit6_lesson1_b_line03.mp3"
+        },
+        {
+          "role": "B",
+          "voice_gender": "female",
+          "text": "She is going there by plane.",
+          "translation": "她坐飞机去。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit6_lesson1_b_line04.mp3"
+        },
+        {
+          "role": "A",
+          "voice_gender": "male",
+          "text": "What is she going to do there?",
+          "translation": "她打算在那里做什么？",
+          "audio": "practice/dialogues/grade6b/grade6b_unit6_lesson1_b_line05.mp3"
+        },
+        {
+          "role": "B",
+          "voice_gender": "female",
+          "text": "She is going to visit the Opera House.",
+          "translation": "她打算去参观歌剧院。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit6_lesson1_b_line06.mp3"
+        },
+        {
+          "role": "A",
+          "voice_gender": "male",
+          "text": "Where is Linda going?",
+          "translation": "Linda 要去哪里？",
+          "audio": "practice/dialogues/grade6b/grade6b_unit6_lesson1_b_line07.mp3"
+        },
+        {
+          "role": "B",
+          "voice_gender": "female",
+          "text": "She is going to Washington, D.C.",
+          "translation": "她要去华盛顿。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit6_lesson1_b_line08.mp3"
+        },
+        {
+          "role": "A",
+          "voice_gender": "male",
+          "text": "How is Linda going there?",
+          "translation": "Linda 怎么去那里？",
+          "audio": "practice/dialogues/grade6b/grade6b_unit6_lesson1_b_line09.mp3"
+        },
+        {
+          "role": "B",
+          "voice_gender": "female",
+          "text": "She is going there by car.",
+          "translation": "她坐汽车去。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit6_lesson1_b_line10.mp3"
+        },
+        {
+          "role": "A",
+          "voice_gender": "male",
+          "text": "What is Linda going to do there?",
+          "translation": "Linda 打算在那里做什么？",
+          "audio": "practice/dialogues/grade6b/grade6b_unit6_lesson1_b_line11.mp3"
+        },
+        {
+          "role": "B",
+          "voice_gender": "female",
+          "text": "She is going to visit the White House.",
+          "translation": "她打算去参观白宫。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit6_lesson1_b_line12.mp3"
+        },
+        {
+          "role": "A",
+          "voice_gender": "male",
+          "text": "Where is Sherry going?",
+          "translation": "Sherry 要去哪里？",
+          "audio": "practice/dialogues/grade6b/grade6b_unit6_lesson1_b_line13.mp3"
+        },
+        {
+          "role": "B",
+          "voice_gender": "female",
+          "text": "She is going to London to visit the British Museum.",
+          "translation": "她要去伦敦参观大英博物馆。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit6_lesson1_b_line14.mp3"
+        }
+      ]
+    },
+    {
+      "id": "grade6b_unit6_lesson2_lets_talk_b_shopping",
+      "title": "Let's Talk B - Shopping in Beijing",
+      "category": "六年级",
+      "grade": "六年级",
+      "semester": "下册",
+      "unit": "Unit 6",
+      "lesson": "Lesson 2",
+      "scene": "B环节",
+      "roles": [
+        {
+          "id": "A",
+          "name": "A",
+          "avatar": null,
+          "voice_gender": "male"
+        },
+        {
+          "id": "B",
+          "name": "B",
+          "avatar": null,
+          "voice_gender": "female"
+        }
+      ],
+      "lines": [
+        {
+          "role": "A",
+          "voice_gender": "male",
+          "text": "What did Ted buy for his mum?",
+          "translation": "Ted 给妈妈买了什么？",
+          "audio": "practice/dialogues/grade6b/grade6b_unit6_lesson2_b_line01.mp3"
+        },
+        {
+          "role": "B",
+          "voice_gender": "female",
+          "text": "He bought a pink scarf.",
+          "translation": "他买了一条粉色围巾。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit6_lesson2_b_line02.mp3"
+        },
+        {
+          "role": "A",
+          "voice_gender": "male",
+          "text": "How much was it?",
+          "translation": "它多少钱？",
+          "audio": "practice/dialogues/grade6b/grade6b_unit6_lesson2_b_line03.mp3"
+        },
+        {
+          "role": "B",
+          "voice_gender": "female",
+          "text": "It was ninety yuan.",
+          "translation": "九十元。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit6_lesson2_b_line04.mp3"
+        },
+        {
+          "role": "A",
+          "voice_gender": "male",
+          "text": "What did Ted buy for his dad?",
+          "translation": "Ted 给爸爸买了什么？",
+          "audio": "practice/dialogues/grade6b/grade6b_unit6_lesson2_b_line05.mp3"
+        },
+        {
+          "role": "B",
+          "voice_gender": "female",
+          "text": "He bought a white shirt.",
+          "translation": "他买了一件白衬衫。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit6_lesson2_b_line06.mp3"
+        },
+        {
+          "role": "A",
+          "voice_gender": "male",
+          "text": "How much was it?",
+          "translation": "它多少钱？",
+          "audio": "practice/dialogues/grade6b/grade6b_unit6_lesson2_b_line07.mp3"
+        },
+        {
+          "role": "B",
+          "voice_gender": "female",
+          "text": "It was one hundred and eighty yuan.",
+          "translation": "一百八十元。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit6_lesson2_b_line08.mp3"
+        },
+        {
+          "role": "A",
+          "voice_gender": "male",
+          "text": "What did Ted buy for his sister Tina?",
+          "translation": "Ted 给妹妹 Tina 买了什么？",
+          "audio": "practice/dialogues/grade6b/grade6b_unit6_lesson2_b_line09.mp3"
+        },
+        {
+          "role": "B",
+          "voice_gender": "female",
+          "text": "He bought a panda doll in a pink dress.",
+          "translation": "他买了一个穿粉裙子的熊猫玩偶。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit6_lesson2_b_line10.mp3"
+        },
+        {
+          "role": "A",
+          "voice_gender": "male",
+          "text": "How much was it?",
+          "translation": "它多少钱？",
+          "audio": "practice/dialogues/grade6b/grade6b_unit6_lesson2_b_line11.mp3"
+        },
+        {
+          "role": "B",
+          "voice_gender": "female",
+          "text": "It was two hundred yuan.",
+          "translation": "两百元。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit6_lesson2_b_line12.mp3"
+        },
+        {
+          "role": "A",
+          "voice_gender": "male",
+          "text": "What did Ted buy for his cousin Jenny?",
+          "translation": "Ted 给表妹 Jenny 买了什么？",
+          "audio": "practice/dialogues/grade6b/grade6b_unit6_lesson2_b_line13.mp3"
+        },
+        {
+          "role": "B",
+          "voice_gender": "female",
+          "text": "He bought a panda doll.",
+          "translation": "他买了一个熊猫玩偶。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit6_lesson2_b_line14.mp3"
+        },
+        {
+          "role": "A",
+          "voice_gender": "male",
+          "text": "How much was it?",
+          "translation": "它多少钱？",
+          "audio": "practice/dialogues/grade6b/grade6b_unit6_lesson2_b_line15.mp3"
+        },
+        {
+          "role": "B",
+          "voice_gender": "female",
+          "text": "It was one hundred and fifty yuan.",
+          "translation": "一百五十元。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit6_lesson2_b_line16.mp3"
+        }
+      ]
+    },
+    {
+      "id": "grade6b_unit6_lesson3_lets_talk_b_travel_plan",
+      "title": "Let's Talk B - Travel Plan in China",
+      "category": "六年级",
+      "grade": "六年级",
+      "semester": "下册",
+      "unit": "Unit 6",
+      "lesson": "Lesson 3",
+      "scene": "B环节",
+      "roles": [
+        {
+          "id": "A",
+          "name": "A",
+          "avatar": null,
+          "voice_gender": "male"
+        },
+        {
+          "id": "B",
+          "name": "B",
+          "avatar": null,
+          "voice_gender": "female"
+        }
+      ],
+      "lines": [
+        {
+          "role": "A",
+          "voice_gender": "male",
+          "text": "What can you do in Sichuan?",
+          "translation": "在四川你可以做什么？",
+          "audio": "practice/dialogues/grade6b/grade6b_unit6_lesson3_b_line01.mp3"
+        },
+        {
+          "role": "B",
+          "voice_gender": "female",
+          "text": "We can see pandas and eat hot pot there.",
+          "translation": "我们可以看熊猫，还能吃火锅。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit6_lesson3_b_line02.mp3"
+        },
+        {
+          "role": "A",
+          "voice_gender": "male",
+          "text": "How far is Sichuan from Beijing?",
+          "translation": "四川离北京有多远？",
+          "audio": "practice/dialogues/grade6b/grade6b_unit6_lesson3_b_line03.mp3"
+        },
+        {
+          "role": "B",
+          "voice_gender": "female",
+          "text": "It's three hours by plane from Beijing.",
+          "translation": "从北京坐飞机三小时。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit6_lesson3_b_line04.mp3"
+        },
+        {
+          "role": "A",
+          "voice_gender": "male",
+          "text": "How far is Henan from Beijing?",
+          "translation": "河南离北京有多远？",
+          "audio": "practice/dialogues/grade6b/grade6b_unit6_lesson3_b_line05.mp3"
+        },
+        {
+          "role": "B",
+          "voice_gender": "female",
+          "text": "It's four hours by train from Beijing.",
+          "translation": "从北京坐火车四小时。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit6_lesson3_b_line06.mp3"
+        },
+        {
+          "role": "A",
+          "voice_gender": "male",
+          "text": "How long is the trip to Shaanxi?",
+          "translation": "去陕西要多久？",
+          "audio": "practice/dialogues/grade6b/grade6b_unit6_lesson3_b_line07.mp3"
+        },
+        {
+          "role": "B",
+          "voice_gender": "female",
+          "text": "It's about eight hours by train.",
+          "translation": "坐火车大约八小时。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit6_lesson3_b_line08.mp3"
+        },
+        {
+          "role": "A",
+          "voice_gender": "male",
+          "text": "How can we get to Tibet?",
+          "translation": "我们怎么去西藏？",
+          "audio": "practice/dialogues/grade6b/grade6b_unit6_lesson3_b_line09.mp3"
+        },
+        {
+          "role": "B",
+          "voice_gender": "female",
+          "text": "We can go there by plane. It's more than four hours.",
+          "translation": "我们可以坐飞机去，超过四小时。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit6_lesson3_b_line10.mp3"
+        },
+        {
+          "role": "A",
+          "voice_gender": "male",
+          "text": "Where do you want to go most?",
+          "translation": "你最想去哪里？",
+          "audio": "practice/dialogues/grade6b/grade6b_unit6_lesson3_b_line11.mp3"
+        },
+        {
+          "role": "B",
+          "voice_gender": "female",
+          "text": "I want to go to Tibet and see the Potala Palace.",
+          "translation": "我想去西藏看布达拉宫。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit6_lesson3_b_line12.mp3"
+        }
+      ]
+    },
+    {
+      "id": "grade6b_unit6_lesson3_reading_c_my_wonderful_holiday",
+      "title": "Let's Read C - My Wonderful Holiday in China",
+      "category": "六年级",
+      "grade": "六年级",
+      "semester": "下册",
+      "unit": "Unit 6",
+      "lesson": "Lesson 3",
+      "scene": "C课文",
+      "roles": [
+        {
+          "id": "A",
+          "name": "A",
+          "avatar": null,
+          "voice_gender": "male"
+        },
+        {
+          "id": "B",
+          "name": "B",
+          "avatar": null,
+          "voice_gender": "female"
+        }
+      ],
+      "lines": [
+        {
+          "role": "A",
+          "voice_gender": "male",
+          "text": "What places did Ted visit in Beijing?",
+          "translation": "Ted 在北京参观了哪些地方？",
+          "audio": "practice/dialogues/grade6b/grade6b_unit6_lesson3_c_line01.mp3"
+        },
+        {
+          "role": "B",
+          "voice_gender": "female",
+          "text": "He visited the Great Wall, the Forbidden City, Tian'anmen Square and the Summer Palace.",
+          "translation": "他参观了长城、故宫、天安门广场和颐和园。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit6_lesson3_c_line02.mp3"
+        },
+        {
+          "role": "A",
+          "voice_gender": "male",
+          "text": "Where did Ted go last week?",
+          "translation": "Ted 上周去了哪里？",
+          "audio": "practice/dialogues/grade6b/grade6b_unit6_lesson3_c_line03.mp3"
+        },
+        {
+          "role": "B",
+          "voice_gender": "female",
+          "text": "Bill's family took him to Xi'an by train.",
+          "translation": "Bill 一家带他坐火车去了西安。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit6_lesson3_c_line04.mp3"
+        },
+        {
+          "role": "A",
+          "voice_gender": "male",
+          "text": "What did they do in Xi'an?",
+          "translation": "他们在西安做了什么？",
+          "audio": "practice/dialogues/grade6b/grade6b_unit6_lesson3_c_line05.mp3"
+        },
+        {
+          "role": "B",
+          "voice_gender": "female",
+          "text": "They visited the Terracotta Army and ate delicious noodles.",
+          "translation": "他们参观了兵马俑，还吃了好吃的面。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit6_lesson3_c_line06.mp3"
+        },
+        {
+          "role": "A",
+          "voice_gender": "male",
+          "text": "What is Sichuan famous for?",
+          "translation": "四川以什么闻名？",
+          "audio": "practice/dialogues/grade6b/grade6b_unit6_lesson3_c_line07.mp3"
+        },
+        {
+          "role": "B",
+          "voice_gender": "female",
+          "text": "Sichuan is famous for hot pot.",
+          "translation": "四川以火锅闻名。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit6_lesson3_c_line08.mp3"
+        },
+        {
+          "role": "A",
+          "voice_gender": "male",
+          "text": "What did they see on Mount Emei?",
+          "translation": "他们在峨眉山看到了什么？",
+          "audio": "practice/dialogues/grade6b/grade6b_unit6_lesson3_c_line09.mp3"
+        },
+        {
+          "role": "B",
+          "voice_gender": "female",
+          "text": "They saw many funny monkeys.",
+          "translation": "他们看到了很多有趣的猴子。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit6_lesson3_c_line10.mp3"
+        },
+        {
+          "role": "A",
+          "voice_gender": "male",
+          "text": "Where is Tibet?",
+          "translation": "西藏在哪里？",
+          "audio": "practice/dialogues/grade6b/grade6b_unit6_lesson3_c_line11.mp3"
+        },
+        {
+          "role": "B",
+          "voice_gender": "female",
+          "text": "It's in the southwest of China.",
+          "translation": "它在中国西南部。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit6_lesson3_c_line12.mp3"
+        },
+        {
+          "role": "A",
+          "voice_gender": "male",
+          "text": "What did they do in Tibet?",
+          "translation": "他们在西藏做了什么？",
+          "audio": "practice/dialogues/grade6b/grade6b_unit6_lesson3_c_line13.mp3"
+        },
+        {
+          "role": "B",
+          "voice_gender": "female",
+          "text": "They visited the Potala Palace and took many photos.",
+          "translation": "他们参观了布达拉宫，还拍了很多照片。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit6_lesson3_c_line14.mp3"
+        }
+      ]
+    },
+    {
+      "id": "grade6b_unit6_project_time_b_make_postcard",
+      "title": "Project Time B - Make a Postcard",
+      "category": "六年级",
+      "grade": "六年级",
+      "semester": "下册",
+      "unit": "Unit 6",
+      "lesson": "Project Time",
+      "scene": "B环节",
+      "roles": [
+        {
+          "id": "A",
+          "name": "A",
+          "avatar": null,
+          "voice_gender": "male"
+        },
+        {
+          "id": "B",
+          "name": "B",
+          "avatar": null,
+          "voice_gender": "female"
+        }
+      ],
+      "lines": [
+        {
+          "role": "A",
+          "voice_gender": "male",
+          "text": "Let's make a postcard from London.",
+          "translation": "我们来做一张来自伦敦的明信片吧。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit6_project_time_b_line01.mp3"
+        },
+        {
+          "role": "B",
+          "voice_gender": "female",
+          "text": "Great! What is London famous for?",
+          "translation": "好啊！伦敦以什么闻名？",
+          "audio": "practice/dialogues/grade6b/grade6b_unit6_project_time_b_line02.mp3"
+        },
+        {
+          "role": "A",
+          "voice_gender": "male",
+          "text": "It is famous for Big Ben, Tower Bridge and Buckingham Palace.",
+          "translation": "它以大本钟、塔桥和白金汉宫闻名。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit6_project_time_b_line03.mp3"
+        },
+        {
+          "role": "B",
+          "voice_gender": "female",
+          "text": "How can we get there?",
+          "translation": "我们怎么去那里？",
+          "audio": "practice/dialogues/grade6b/grade6b_unit6_project_time_b_line04.mp3"
+        },
+        {
+          "role": "A",
+          "voice_gender": "male",
+          "text": "We can get there by plane.",
+          "translation": "我们可以坐飞机去。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit6_project_time_b_line05.mp3"
+        },
+        {
+          "role": "B",
+          "voice_gender": "female",
+          "text": "What can we do there?",
+          "translation": "我们在那里可以做什么？",
+          "audio": "practice/dialogues/grade6b/grade6b_unit6_project_time_b_line06.mp3"
+        },
+        {
+          "role": "A",
+          "voice_gender": "male",
+          "text": "We can visit museums and buy English books.",
+          "translation": "我们可以参观博物馆，还可以买英文书。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit6_project_time_b_line07.mp3"
+        },
+        {
+          "role": "B",
+          "voice_gender": "female",
+          "text": "What food can we eat there?",
+          "translation": "我们在那里可以吃什么？",
+          "audio": "practice/dialogues/grade6b/grade6b_unit6_project_time_b_line08.mp3"
+        },
+        {
+          "role": "A",
+          "voice_gender": "male",
+          "text": "We can try fish and chips.",
+          "translation": "我们可以尝试炸鱼薯条。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit6_project_time_b_line09.mp3"
+        },
+        {
+          "role": "B",
+          "voice_gender": "female",
+          "text": "Great! Let's write our postcard now.",
+          "translation": "太好了！现在我们来写明信片。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit6_project_time_b_line10.mp3"
+        }
+      ]
+    },
+    {
+      "id": "grade6b_unit6_project_time_c_share_postcard",
+      "title": "Project Time C - Let's Share",
+      "category": "六年级",
+      "grade": "六年级",
+      "semester": "下册",
+      "unit": "Unit 6",
+      "lesson": "Project Time",
+      "scene": "C环节",
+      "roles": [
+        {
+          "id": "A",
+          "name": "A",
+          "avatar": null,
+          "voice_gender": "male"
+        },
+        {
+          "id": "B",
+          "name": "B",
+          "avatar": null,
+          "voice_gender": "female"
+        }
+      ],
+      "lines": [
+        {
+          "role": "A",
+          "voice_gender": "male",
+          "text": "Hi Yaoyao, I'm now in Haikou.",
+          "translation": "嗨，Yaoyao，我现在在海口。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit6_project_time_c_line01.mp3"
+        },
+        {
+          "role": "B",
+          "voice_gender": "female",
+          "text": "What did you do there?",
+          "translation": "你在那里做了什么？",
+          "audio": "practice/dialogues/grade6b/grade6b_unit6_project_time_c_line02.mp3"
+        },
+        {
+          "role": "A",
+          "voice_gender": "male",
+          "text": "I went for a walk by the seaside this morning.",
+          "translation": "今天早上我去海边散步了。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit6_project_time_c_line03.mp3"
+        },
+        {
+          "role": "A",
+          "voice_gender": "male",
+          "text": "I didn't swim in the sea. I just sat by the seaside and put my feet in the sea.",
+          "translation": "我没有下海游泳，只是坐在海边把脚放进海水里。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit6_project_time_c_line04.mp3"
+        },
+        {
+          "role": "A",
+          "voice_gender": "male",
+          "text": "The sea water was so warm. A wave came and got me all wet.",
+          "translation": "海水很温暖。一个浪打来，把我全身弄湿了。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit6_project_time_c_line05.mp3"
+        },
+        {
+          "role": "B",
+          "voice_gender": "female",
+          "text": "Hi Lily, I'm now in London.",
+          "translation": "嗨，Lily，我现在在伦敦。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit6_project_time_c_line06.mp3"
+        },
+        {
+          "role": "B",
+          "voice_gender": "female",
+          "text": "There are lots of interesting places to see here.",
+          "translation": "这里有很多有趣的地方可以看。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit6_project_time_c_line07.mp3"
+        },
+        {
+          "role": "B",
+          "voice_gender": "female",
+          "text": "I visited Big Ben, Tower Bridge and Buckingham Palace.",
+          "translation": "我参观了大本钟、塔桥和白金汉宫。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit6_project_time_c_line08.mp3"
+        },
+        {
+          "role": "B",
+          "voice_gender": "female",
+          "text": "There are lots of bookshops here, too. I bought many English books.",
+          "translation": "这里还有很多书店。我买了很多英文书。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit6_project_time_c_line09.mp3"
+        },
+        {
+          "role": "B",
+          "voice_gender": "female",
+          "text": "I will give you some of them when I'm back.",
+          "translation": "我回来后会送你几本。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit6_project_time_c_line10.mp3"
+        }
+      ]
+    }
+  ]
+}

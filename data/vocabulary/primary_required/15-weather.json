@@ -1,0 +1,95 @@
+{
+  "subCategory": "小学必背单词 气象 (Weather)",
+  "words": [
+    {
+      "word": "cold",
+      "phonetic": "/kəʊld/",
+      "translation": "冷的",
+      "word_audio": "practice/primary_required/words/15-weather-cold.mp3",
+      "sentence": "It's too cold. You can't go outside.",
+      "sentence_translation": "太冷了。你不能出去。",
+      "sentence_audio": "practice/primary_required/sentences/15-weather-cold.mp3"
+    },
+    {
+      "word": "hot",
+      "phonetic": "/hɒt/",
+      "translation": "热的",
+      "word_audio": "practice/primary_required/words/15-weather-hot.mp3",
+      "sentence": "The summer here is hot and dry.",
+      "sentence_translation": "这里的夏天炎热且干燥。",
+      "sentence_audio": "practice/primary_required/sentences/15-weather-hot.mp3"
+    },
+    {
+      "word": "warm",
+      "phonetic": "/wɔ:m/",
+      "translation": "温暖的",
+      "word_audio": "practice/primary_required/words/15-weather-warm.mp3",
+      "sentence": "It's warm here.",
+      "sentence_translation": "这里暖和。",
+      "sentence_audio": "practice/primary_required/sentences/15-weather-warm.mp3"
+    },
+    {
+      "word": "cool",
+      "phonetic": "/ku:l/",
+      "translation": "凉爽的",
+      "word_audio": "practice/primary_required/words/15-weather-cool.mp3",
+      "sentence": "Let's sit in the shade and keep cool.",
+      "sentence_translation": "咱们坐在阴凉处乘凉吧。",
+      "sentence_audio": "practice/primary_required/sentences/15-weather-cool.mp3"
+    },
+    {
+      "word": "snowy",
+      "phonetic": "/'snəʊi/",
+      "translation": "下雪的",
+      "word_audio": "practice/primary_required/words/15-weather-snowy.mp3",
+      "sentence": "She doesn't like snowy days.",
+      "sentence_translation": "她不喜欢下雪的日子。",
+      "sentence_audio": "practice/primary_required/sentences/15-weather-snowy.mp3"
+    },
+    {
+      "word": "sunny",
+      "phonetic": "/'sʌni/",
+      "translation": "晴朗的",
+      "word_audio": "practice/primary_required/words/15-weather-sunny.mp3",
+      "sentence": "The weather is sunny here.",
+      "sentence_translation": "这里是晴天。",
+      "sentence_audio": "practice/primary_required/sentences/15-weather-sunny.mp3"
+    },
+    {
+      "word": "rainy",
+      "phonetic": "/'reɪni/",
+      "translation": "下雨的；多雨的",
+      "word_audio": "practice/primary_required/words/15-weather-rainy.mp3",
+      "sentence": "It's rainy in Changsha.",
+      "sentence_translation": "长沙多雨。",
+      "sentence_audio": "practice/primary_required/sentences/15-weather-rainy.mp3"
+    },
+    {
+      "word": "windy",
+      "phonetic": "/'wɪndi/",
+      "translation": "刮风的",
+      "word_audio": "practice/primary_required/words/15-weather-windy.mp3",
+      "sentence": "Put on your coat. It's windy outside.",
+      "sentence_translation": "穿上你的外套。外面在刮风。",
+      "sentence_audio": "practice/primary_required/sentences/15-weather-windy.mp3"
+    },
+    {
+      "word": "cloudy",
+      "phonetic": "/'klaʊdi/",
+      "translation": "多云的",
+      "word_audio": "practice/primary_required/words/15-weather-cloudy.mp3",
+      "sentence": "It was cloudy yesterday.",
+      "sentence_translation": "昨天是阴天。",
+      "sentence_audio": "practice/primary_required/sentences/15-weather-cloudy.mp3"
+    },
+    {
+      "word": "weather report",
+      "phonetic": "/'weðə rɪ'pɔ:t/",
+      "translation": "天气预报",
+      "word_audio": "practice/primary_required/words/15-weather-weather-report.mp3",
+      "sentence": "Here is the weather report today.",
+      "sentence_translation": "这是今天的天气预报。",
+      "sentence_audio": "practice/primary_required/sentences/15-weather-weather-report.mp3"
+    }
+  ]
+}

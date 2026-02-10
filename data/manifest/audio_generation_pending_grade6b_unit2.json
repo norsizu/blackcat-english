@@ -1,0 +1,22 @@
+{
+  "summary": {
+    "generated_at": "2026-02-05T13:08:09.998378+00:00",
+    "source_manifest": "data/manifest/audio_generation_manifest.json",
+    "total_items_in_manifest": 652,
+    "total_items_after_filter": 14,
+    "pending_items": 0,
+    "pending_counts": {},
+    "state_file": "data/manifest/audio_generation_state.json",
+    "auto_synced_existing": 0,
+    "auto_synced_changed": 0,
+    "filters": {
+      "category": [],
+      "series": [],
+      "unit": [
+        "六年级下册 unit 2"
+      ],
+      "source_file": []
+    }
+  },
+  "items": []
+}

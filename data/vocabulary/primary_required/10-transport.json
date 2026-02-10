@@ -1,0 +1,122 @@
+{
+  "subCategory": "小学必背单词 交通工具 (Transport)",
+  "words": [
+    {
+      "word": "bike",
+      "phonetic": "/baɪk/",
+      "translation": "自行车",
+      "word_audio": "practice/primary_required/words/10-transport-bike.mp3",
+      "sentence": "Is this your bike?",
+      "sentence_translation": "这是你的自行车吗？",
+      "sentence_audio": "practice/primary_required/sentences/10-transport-bike.mp3"
+    },
+    {
+      "word": "bus",
+      "phonetic": "/bʌs/",
+      "translation": "公共汽车",
+      "word_audio": "practice/primary_required/words/10-transport-bus.mp3",
+      "sentence": "Let's take a bus home.",
+      "sentence_translation": "让我们坐公交车回家吧。",
+      "sentence_audio": "practice/primary_required/sentences/10-transport-bus.mp3"
+    },
+    {
+      "word": "train",
+      "phonetic": "/treɪn/",
+      "translation": "火车",
+      "word_audio": "practice/primary_required/words/10-transport-train.mp3",
+      "sentence": "They come to Beijing by train.",
+      "sentence_translation": "他们坐火车去北京。",
+      "sentence_audio": "practice/primary_required/sentences/10-transport-train.mp3"
+    },
+    {
+      "word": "boat",
+      "phonetic": "/bəʊt/",
+      "translation": "小船",
+      "word_audio": "practice/primary_required/words/10-transport-boat.mp3",
+      "sentence": "I like going boating.",
+      "sentence_translation": "我喜欢划船。",
+      "sentence_audio": "practice/primary_required/sentences/10-transport-boat.mp3"
+    },
+    {
+      "word": "ship",
+      "phonetic": "/ʃɪp/",
+      "translation": "轮船",
+      "word_audio": "practice/primary_required/words/10-transport-ship.mp3",
+      "sentence": "Do you like this toy ship?",
+      "sentence_translation": "你喜欢这个玩具轮船吗？",
+      "sentence_audio": "practice/primary_required/sentences/10-transport-ship.mp3"
+    },
+    {
+      "word": "yacht",
+      "phonetic": "/jɒt/",
+      "translation": "快艇",
+      "word_audio": "practice/primary_required/words/10-transport-yacht.mp3",
+      "sentence": "I have a toy yacht.",
+      "sentence_translation": "我有一个玩具快艇。",
+      "sentence_audio": "practice/primary_required/sentences/10-transport-yacht.mp3"
+    },
+    {
+      "word": "car",
+      "phonetic": "/kɑ:(r)/",
+      "translation": "小汽车",
+      "word_audio": "practice/primary_required/words/10-transport-car.mp3",
+      "sentence": "My father often drives a car to work.",
+      "sentence_translation": "我爸爸经常开车去上班。",
+      "sentence_audio": "practice/primary_required/sentences/10-transport-car.mp3"
+    },
+    {
+      "word": "taxi",
+      "phonetic": "/'tæksɪ/",
+      "translation": "出租车",
+      "word_audio": "practice/primary_required/words/10-transport-taxi.mp3",
+      "sentence": "My mother sometimes goes to work by taxi.",
+      "sentence_translation": "我妈妈有时坐出租车去上班。",
+      "sentence_audio": "practice/primary_required/sentences/10-transport-taxi.mp3"
+    },
+    {
+      "word": "jeep",
+      "phonetic": "/dʒi:p/",
+      "translation": "吉普车",
+      "word_audio": "practice/primary_required/words/10-transport-jeep.mp3",
+      "sentence": "The jeep runs so fast.",
+      "sentence_translation": "这辆吉普车跑得真快。",
+      "sentence_audio": "practice/primary_required/sentences/10-transport-jeep.mp3"
+    },
+    {
+      "word": "van",
+      "phonetic": "/væn/",
+      "translation": "小货车",
+      "word_audio": "practice/primary_required/words/10-transport-van.mp3",
+      "sentence": "This car runs faster than that van.",
+      "sentence_translation": "这个小汽车比那个小货车跑得快。",
+      "sentence_audio": "practice/primary_required/sentences/10-transport-van.mp3"
+    },
+    {
+      "word": "plane",
+      "phonetic": "/pleɪn/",
+      "translation": "飞机",
+      "word_audio": "practice/primary_required/words/10-transport-plane.mp3",
+      "sentence": "We go to Hainan by plane.",
+      "sentence_translation": "我们坐飞机去海南。",
+      "sentence_audio": "practice/primary_required/sentences/10-transport-plane.mp3"
+    },
+    {
+      "word": "subway",
+      "phonetic": "/'sʌbweɪ/",
+      "translation": "地铁",
+      "word_audio": "practice/primary_required/words/10-transport-subway.mp3",
+      "sentence": "I often go to school by subway.",
+      "sentence_translation": "我经常坐地铁去学校。",
+      "sentence_audio": "practice/primary_required/sentences/10-transport-subway.mp3"
+    },
+    {
+      "word": "motorcycle",
+      "phonetic": "/'məʊtəsaɪkl/",
+      "translation": "摩托车",
+      "word_audio": "practice/primary_required/words/10-transport-motorcycle.mp3",
+      "sentence": "You must wear a helmet when you ride a motorcycle.",
+      "sentence_translation": "骑摩托车时必须戴头盔。",
+      "sentence_audio": "practice/primary_required/sentences/10-transport-motorcycle.mp3"
+    }
+  ]
+}

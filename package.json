@@ -1,0 +1,16 @@
+{
+  "name": "grace_english",
+  "version": "1.0.0",
+  "description": "一款基于 React 的沉浸式英语学习应用，专为中国学生设计的单词记忆和口语练习平台。",
+  "main": "app-config.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "esbuild": "^0.27.3"
+  }
+}

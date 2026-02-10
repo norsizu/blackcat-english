@@ -1,0 +1,473 @@
+{
+  "subCategory": "小学必背单词 杂物 (Miscellaneous Items)",
+  "words": [
+    {
+      "word": "window",
+      "phonetic": "/'wɪndəʊ/",
+      "translation": "窗户",
+      "word_audio": "practice/primary_required/words/11-miscellaneous-items-window.mp3",
+      "sentence": "There is only one window in the room.",
+      "sentence_translation": "这间屋里只有一扇窗户。",
+      "sentence_audio": "practice/primary_required/sentences/11-miscellaneous-items-window.mp3"
+    },
+    {
+      "word": "door",
+      "phonetic": "/dɔ:(r)/",
+      "translation": "门",
+      "word_audio": "practice/primary_required/words/11-miscellaneous-items-door.mp3",
+      "sentence": "There is a map on the door.",
+      "sentence_translation": "门上有一张地图。",
+      "sentence_audio": "practice/primary_required/sentences/11-miscellaneous-items-door.mp3"
+    },
+    {
+      "word": "desk",
+      "phonetic": "/desk/",
+      "translation": "书桌",
+      "word_audio": "practice/primary_required/words/11-miscellaneous-items-desk.mp3",
+      "sentence": "There is an apple in my desk.",
+      "sentence_translation": "我的课桌里有一个苹果。",
+      "sentence_audio": "practice/primary_required/sentences/11-miscellaneous-items-desk.mp3"
+    },
+    {
+      "word": "chair",
+      "phonetic": "/tʃeə(r)/",
+      "translation": "椅子",
+      "word_audio": "practice/primary_required/words/11-miscellaneous-items-chair.mp3",
+      "sentence": "This chair has only three legs.",
+      "sentence_translation": "这把椅子只有三条腿。",
+      "sentence_audio": "practice/primary_required/sentences/11-miscellaneous-items-chair.mp3"
+    },
+    {
+      "word": "bed",
+      "phonetic": "/bed/",
+      "translation": "床",
+      "word_audio": "practice/primary_required/words/11-miscellaneous-items-bed.mp3",
+      "sentence": "There is a big bed in the room.",
+      "sentence_translation": "那个房间有一张大床。",
+      "sentence_audio": "practice/primary_required/sentences/11-miscellaneous-items-bed.mp3"
+    },
+    {
+      "word": "computer",
+      "phonetic": "/kəm'pju:tə(r)/",
+      "translation": "计算机",
+      "word_audio": "practice/primary_required/words/11-miscellaneous-items-computer.mp3",
+      "sentence": "My computer is here on the desk.",
+      "sentence_translation": "我的电脑在课桌上。",
+      "sentence_audio": "practice/primary_required/sentences/11-miscellaneous-items-computer.mp3"
+    },
+    {
+      "word": "board",
+      "phonetic": "/bɔ:d/",
+      "translation": "写字板",
+      "word_audio": "practice/primary_required/words/11-miscellaneous-items-board.mp3",
+      "sentence": "I want to buy a board.",
+      "sentence_translation": "我想要买一个写字板。",
+      "sentence_audio": "practice/primary_required/sentences/11-miscellaneous-items-board.mp3"
+    },
+    {
+      "word": "fan",
+      "phonetic": "/fæn/",
+      "translation": "风扇",
+      "word_audio": "practice/primary_required/words/11-miscellaneous-items-fan.mp3",
+      "sentence": "It's so hot and I need a little fan.",
+      "sentence_translation": "天太热了，我需要一个小风扇。",
+      "sentence_audio": "practice/primary_required/sentences/11-miscellaneous-items-fan.mp3"
+    },
+    {
+      "word": "light",
+      "phonetic": "/laɪt/",
+      "translation": "灯",
+      "word_audio": "practice/primary_required/words/11-miscellaneous-items-light.mp3",
+      "sentence": "Turn on the light, please.",
+      "sentence_translation": "请把灯打开。",
+      "sentence_audio": "practice/primary_required/sentences/11-miscellaneous-items-light.mp3"
+    },
+    {
+      "word": "mirror",
+      "phonetic": "/'mɪrə(r)/",
+      "translation": "镜子",
+      "word_audio": "practice/primary_required/words/11-miscellaneous-items-mirror.mp3",
+      "sentence": "The mirror is very small.",
+      "sentence_translation": "这个镜子很小。",
+      "sentence_audio": "practice/primary_required/sentences/11-miscellaneous-items-mirror.mp3"
+    },
+    {
+      "word": "teacher's desk",
+      "phonetic": "/'ti:tʃəz desk/",
+      "translation": "讲台",
+      "word_audio": "practice/primary_required/words/11-miscellaneous-items-teachers-desk.mp3",
+      "sentence": "Let's clean the teacher's desk.",
+      "sentence_translation": "我们打扫讲台吧。",
+      "sentence_audio": "practice/primary_required/sentences/11-miscellaneous-items-teachers-desk.mp3"
+    },
+    {
+      "word": "picture",
+      "phonetic": "/'pɪktʃə(r)/",
+      "translation": "图画",
+      "word_audio": "practice/primary_required/words/11-miscellaneous-items-picture.mp3",
+      "sentence": "The picture is really beautiful.",
+      "sentence_translation": "这幅画太美了。",
+      "sentence_audio": "practice/primary_required/sentences/11-miscellaneous-items-picture.mp3"
+    },
+    {
+      "word": "photo",
+      "phonetic": "/'fəʊtəʊ/",
+      "translation": "照片",
+      "word_audio": "practice/primary_required/words/11-miscellaneous-items-photo.mp3",
+      "sentence": "This is my family photo.",
+      "sentence_translation": "这是我的全家福。",
+      "sentence_audio": "practice/primary_required/sentences/11-miscellaneous-items-photo.mp3"
+    },
+    {
+      "word": "wall",
+      "phonetic": "/wɔ:l/",
+      "translation": "墙壁",
+      "word_audio": "practice/primary_required/words/11-miscellaneous-items-wall.mp3",
+      "sentence": "The wall is white.",
+      "sentence_translation": "墙是白的。",
+      "sentence_audio": "practice/primary_required/sentences/11-miscellaneous-items-wall.mp3"
+    },
+    {
+      "word": "floor",
+      "phonetic": "/flɔ:(r)/",
+      "translation": "地板",
+      "word_audio": "practice/primary_required/words/11-miscellaneous-items-floor.mp3",
+      "sentence": "The floor is very clean.",
+      "sentence_translation": "地板很干净。",
+      "sentence_audio": "practice/primary_required/sentences/11-miscellaneous-items-floor.mp3"
+    },
+    {
+      "word": "football",
+      "phonetic": "/'fʊtbɔ:l/",
+      "translation": "足球；橄榄球",
+      "word_audio": "practice/primary_required/words/11-miscellaneous-items-football.mp3",
+      "sentence": "The boy likes playing football.",
+      "sentence_translation": "这个男孩喜欢踢足球。",
+      "sentence_audio": "practice/primary_required/sentences/11-miscellaneous-items-football.mp3"
+    },
+    {
+      "word": "present",
+      "phonetic": "/'preznt/",
+      "translation": "礼物",
+      "word_audio": "practice/primary_required/words/11-miscellaneous-items-present.mp3",
+      "sentence": "",
+      "sentence_translation": "",
+      "sentence_audio": "practice/primary_required/sentences/11-miscellaneous-items-present.mp3"
+    },
+    {
+      "word": "gift",
+      "phonetic": "/gɪft/",
+      "translation": "礼物",
+      "word_audio": "practice/primary_required/words/11-miscellaneous-items-gift.mp3",
+      "sentence": "Mike got a birthday present/gift.",
+      "sentence_translation": "迈克收到了一件生日礼物。",
+      "sentence_audio": "practice/primary_required/sentences/11-miscellaneous-items-gift.mp3"
+    },
+    {
+      "word": "lamp",
+      "phonetic": "/læmp/",
+      "translation": "台灯",
+      "word_audio": "practice/primary_required/words/11-miscellaneous-items-lamp.mp3",
+      "sentence": "There is a lamp on my desk.",
+      "sentence_translation": "我的课桌上有一个台灯。",
+      "sentence_audio": "practice/primary_required/sentences/11-miscellaneous-items-lamp.mp3"
+    },
+    {
+      "word": "phone",
+      "phonetic": "/fəʊn/",
+      "translation": "电话",
+      "word_audio": "practice/primary_required/words/11-miscellaneous-items-phone.mp3",
+      "sentence": "This is my phone number.",
+      "sentence_translation": "这是我的电话号码。",
+      "sentence_audio": "practice/primary_required/sentences/11-miscellaneous-items-phone.mp3"
+    },
+    {
+      "word": "sofa",
+      "phonetic": "/'səʊfə/",
+      "translation": "沙发",
+      "word_audio": "practice/primary_required/words/11-miscellaneous-items-sofa.mp3",
+      "sentence": "There is a red sofa in the room.",
+      "sentence_translation": "这个房间里有一个红色的沙发。",
+      "sentence_audio": "practice/primary_required/sentences/11-miscellaneous-items-sofa.mp3"
+    },
+    {
+      "word": "shelf",
+      "phonetic": "/ʃelf/",
+      "translation": "架子",
+      "word_audio": "practice/primary_required/words/11-miscellaneous-items-shelf.mp3",
+      "sentence": "There are some comic books on the shelf.",
+      "sentence_translation": "架子上有一些漫画书。",
+      "sentence_audio": "practice/primary_required/sentences/11-miscellaneous-items-shelf.mp3"
+    },
+    {
+      "word": "fridge",
+      "phonetic": "/frɪdʒ/",
+      "translation": "冰箱",
+      "word_audio": "practice/primary_required/words/11-miscellaneous-items-fridge.mp3",
+      "sentence": "There are some vegetables and fruit in the fridge.",
+      "sentence_translation": "冰箱里有一些蔬菜和水果。",
+      "sentence_audio": "practice/primary_required/sentences/11-miscellaneous-items-fridge.mp3"
+    },
+    {
+      "word": "table",
+      "phonetic": "/'teɪbl/",
+      "translation": "桌子",
+      "word_audio": "practice/primary_required/words/11-miscellaneous-items-table.mp3",
+      "sentence": "There is a table beside the bed.",
+      "sentence_translation": "床旁边有一张桌子。",
+      "sentence_audio": "practice/primary_required/sentences/11-miscellaneous-items-table.mp3"
+    },
+    {
+      "word": "air-conditioner",
+      "phonetic": "/eə kən'dɪʃənə(r)/",
+      "translation": "空调",
+      "word_audio": "practice/primary_required/words/11-miscellaneous-items-air-conditioner.mp3",
+      "sentence": "There is no air-conditioner in the room.",
+      "sentence_translation": "这个房间里没有空调。",
+      "sentence_audio": "practice/primary_required/sentences/11-miscellaneous-items-air-conditioner.mp3"
+    },
+    {
+      "word": "key",
+      "phonetic": "/ki:/",
+      "translation": "钥匙",
+      "word_audio": "practice/primary_required/words/11-miscellaneous-items-key.mp3",
+      "sentence": "Where is the key?",
+      "sentence_translation": "钥匙在哪？",
+      "sentence_audio": "practice/primary_required/sentences/11-miscellaneous-items-key.mp3"
+    },
+    {
+      "word": "lock",
+      "phonetic": "/lɒk/",
+      "translation": "锁",
+      "word_audio": "practice/primary_required/words/11-miscellaneous-items-lock.mp3",
+      "sentence": "The lock doesn't work.",
+      "sentence_translation": "这个锁坏了。",
+      "sentence_audio": "practice/primary_required/sentences/11-miscellaneous-items-lock.mp3"
+    },
+    {
+      "word": "plate",
+      "phonetic": "/pleɪt/",
+      "translation": "盘子",
+      "word_audio": "practice/primary_required/words/11-miscellaneous-items-plate.mp3",
+      "sentence": "Let me wash these plates.",
+      "sentence_translation": "让我来洗这些盘子吧。",
+      "sentence_audio": "practice/primary_required/sentences/11-miscellaneous-items-plate.mp3"
+    },
+    {
+      "word": "knife",
+      "phonetic": "/naɪf/",
+      "translation": "刀",
+      "word_audio": "practice/primary_required/words/11-miscellaneous-items-knife.mp3",
+      "sentence": "Pass me the knife.",
+      "sentence_translation": "把刀递给我。",
+      "sentence_audio": "practice/primary_required/sentences/11-miscellaneous-items-knife.mp3"
+    },
+    {
+      "word": "fork",
+      "phonetic": "/fɔ:k/",
+      "translation": "餐叉",
+      "word_audio": "practice/primary_required/words/11-miscellaneous-items-fork.mp3",
+      "sentence": "Use the fork.",
+      "sentence_translation": "使用叉子。",
+      "sentence_audio": "practice/primary_required/sentences/11-miscellaneous-items-fork.mp3"
+    },
+    {
+      "word": "spoon",
+      "phonetic": "/spu:n/",
+      "translation": "勺子",
+      "word_audio": "practice/primary_required/words/11-miscellaneous-items-spoon.mp3",
+      "sentence": "Use the spoon.",
+      "sentence_translation": "使用勺子。",
+      "sentence_audio": "practice/primary_required/sentences/11-miscellaneous-items-spoon.mp3"
+    },
+    {
+      "word": "bowl",
+      "phonetic": "/bəʊl/",
+      "translation": "碗",
+      "word_audio": "practice/primary_required/words/11-miscellaneous-items-bowl.mp3",
+      "sentence": "Pass me the bowl, please.",
+      "sentence_translation": "请把那个碗递给我。",
+      "sentence_audio": "practice/primary_required/sentences/11-miscellaneous-items-bowl.mp3"
+    },
+    {
+      "word": "chopsticks",
+      "phonetic": "/'tʃɒpstɪks/",
+      "translation": "筷子",
+      "word_audio": "practice/primary_required/words/11-miscellaneous-items-chopsticks.mp3",
+      "sentence": "I can use chopsticks.",
+      "sentence_translation": "我会用筷子。",
+      "sentence_audio": "practice/primary_required/sentences/11-miscellaneous-items-chopsticks.mp3"
+    },
+    {
+      "word": "pot",
+      "phonetic": "/pɒt/",
+      "translation": "锅",
+      "word_audio": "practice/primary_required/words/11-miscellaneous-items-pot.mp3",
+      "sentence": "The pot is so dirty.",
+      "sentence_translation": "这个锅太脏了。",
+      "sentence_audio": "practice/primary_required/sentences/11-miscellaneous-items-pot.mp3"
+    },
+    {
+      "word": "toy",
+      "phonetic": "/tɔɪ/",
+      "translation": "玩具",
+      "word_audio": "practice/primary_required/words/11-miscellaneous-items-toy.mp3",
+      "sentence": "I have many toys.",
+      "sentence_translation": "我有很多玩具。",
+      "sentence_audio": "practice/primary_required/sentences/11-miscellaneous-items-toy.mp3"
+    },
+    {
+      "word": "doll",
+      "phonetic": "/dɒl/",
+      "translation": "洋娃娃",
+      "word_audio": "practice/primary_required/words/11-miscellaneous-items-doll.mp3",
+      "sentence": "The girl likes this doll very much.",
+      "sentence_translation": "这个女孩非常喜欢这个洋娃娃。",
+      "sentence_audio": "practice/primary_required/sentences/11-miscellaneous-items-doll.mp3"
+    },
+    {
+      "word": "ball",
+      "phonetic": "/bɔ:l/",
+      "translation": "球",
+      "word_audio": "practice/primary_required/words/11-miscellaneous-items-ball.mp3",
+      "sentence": "That boy wants to play with the ball.",
+      "sentence_translation": "那个男孩想玩这个球。",
+      "sentence_audio": "practice/primary_required/sentences/11-miscellaneous-items-ball.mp3"
+    },
+    {
+      "word": "balloon",
+      "phonetic": "/bə'lu:n/",
+      "translation": "气球",
+      "word_audio": "practice/primary_required/words/11-miscellaneous-items-balloon.mp3",
+      "sentence": "There are many balloons in the air.",
+      "sentence_translation": "空中有很多气球。",
+      "sentence_audio": "practice/primary_required/sentences/11-miscellaneous-items-balloon.mp3"
+    },
+    {
+      "word": "kite",
+      "phonetic": "/kaɪt/",
+      "translation": "风筝",
+      "word_audio": "practice/primary_required/words/11-miscellaneous-items-kite.mp3",
+      "sentence": "I want to fly a kite.",
+      "sentence_translation": "我想要去放风筝。",
+      "sentence_audio": "practice/primary_required/sentences/11-miscellaneous-items-kite.mp3"
+    },
+    {
+      "word": "jigsaw puzzle",
+      "phonetic": "/'dʒɪgsɔ: 'pʌzl/",
+      "translation": "拼图游戏",
+      "word_audio": "practice/primary_required/words/11-miscellaneous-items-jigsaw-puzzle.mp3",
+      "sentence": "Let's play jigsaw puzzle.",
+      "sentence_translation": "我们玩拼图游戏吧。",
+      "sentence_audio": "practice/primary_required/sentences/11-miscellaneous-items-jigsaw-puzzle.mp3"
+    },
+    {
+      "word": "box",
+      "phonetic": "/bɒks/",
+      "translation": "盒子",
+      "word_audio": "practice/primary_required/words/11-miscellaneous-items-box.mp3",
+      "sentence": "Open the box.",
+      "sentence_translation": "打开盒子。",
+      "sentence_audio": "practice/primary_required/sentences/11-miscellaneous-items-box.mp3"
+    },
+    {
+      "word": "umbrella",
+      "phonetic": "/ʌm'brelə/",
+      "translation": "伞",
+      "word_audio": "practice/primary_required/words/11-miscellaneous-items-umbrella.mp3",
+      "sentence": "Give me the pink umbrella.",
+      "sentence_translation": "把那个粉色的伞给我。",
+      "sentence_audio": "practice/primary_required/sentences/11-miscellaneous-items-umbrella.mp3"
+    },
+    {
+      "word": "zipper",
+      "phonetic": "/'zɪpə(r)/",
+      "translation": "拉链",
+      "word_audio": "practice/primary_required/words/11-miscellaneous-items-zipper.mp3",
+      "sentence": "The zipper doesn't work.",
+      "sentence_translation": "这个拉链坏了。",
+      "sentence_audio": "practice/primary_required/sentences/11-miscellaneous-items-zipper.mp3"
+    },
+    {
+      "word": "violin",
+      "phonetic": "/ˌvaɪə'lɪn/",
+      "translation": "小提琴",
+      "word_audio": "practice/primary_required/words/11-miscellaneous-items-violin.mp3",
+      "sentence": "The girl likes playing the violin.",
+      "sentence_translation": "这个女孩喜欢拉小提琴。",
+      "sentence_audio": "practice/primary_required/sentences/11-miscellaneous-items-violin.mp3"
+    },
+    {
+      "word": "nest",
+      "phonetic": "/nest/",
+      "translation": "鸟窝",
+      "word_audio": "practice/primary_required/words/11-miscellaneous-items-nest.mp3",
+      "sentence": "There is a nest in the tree.",
+      "sentence_translation": "树上有一个鸟窝。",
+      "sentence_audio": "practice/primary_required/sentences/11-miscellaneous-items-nest.mp3"
+    },
+    {
+      "word": "hole",
+      "phonetic": "/həʊl/",
+      "translation": "洞",
+      "word_audio": "practice/primary_required/words/11-miscellaneous-items-hole.mp3",
+      "sentence": "There is a hole on my coat.",
+      "sentence_translation": "我的大衣上破了个洞。",
+      "sentence_audio": "practice/primary_required/sentences/11-miscellaneous-items-hole.mp3"
+    },
+    {
+      "word": "toothbrush",
+      "phonetic": "/'tu:θbrʌʃ/",
+      "translation": "牙刷",
+      "word_audio": "practice/primary_required/words/11-miscellaneous-items-toothbrush.mp3",
+      "sentence": "I want to buy a new toothbrush.",
+      "sentence_translation": "我想要买一个新牙刷。",
+      "sentence_audio": "practice/primary_required/sentences/11-miscellaneous-items-toothbrush.mp3"
+    },
+    {
+      "word": "menu",
+      "phonetic": "/'menju:/",
+      "translation": "菜单",
+      "word_audio": "practice/primary_required/words/11-miscellaneous-items-menu.mp3",
+      "sentence": "Give me a menu, please.",
+      "sentence_translation": "请给我一份菜单。",
+      "sentence_audio": "practice/primary_required/sentences/11-miscellaneous-items-menu.mp3"
+    },
+    {
+      "word": "email",
+      "phonetic": "/'i:meɪl/",
+      "translation": "电子邮件",
+      "word_audio": "practice/primary_required/words/11-miscellaneous-items-email.mp3",
+      "sentence": "I'm writing an email to my new pen pal in Australia.",
+      "sentence_translation": "我正在给我澳大利亚的新笔友写信。",
+      "sentence_audio": "practice/primary_required/sentences/11-miscellaneous-items-email.mp3"
+    },
+    {
+      "word": "money",
+      "phonetic": "/'mʌni/",
+      "translation": "钱",
+      "word_audio": "practice/primary_required/words/11-miscellaneous-items-money.mp3",
+      "sentence": "Give me some money please, Mum.",
+      "sentence_translation": "妈妈，给我一些钱吧。",
+      "sentence_audio": "practice/primary_required/sentences/11-miscellaneous-items-money.mp3"
+    },
+    {
+      "word": "traffic light",
+      "phonetic": "/'træfɪk laɪt/",
+      "translation": "交通灯",
+      "word_audio": "practice/primary_required/words/11-miscellaneous-items-traffic-light.mp3",
+      "sentence": "You must pay attention to the traffic lights.",
+      "sentence_translation": "你一定要注意交通灯。",
+      "sentence_audio": "practice/primary_required/sentences/11-miscellaneous-items-traffic-light.mp3"
+    },
+    {
+      "word": "medicine",
+      "phonetic": "/'medsn/",
+      "translation": "药",
+      "word_audio": "practice/primary_required/words/11-miscellaneous-items-medicine.mp3",
+      "sentence": "You should take some medicine.",
+      "sentence_translation": "你应该吃些药。",
+      "sentence_audio": "practice/primary_required/sentences/11-miscellaneous-items-medicine.mp3"
+    }
+  ]
+}

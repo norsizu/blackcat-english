@@ -1,0 +1,536 @@
+{
+  "subCategory": "小学必背单词 动作类短语 (Action Phrases)",
+  "words": [
+    {
+      "word": "read books",
+      "phonetic": "/ri:d bʊks/",
+      "translation": "读书",
+      "word_audio": "practice/primary_required/words/28-action-phrases-read-books.mp3",
+      "sentence": "We can read books in the library after school.",
+      "sentence_translation": "放学后我们可以在图书馆读书。",
+      "sentence_audio": "practice/primary_required/sentences/28-action-phrases-read-books.mp3"
+    },
+    {
+      "word": "do homework",
+      "phonetic": "/du: 'həʊmw3:k/",
+      "translation": "做作业",
+      "word_audio": "practice/primary_required/words/28-action-phrases-do-homework.mp3",
+      "sentence": "I'm doing homework in the study.",
+      "sentence_translation": "我正在书房写作业。",
+      "sentence_audio": "practice/primary_required/sentences/28-action-phrases-do-homework.mp3"
+    },
+    {
+      "word": "watch TV",
+      "phonetic": "/wɒtʃ ˌti:'vi:/",
+      "translation": "看电视",
+      "word_audio": "practice/primary_required/words/28-action-phrases-watch-tv.mp3",
+      "sentence": "My brother is watching TV in the living room.",
+      "sentence_translation": "我哥哥正在客厅看电视。",
+      "sentence_audio": "practice/primary_required/sentences/28-action-phrases-watch-tv.mp3"
+    },
+    {
+      "word": "cook the meals",
+      "phonetic": "/kʊk ðə mi:lz/",
+      "translation": "烧菜",
+      "word_audio": "practice/primary_required/words/28-action-phrases-cook-the-meals.mp3",
+      "sentence": "My father isn't good at cooking the meals.",
+      "sentence_translation": "我爸爸不擅长烧菜。",
+      "sentence_audio": "practice/primary_required/sentences/28-action-phrases-cook-the-meals.mp3"
+    },
+    {
+      "word": "water the flowers",
+      "phonetic": "/'wɔ:tə(r) ðə 'flaʊəz/",
+      "translation": "浇花",
+      "word_audio": "practice/primary_required/words/28-action-phrases-water-the-flowers.mp3",
+      "sentence": "Go to the garden. Water the flowers.",
+      "sentence_translation": "去花园。浇花。",
+      "sentence_audio": "practice/primary_required/sentences/28-action-phrases-water-the-flowers.mp3"
+    },
+    {
+      "word": "sweep the floor",
+      "phonetic": "/swi:p ðə flɔ:(r)/",
+      "translation": "扫地",
+      "word_audio": "practice/primary_required/words/28-action-phrases-sweep-the-floor.mp3",
+      "sentence": "Tony often helps his mother sweep the floor.",
+      "sentence_translation": "托尼经常帮他妈妈扫地。",
+      "sentence_audio": "practice/primary_required/sentences/28-action-phrases-sweep-the-floor.mp3"
+    },
+    {
+      "word": "clean the bedroom",
+      "phonetic": "/kli:n ðə 'bedru:m/",
+      "translation": "打扫卧室",
+      "word_audio": "practice/primary_required/words/28-action-phrases-clean-the-bedroom.mp3",
+      "sentence": "My grandma cleans the bedroom once a week.",
+      "sentence_translation": "我奶奶每周打扫一次卧室。",
+      "sentence_audio": "practice/primary_required/sentences/28-action-phrases-clean-the-bedroom.mp3"
+    },
+    {
+      "word": "make the bed",
+      "phonetic": "/meɪk ðə bed/",
+      "translation": "整理床铺",
+      "word_audio": "practice/primary_required/words/28-action-phrases-make-the-bed.mp3",
+      "sentence": "Mrs Booth makes the bed carefully.",
+      "sentence_translation": "布斯夫人小心地整理床铺。",
+      "sentence_audio": "practice/primary_required/sentences/28-action-phrases-make-the-bed.mp3"
+    },
+    {
+      "word": "set the table",
+      "phonetic": "/set ðə 'teɪbl/",
+      "translation": "摆放餐具",
+      "word_audio": "practice/primary_required/words/28-action-phrases-set-the-table.mp3",
+      "sentence": "Please set the table before the dinner is ready.",
+      "sentence_translation": "请在晚饭准备好之前摆放餐具。",
+      "sentence_audio": "practice/primary_required/sentences/28-action-phrases-set-the-table.mp3"
+    },
+    {
+      "word": "wash clothes",
+      "phonetic": "/wɒʃ kləʊðz/",
+      "translation": "洗衣服",
+      "word_audio": "practice/primary_required/words/28-action-phrases-wash-clothes.mp3",
+      "sentence": "I often wash clothes on the weekend.",
+      "sentence_translation": "我经常在周末洗衣服。",
+      "sentence_audio": "practice/primary_required/sentences/28-action-phrases-wash-clothes.mp3"
+    },
+    {
+      "word": "wash the dishes",
+      "phonetic": "/wɒʃ ðə 'dɪʃɪz/",
+      "translation": "洗盘子；洗碗",
+      "word_audio": "practice/primary_required/words/28-action-phrases-wash-the-dishes.mp3",
+      "sentence": "Daming is helpful. He often washes the dishes after meals.",
+      "sentence_translation": "大明很愿意帮忙。他经常饭后洗碗。",
+      "sentence_audio": "practice/primary_required/sentences/28-action-phrases-wash-the-dishes.mp3"
+    },
+    {
+      "word": "use a computer",
+      "phonetic": "/ju:z ə kəm'pju:tə(r)/",
+      "translation": "用电脑",
+      "word_audio": "practice/primary_required/words/28-action-phrases-use-a-computer.mp3",
+      "sentence": "I can't use a computer on weekdays.",
+      "sentence_translation": "我不能在工作日使用电脑。",
+      "sentence_audio": "practice/primary_required/sentences/28-action-phrases-use-a-computer.mp3"
+    },
+    {
+      "word": "do morning exercises",
+      "phonetic": "/du: 'mɔ:nɪŋ 'eksəsaɪzɪz/",
+      "translation": "做早操",
+      "word_audio": "practice/primary_required/words/28-action-phrases-do-morning-exercises.mp3",
+      "sentence": "At school, we do morning exercises every day.",
+      "sentence_translation": "在学校，我们每天做早操。",
+      "sentence_audio": "practice/primary_required/sentences/28-action-phrases-do-morning-exercises.mp3"
+    },
+    {
+      "word": "eat breakfast",
+      "phonetic": "/i:t 'brekfəst/",
+      "translation": "吃早餐",
+      "word_audio": "practice/primary_required/words/28-action-phrases-eat-breakfast.mp3",
+      "sentence": "When do you usually eat breakfast?",
+      "sentence_translation": "你通常什么时候吃早餐？",
+      "sentence_audio": "practice/primary_required/sentences/28-action-phrases-eat-breakfast.mp3"
+    },
+    {
+      "word": "eat dinner",
+      "phonetic": "/i:t 'dɪnə(r)/",
+      "translation": "吃晚饭",
+      "word_audio": "practice/primary_required/words/28-action-phrases-eat-dinner.mp3",
+      "sentence": "It's time to eat dinner.",
+      "sentence_translation": "该吃晚饭了。",
+      "sentence_audio": "practice/primary_required/sentences/28-action-phrases-eat-dinner.mp3"
+    },
+    {
+      "word": "go to school",
+      "phonetic": "/gəʊ tu: sku:l/",
+      "translation": "去上学",
+      "word_audio": "practice/primary_required/words/28-action-phrases-go-to-school.mp3",
+      "sentence": "Sometimes I go to school by subway.",
+      "sentence_translation": "有时候我坐地铁去上学。",
+      "sentence_audio": "practice/primary_required/sentences/28-action-phrases-go-to-school.mp3"
+    },
+    {
+      "word": "have English class",
+      "phonetic": "/hæv 'ɪŋglɪʃ klɑ:s/",
+      "translation": "上英语课",
+      "word_audio": "practice/primary_required/words/28-action-phrases-have-english-class.mp3",
+      "sentence": "We have English class every day.",
+      "sentence_translation": "我们每天都上英语课。",
+      "sentence_audio": "practice/primary_required/sentences/28-action-phrases-have-english-class.mp3"
+    },
+    {
+      "word": "play sports",
+      "phonetic": "/pleɪ spɔ:ts/",
+      "translation": "(进行)体育运动",
+      "word_audio": "practice/primary_required/words/28-action-phrases-play-sports.mp3",
+      "sentence": "I often play sports on Saturdays.",
+      "sentence_translation": "我经常在周六进行体育运动。",
+      "sentence_audio": "practice/primary_required/sentences/28-action-phrases-play-sports.mp3"
+    },
+    {
+      "word": "get up",
+      "phonetic": "/get ʌp/",
+      "translation": "起床",
+      "word_audio": "practice/primary_required/words/28-action-phrases-get-up.mp3",
+      "sentence": "It's time to get up, Tom.",
+      "sentence_translation": "汤姆，该起床了。",
+      "sentence_audio": "practice/primary_required/sentences/28-action-phrases-get-up.mp3"
+    },
+    {
+      "word": "climb mountains",
+      "phonetic": "/klaɪm 'maʊntənz/",
+      "translation": "爬山",
+      "word_audio": "practice/primary_required/words/28-action-phrases-climb-mountains.mp3",
+      "sentence": "My family and I are going to climb mountains on May Day.",
+      "sentence_translation": "我和我的家人打算国际劳动节去爬山。",
+      "sentence_audio": "practice/primary_required/sentences/28-action-phrases-climb-mountains.mp3"
+    },
+    {
+      "word": "go shopping",
+      "phonetic": "/gəʊ 'ʃɒpɪŋ/",
+      "translation": "去购物",
+      "word_audio": "practice/primary_required/words/28-action-phrases-go-shopping.mp3",
+      "sentence": "My mother usually goes shopping on Sundays.",
+      "sentence_translation": "我妈妈通常在周日去购物。",
+      "sentence_audio": "practice/primary_required/sentences/28-action-phrases-go-shopping.mp3"
+    },
+    {
+      "word": "play the piano",
+      "phonetic": "/pleɪ ðə pi'ænəʊ/",
+      "translation": "弹钢琴",
+      "word_audio": "practice/primary_required/words/28-action-phrases-play-the-piano.mp3",
+      "sentence": "She can play the piano for the party.",
+      "sentence_translation": "她可以在派对上弹钢琴。",
+      "sentence_audio": "practice/primary_required/sentences/28-action-phrases-play-the-piano.mp3"
+    },
+    {
+      "word": "visit my grandparents",
+      "phonetic": "/'vɪzɪt maɪ 'grænpeərənts/",
+      "translation": "拜访我的祖父母",
+      "word_audio": "practice/primary_required/words/28-action-phrases-visit-my-grandparents.mp3",
+      "sentence": "I will visit my grandparents tomorrow afternoon.",
+      "sentence_translation": "明天下午我将拜访我的祖父母。",
+      "sentence_audio": "practice/primary_required/sentences/28-action-phrases-visit-my-grandparents.mp3"
+    },
+    {
+      "word": "go hiking",
+      "phonetic": "/gəʊ 'haɪkɪŋ/",
+      "translation": "去远足",
+      "word_audio": "practice/primary_required/words/28-action-phrases-go-hiking.mp3",
+      "sentence": "I like spring because I can go hiking.",
+      "sentence_translation": "我喜欢春天因为我可以去远足。",
+      "sentence_audio": "practice/primary_required/sentences/28-action-phrases-go-hiking.mp3"
+    },
+    {
+      "word": "fly kites",
+      "phonetic": "/flaɪ kaɪts/",
+      "translation": "放风筝",
+      "word_audio": "practice/primary_required/words/28-action-phrases-fly-kites.mp3",
+      "sentence": "Let's fly kites in the park.",
+      "sentence_translation": "让我们在公园里放风筝吧。",
+      "sentence_audio": "practice/primary_required/sentences/28-action-phrases-fly-kites.mp3"
+    },
+    {
+      "word": "make a snowman",
+      "phonetic": "/meɪk ə 'snəʊmæn/",
+      "translation": "堆雪人",
+      "word_audio": "practice/primary_required/words/28-action-phrases-make-a-snowman.mp3",
+      "sentence": "When it snows, we can make a snowman.",
+      "sentence_translation": "下雪的时候，我们可以堆雪人。",
+      "sentence_audio": "practice/primary_required/sentences/28-action-phrases-make-a-snowman.mp3"
+    },
+    {
+      "word": "plant trees",
+      "phonetic": "/plɑ:nt tri:z/",
+      "translation": "植树",
+      "word_audio": "practice/primary_required/words/28-action-phrases-plant-trees.mp3",
+      "sentence": "We often plant trees on the hill on Tree Planting Day.",
+      "sentence_translation": "在植树节我们经常在山上种树。",
+      "sentence_audio": "practice/primary_required/sentences/28-action-phrases-plant-trees.mp3"
+    },
+    {
+      "word": "draw pictures",
+      "phonetic": "/drɔ: 'pɪktʃəz/",
+      "translation": "画画",
+      "word_audio": "practice/primary_required/words/28-action-phrases-draw-pictures.mp3",
+      "sentence": "They are going to draw pictures in Renmin Park.",
+      "sentence_translation": "他们打算在人民公园画画。",
+      "sentence_audio": "practice/primary_required/sentences/28-action-phrases-draw-pictures.mp3"
+    },
+    {
+      "word": "cook dinner",
+      "phonetic": "/kʊk 'dɪnə(r)/",
+      "translation": "做晚饭",
+      "word_audio": "practice/primary_required/words/28-action-phrases-cook-dinner.mp3",
+      "sentence": "My mother is cooking dinner in the kitchen.",
+      "sentence_translation": "我妈妈正在厨房做晚饭。",
+      "sentence_audio": "practice/primary_required/sentences/28-action-phrases-cook-dinner.mp3"
+    },
+    {
+      "word": "answer the phone",
+      "phonetic": "/'ɑ:nsə(r) ðə fəʊn/",
+      "translation": "接电话",
+      "word_audio": "practice/primary_required/words/28-action-phrases-answer-the-phone.mp3",
+      "sentence": "Please go and answer the phone.",
+      "sentence_translation": "请去接电话。",
+      "sentence_audio": "practice/primary_required/sentences/28-action-phrases-answer-the-phone.mp3"
+    },
+    {
+      "word": "listen to music",
+      "phonetic": "/'lɪsn tu 'mju:zɪk/",
+      "translation": "听音乐",
+      "word_audio": "practice/primary_required/words/28-action-phrases-listen-to-music.mp3",
+      "sentence": "Jenny is listening to music in her bedroom.",
+      "sentence_translation": "詹妮正在她的卧室听音乐。",
+      "sentence_audio": "practice/primary_required/sentences/28-action-phrases-listen-to-music.mp3"
+    },
+    {
+      "word": "write a letter",
+      "phonetic": "/raɪt ə 'letə(r)/",
+      "translation": "写信",
+      "word_audio": "practice/primary_required/words/28-action-phrases-write-a-letter.mp3",
+      "sentence": "Li Ming is writing a letter to his parents.",
+      "sentence_translation": "李明正在给他的父母写信。",
+      "sentence_audio": "practice/primary_required/sentences/28-action-phrases-write-a-letter.mp3"
+    },
+    {
+      "word": "write an email",
+      "phonetic": "/raɪt ən 'i:meɪl/",
+      "translation": "写电子邮件",
+      "word_audio": "practice/primary_required/words/28-action-phrases-write-an-email.mp3",
+      "sentence": "I can write an email in English.",
+      "sentence_translation": "我会用英语写电子邮件。",
+      "sentence_audio": "practice/primary_required/sentences/28-action-phrases-write-an-email.mp3"
+    },
+    {
+      "word": "drink water",
+      "phonetic": "/drɪŋk 'wɔ:tə(r)/",
+      "translation": "喝水",
+      "word_audio": "practice/primary_required/words/28-action-phrases-drink-water.mp3",
+      "sentence": "The young woman always drinks water before meals.",
+      "sentence_translation": "那位年轻的女士总是饭前喝水。",
+      "sentence_audio": "practice/primary_required/sentences/28-action-phrases-drink-water.mp3"
+    },
+    {
+      "word": "take pictures",
+      "phonetic": "/teɪk 'pɪktʃəz/",
+      "translation": "拍照",
+      "word_audio": "practice/primary_required/words/28-action-phrases-take-pictures.mp3",
+      "sentence": "My father is taking pictures of the monkeys.",
+      "sentence_translation": "我爸爸正在给那些猴子拍照片。",
+      "sentence_audio": "practice/primary_required/sentences/28-action-phrases-take-pictures.mp3"
+    },
+    {
+      "word": "have a picnic",
+      "phonetic": "/hæv ə 'pɪknɪk/",
+      "translation": "去野餐",
+      "word_audio": "practice/primary_required/words/28-action-phrases-have-a-picnic.mp3",
+      "sentence": "The students are going to have a picnic in the forest park.",
+      "sentence_translation": "这些学生打算在森林公园野餐。",
+      "sentence_audio": "practice/primary_required/sentences/28-action-phrases-have-a-picnic.mp3"
+    },
+    {
+      "word": "get to",
+      "phonetic": "/get tu/",
+      "translation": "到达",
+      "word_audio": "practice/primary_required/words/28-action-phrases-get-to.mp3",
+      "sentence": "How can I get to the nearest library?",
+      "sentence_translation": "我怎么到达最近的图书馆？",
+      "sentence_audio": "practice/primary_required/sentences/28-action-phrases-get-to.mp3"
+    },
+    {
+      "word": "see a doctor",
+      "phonetic": "/si: ə 'dɒktə(r)/",
+      "translation": "看医生",
+      "word_audio": "practice/primary_required/words/28-action-phrases-see-a-doctor.mp3",
+      "sentence": "Your father should see a doctor this morning.",
+      "sentence_translation": "你爸爸今天早上应该看医生。",
+      "sentence_audio": "practice/primary_required/sentences/28-action-phrases-see-a-doctor.mp3"
+    },
+    {
+      "word": "ride a bike",
+      "phonetic": "/raɪd ə baɪk/",
+      "translation": "骑自行车",
+      "word_audio": "practice/primary_required/words/28-action-phrases-ride-a-bike.mp3",
+      "sentence": "I couldn't ride a bike at that time.",
+      "sentence_translation": "那时候我不会骑自行车。",
+      "sentence_audio": "practice/primary_required/sentences/28-action-phrases-ride-a-bike.mp3"
+    },
+    {
+      "word": "play the violin",
+      "phonetic": "/pleɪ ðə ˌvaɪə'lɪn/",
+      "translation": "拉小提琴",
+      "word_audio": "practice/primary_required/words/28-action-phrases-play-the-violin.mp3",
+      "sentence": "My mother can play the violin.",
+      "sentence_translation": "我妈妈会拉小提琴。",
+      "sentence_audio": "practice/primary_required/sentences/28-action-phrases-play-the-violin.mp3"
+    },
+    {
+      "word": "collect stamps",
+      "phonetic": "/kə'lekt stæmps/",
+      "translation": "集邮",
+      "word_audio": "practice/primary_required/words/28-action-phrases-collect-stamps.mp3",
+      "sentence": "His hobby is collecting stamps.",
+      "sentence_translation": "他的爱好是集邮。",
+      "sentence_audio": "practice/primary_required/sentences/28-action-phrases-collect-stamps.mp3"
+    },
+    {
+      "word": "wake up",
+      "phonetic": "/weɪk ʌp/",
+      "translation": "醒来",
+      "word_audio": "practice/primary_required/words/28-action-phrases-wake-up.mp3",
+      "sentence": "The man usually wakes up at 5:00 in the morning.",
+      "sentence_translation": "这个男人通常在早上五点醒来。",
+      "sentence_audio": "practice/primary_required/sentences/28-action-phrases-wake-up.mp3"
+    },
+    {
+      "word": "put on",
+      "phonetic": "/pʊt ɒn/",
+      "translation": "穿上",
+      "word_audio": "practice/primary_required/words/28-action-phrases-put-on.mp3",
+      "sentence": "It's hot and sunny today. You can put on your T-shirt and shorts.",
+      "sentence_translation": "今天又热又晒。你可以穿上你的T恤衫和短裤。",
+      "sentence_audio": "practice/primary_required/sentences/28-action-phrases-put-on.mp3"
+    },
+    {
+      "word": "take off",
+      "phonetic": "/teɪk ɒf/",
+      "translation": "脱下",
+      "word_audio": "practice/primary_required/words/28-action-phrases-take-off.mp3",
+      "sentence": "It's warm inside. Take off your coat.",
+      "sentence_translation": "屋里很暖和。脱掉你的外套吧。",
+      "sentence_audio": "practice/primary_required/sentences/28-action-phrases-take-off.mp3"
+    },
+    {
+      "word": "hang up",
+      "phonetic": "/'hæŋ ʌp/",
+      "translation": "挂起来",
+      "word_audio": "practice/primary_required/words/28-action-phrases-hang-up.mp3",
+      "sentence": "Hang up your dress, Sarah.",
+      "sentence_translation": "萨拉，把你的连衣裙挂起来吧。",
+      "sentence_audio": "practice/primary_required/sentences/28-action-phrases-hang-up.mp3"
+    },
+    {
+      "word": "go home",
+      "phonetic": "/gəʊ həʊm/",
+      "translation": "回家",
+      "word_audio": "practice/primary_required/words/28-action-phrases-go-home.mp3",
+      "sentence": "It's six o'clock. Let's go home.",
+      "sentence_translation": "六点了。我们回家吧。",
+      "sentence_audio": "practice/primary_required/sentences/28-action-phrases-go-home.mp3"
+    },
+    {
+      "word": "go to bed",
+      "phonetic": "/gəʊ tu bed/",
+      "translation": "上床睡觉",
+      "word_audio": "practice/primary_required/words/28-action-phrases-go-to-bed.mp3",
+      "sentence": "It's nine o'clock. It's time to go to bed.",
+      "sentence_translation": "九点了。该上床睡觉了。",
+      "sentence_audio": "practice/primary_required/sentences/28-action-phrases-go-to-bed.mp3"
+    },
+    {
+      "word": "go to the cinema",
+      "phonetic": "/gəʊ tu ðə 'sɪnəmə/",
+      "translation": "去电影院",
+      "word_audio": "practice/primary_required/words/28-action-phrases-go-to-the-cinema.mp3",
+      "sentence": "I sometimes go to the cinema by bike.",
+      "sentence_translation": "我有时骑自行车去电影院。",
+      "sentence_audio": "practice/primary_required/sentences/28-action-phrases-go-to-the-cinema.mp3"
+    },
+    {
+      "word": "play computer games",
+      "phonetic": "/pleɪ kəm'pju:tə(r) geɪmz/",
+      "translation": "玩电脑游戏",
+      "word_audio": "practice/primary_required/words/28-action-phrases-play-computer-games.mp3",
+      "sentence": "I never play computer games on weekdays.",
+      "sentence_translation": "我平日从不玩电脑游戏。",
+      "sentence_audio": "practice/primary_required/sentences/28-action-phrases-play-computer-games.mp3"
+    },
+    {
+      "word": "play chess",
+      "phonetic": "/pleɪ tʃes/",
+      "translation": "下国际象棋",
+      "word_audio": "practice/primary_required/words/28-action-phrases-play-chess.mp3",
+      "sentence": "My father is good at playing chess.",
+      "sentence_translation": "我爸爸擅长下国际象棋。",
+      "sentence_audio": "practice/primary_required/sentences/28-action-phrases-play-chess.mp3"
+    },
+    {
+      "word": "do housework",
+      "phonetic": "/du: 'haʊsw3:k/",
+      "translation": "做家务",
+      "word_audio": "practice/primary_required/words/28-action-phrases-do-housework.mp3",
+      "sentence": "I often help my mother do housework on the weekend.",
+      "sentence_translation": "周末我经常帮助我的妈妈做家务。",
+      "sentence_audio": "practice/primary_required/sentences/28-action-phrases-do-housework.mp3"
+    },
+    {
+      "word": "empty the trash",
+      "phonetic": "/'empti ðə træʃ/",
+      "translation": "倒垃圾",
+      "word_audio": "practice/primary_required/words/28-action-phrases-empty-the-trash.mp3",
+      "sentence": "Let me help you empty the trash.",
+      "sentence_translation": "让我来帮你倒垃圾。",
+      "sentence_audio": "practice/primary_required/sentences/28-action-phrases-empty-the-trash.mp3"
+    },
+    {
+      "word": "turn on",
+      "phonetic": "/t3:n ɒn/",
+      "translation": "打开(水龙头、电视、收音机、灯、煤气等)",
+      "word_audio": "practice/primary_required/words/28-action-phrases-turn-on.mp3",
+      "sentence": "Turn on the light.",
+      "sentence_translation": "打开灯。",
+      "sentence_audio": "practice/primary_required/sentences/28-action-phrases-turn-on.mp3"
+    },
+    {
+      "word": "turn off",
+      "phonetic": "/t3:n ɒf/",
+      "translation": "关掉(水龙头、电视、收音机、灯、煤气等)",
+      "word_audio": "practice/primary_required/words/28-action-phrases-turn-off.mp3",
+      "sentence": "Turn off the TV.",
+      "sentence_translation": "关掉电视。",
+      "sentence_audio": "practice/primary_required/sentences/28-action-phrases-turn-off.mp3"
+    },
+    {
+      "word": "pick apples",
+      "phonetic": "/pɪk 'æplz/",
+      "translation": "摘苹果",
+      "word_audio": "practice/primary_required/words/28-action-phrases-pick-apples.mp3",
+      "sentence": "I like autumn because I can pick apples on the farm.",
+      "sentence_translation": "我喜欢秋天，因为我可以在农场摘苹果。",
+      "sentence_audio": "practice/primary_required/sentences/28-action-phrases-pick-apples.mp3"
+    },
+    {
+      "word": "get on",
+      "phonetic": "/get ɒn/",
+      "translation": "上车",
+      "word_audio": "practice/primary_required/words/28-action-phrases-get-on.mp3",
+      "sentence": "They got on the bus at Nanjing Road.",
+      "sentence_translation": "他们在南京路上的车。",
+      "sentence_audio": "practice/primary_required/sentences/28-action-phrases-get-on.mp3"
+    },
+    {
+      "word": "get off",
+      "phonetic": "/get ɒf/",
+      "translation": "下车",
+      "word_audio": "practice/primary_required/words/28-action-phrases-get-off.mp3",
+      "sentence": "You can take the No. 9 bus and get off at the fourth stop.",
+      "sentence_translation": "你可以乘9路公交，在第四站下车。",
+      "sentence_audio": "practice/primary_required/sentences/28-action-phrases-get-off.mp3"
+    },
+    {
+      "word": "take a trip",
+      "phonetic": "/teɪk ə trɪp/",
+      "translation": "去旅行",
+      "word_audio": "practice/primary_required/words/28-action-phrases-take-a-trip.mp3",
+      "sentence": "We are going to take a trip on Children's Day.",
+      "sentence_translation": "儿童节那天我们打算去旅游。",
+      "sentence_audio": "practice/primary_required/sentences/28-action-phrases-take-a-trip.mp3"
+    },
+    {
+      "word": "read a magazine",
+      "phonetic": "/ri:d ə ˌmægə'zi:n/",
+      "translation": "读杂志",
+      "word_audio": "practice/primary_required/words/28-action-phrases-read-a-magazine.mp3",
+      "sentence": "My sister is reading a magazine in her bedroom.",
+      "sentence_translation": "我姐姐正在她的卧室读杂志。",
+      "sentence_audio": "practice/primary_required/sentences/28-action-phrases-read-a-magazine.mp3"
+    }
+  ]
+}

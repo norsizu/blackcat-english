@@ -1,0 +1,374 @@
+{
+  "subCategory": "高频词汇 Level 5",
+  "words": [
+    {
+      "word": "warm",
+      "phonetic": "",
+      "translation": "温暖的",
+      "word_audio": "practice/high_frequency/words/05-level-5-warm.mp3",
+      "sentence": "The fire is warm.",
+      "sentence_translation": "火很温暖。",
+      "sentence_audio": "practice/high_frequency/sentences/05-level-5-warm.mp3"
+    },
+    {
+      "word": "only",
+      "phonetic": "",
+      "translation": "只；唯一的",
+      "word_audio": "practice/high_frequency/words/05-level-5-only.mp3",
+      "sentence": "There is only one apple left.",
+      "sentence_translation": "只剩下一个苹果了。",
+      "sentence_audio": "practice/high_frequency/sentences/05-level-5-only.mp3"
+    },
+    {
+      "word": "try",
+      "phonetic": "",
+      "translation": "尝试",
+      "word_audio": "practice/high_frequency/words/05-level-5-try.mp3",
+      "sentence": "I'll try a bite.",
+      "sentence_translation": "我要尝一口。",
+      "sentence_audio": "practice/high_frequency/sentences/05-level-5-try.mp3"
+    },
+    {
+      "word": "never",
+      "phonetic": "",
+      "translation": "从不",
+      "word_audio": "practice/high_frequency/words/05-level-5-never.mp3",
+      "sentence": "You should never touch a hot stove.",
+      "sentence_translation": "你永远不应该碰热炉子。",
+      "sentence_audio": "practice/high_frequency/sentences/05-level-5-never.mp3"
+    },
+    {
+      "word": "together",
+      "phonetic": "",
+      "translation": "一起",
+      "word_audio": "practice/high_frequency/words/05-level-5-together.mp3",
+      "sentence": "Let's walk home together.",
+      "sentence_translation": "让我们一起走回家吧。",
+      "sentence_audio": "practice/high_frequency/sentences/05-level-5-together.mp3"
+    },
+    {
+      "word": "myself",
+      "phonetic": "",
+      "translation": "我自己",
+      "word_audio": "practice/high_frequency/words/05-level-5-myself.mp3",
+      "sentence": "I keep one cookie for myself.",
+      "sentence_translation": "我留一块饼干给自己。",
+      "sentence_audio": "practice/high_frequency/sentences/05-level-5-myself.mp3"
+    },
+    {
+      "word": "today",
+      "phonetic": "",
+      "translation": "今天",
+      "word_audio": "practice/high_frequency/words/05-level-5-today.mp3",
+      "sentence": "We're going to the zoo today.",
+      "sentence_translation": "我们今天要去动物园。",
+      "sentence_audio": "practice/high_frequency/sentences/05-level-5-today.mp3"
+    },
+    {
+      "word": "ten",
+      "phonetic": "",
+      "translation": "十",
+      "word_audio": "practice/high_frequency/words/05-level-5-ten.mp3",
+      "sentence": "I have ten fingers.",
+      "sentence_translation": "我有十个手指。",
+      "sentence_audio": "practice/high_frequency/sentences/05-level-5-ten.mp3"
+    },
+    {
+      "word": "eight",
+      "phonetic": "",
+      "translation": "八",
+      "word_audio": "practice/high_frequency/words/05-level-5-eight.mp3",
+      "sentence": "A spider has eight legs.",
+      "sentence_translation": "蜘蛛有八条腿。",
+      "sentence_audio": "practice/high_frequency/sentences/05-level-5-eight.mp3"
+    },
+    {
+      "word": "fall",
+      "phonetic": "",
+      "translation": "跌倒；秋天",
+      "word_audio": "practice/high_frequency/words/05-level-5-fall.mp3",
+      "sentence": "I always fall down.",
+      "sentence_translation": "我总是摔倒。",
+      "sentence_audio": "practice/high_frequency/sentences/05-level-5-fall.mp3"
+    },
+    {
+      "word": "far",
+      "phonetic": "",
+      "translation": "远",
+      "word_audio": "practice/high_frequency/words/05-level-5-far.mp3",
+      "sentence": "How far away is the beach?",
+      "sentence_translation": "海滩有多远？",
+      "sentence_audio": "practice/high_frequency/sentences/05-level-5-far.mp3"
+    },
+    {
+      "word": "full",
+      "phonetic": "",
+      "translation": "满的",
+      "word_audio": "practice/high_frequency/words/05-level-5-full.mp3",
+      "sentence": "The glass is full.",
+      "sentence_translation": "杯子是满的。",
+      "sentence_audio": "practice/high_frequency/sentences/05-level-5-full.mp3"
+    },
+    {
+      "word": "got",
+      "phonetic": "",
+      "translation": "得到，get的过去式",
+      "word_audio": "practice/high_frequency/words/05-level-5-got.mp3",
+      "sentence": "I got a puppy for my birthday.",
+      "sentence_translation": "我生日收到了一只小狗。",
+      "sentence_audio": "practice/high_frequency/sentences/05-level-5-got.mp3"
+    },
+    {
+      "word": "grow",
+      "phonetic": "",
+      "translation": "生长",
+      "word_audio": "practice/high_frequency/words/05-level-5-grow.mp3",
+      "sentence": "Plants need the sun to grow.",
+      "sentence_translation": "植物需要阳光才能生长。",
+      "sentence_audio": "practice/high_frequency/sentences/05-level-5-grow.mp3"
+    },
+    {
+      "word": "hold",
+      "phonetic": "",
+      "translation": "抱；拿",
+      "word_audio": "practice/high_frequency/words/05-level-5-hold.mp3",
+      "sentence": "I like to hold my baby sister.",
+      "sentence_translation": "我喜欢抱我的小妹妹。",
+      "sentence_audio": "practice/high_frequency/sentences/05-level-5-hold.mp3"
+    },
+    {
+      "word": "hot",
+      "phonetic": "",
+      "translation": "热的",
+      "word_audio": "practice/high_frequency/words/05-level-5-hot.mp3",
+      "sentence": "The water is too hot.",
+      "sentence_translation": "水太热了。",
+      "sentence_audio": "practice/high_frequency/sentences/05-level-5-hot.mp3"
+    },
+    {
+      "word": "hurt",
+      "phonetic": "",
+      "translation": "受伤",
+      "word_audio": "practice/high_frequency/words/05-level-5-hurt.mp3",
+      "sentence": "I hurt my knee.",
+      "sentence_translation": "我弄伤了膝盖。",
+      "sentence_audio": "practice/high_frequency/sentences/05-level-5-hurt.mp3"
+    },
+    {
+      "word": "keep",
+      "phonetic": "",
+      "translation": "保持；存放",
+      "word_audio": "practice/high_frequency/words/05-level-5-keep.mp3",
+      "sentence": "You can keep your toys in the box.",
+      "sentence_translation": "你可以把玩具放在盒子里。",
+      "sentence_audio": "practice/high_frequency/sentences/05-level-5-keep.mp3"
+    },
+    {
+      "word": "if",
+      "phonetic": "",
+      "translation": "如果",
+      "word_audio": "practice/high_frequency/words/05-level-5-if.mp3",
+      "sentence": "We'll go to the beach if it's sunny.",
+      "sentence_translation": "如果是晴天，我们就去海滩。",
+      "sentence_audio": "practice/high_frequency/sentences/05-level-5-if.mp3"
+    },
+    {
+      "word": "kind",
+      "phonetic": "",
+      "translation": "种类；善良的",
+      "word_audio": "practice/high_frequency/words/05-level-5-kind.mp3",
+      "sentence": "I try to be kind to others.",
+      "sentence_translation": "我试着对别人友善。",
+      "sentence_audio": "practice/high_frequency/sentences/05-level-5-kind.mp3"
+    },
+    {
+      "word": "laugh",
+      "phonetic": "",
+      "translation": "笑",
+      "word_audio": "practice/high_frequency/words/05-level-5-laugh.mp3",
+      "sentence": "The clown makes me laugh.",
+      "sentence_translation": "小丑逗我笑。",
+      "sentence_audio": "practice/high_frequency/sentences/05-level-5-laugh.mp3"
+    },
+    {
+      "word": "light",
+      "phonetic": "",
+      "translation": "灯；光",
+      "word_audio": "practice/high_frequency/words/05-level-5-light.mp3",
+      "sentence": "Turn on the light.",
+      "sentence_translation": "打开灯。",
+      "sentence_audio": "practice/high_frequency/sentences/05-level-5-light.mp3"
+    },
+    {
+      "word": "long",
+      "phonetic": "",
+      "translation": "长",
+      "word_audio": "practice/high_frequency/words/05-level-5-long.mp3",
+      "sentence": "My hair is very long.",
+      "sentence_translation": "我的头发很长。",
+      "sentence_audio": "practice/high_frequency/sentences/05-level-5-long.mp3"
+    },
+    {
+      "word": "much",
+      "phonetic": "",
+      "translation": "多少",
+      "word_audio": "practice/high_frequency/words/05-level-5-much.mp3",
+      "sentence": "How much does it cost?",
+      "sentence_translation": "这个多少钱？",
+      "sentence_audio": "practice/high_frequency/sentences/05-level-5-much.mp3"
+    },
+    {
+      "word": "about",
+      "phonetic": "",
+      "translation": "关于",
+      "word_audio": "practice/high_frequency/words/05-level-5-about.mp3",
+      "sentence": "This book is all about bees.",
+      "sentence_translation": "这本书是关于蜜蜂的。",
+      "sentence_audio": "practice/high_frequency/sentences/05-level-5-about.mp3"
+    },
+    {
+      "word": "better",
+      "phonetic": "",
+      "translation": "更好的",
+      "word_audio": "practice/high_frequency/words/05-level-5-better.mp3",
+      "sentence": "I like apples better than oranges.",
+      "sentence_translation": "比起橙子，我更喜欢苹果。",
+      "sentence_audio": "practice/high_frequency/sentences/05-level-5-better.mp3"
+    },
+    {
+      "word": "bring",
+      "phonetic": "",
+      "translation": "带来",
+      "word_audio": "practice/high_frequency/words/05-level-5-bring.mp3",
+      "sentence": "You should bring a warm coat.",
+      "sentence_translation": "你应该带一件暖和的外套。",
+      "sentence_audio": "practice/high_frequency/sentences/05-level-5-bring.mp3"
+    },
+    {
+      "word": "carry",
+      "phonetic": "",
+      "translation": "搬运；抱",
+      "word_audio": "practice/high_frequency/words/05-level-5-carry.mp3",
+      "sentence": "I can carry my baby sister.",
+      "sentence_translation": "我能抱动我的小妹妹。",
+      "sentence_audio": "practice/high_frequency/sentences/05-level-5-carry.mp3"
+    },
+    {
+      "word": "clean",
+      "phonetic": "",
+      "translation": "干净的；打扫",
+      "word_audio": "practice/high_frequency/words/05-level-5-clean.mp3",
+      "sentence": "I need to put on some clean clothes.",
+      "sentence_translation": "我需要穿上些干净的衣服。",
+      "sentence_audio": "practice/high_frequency/sentences/05-level-5-clean.mp3"
+    },
+    {
+      "word": "cut",
+      "phonetic": "",
+      "translation": "剪",
+      "word_audio": "practice/high_frequency/words/05-level-5-cut.mp3",
+      "sentence": "I am getting my hair cut.",
+      "sentence_translation": "我正在剪头发。",
+      "sentence_audio": "practice/high_frequency/sentences/05-level-5-cut.mp3"
+    },
+    {
+      "word": "done",
+      "phonetic": "",
+      "translation": "完成",
+      "word_audio": "practice/high_frequency/words/05-level-5-done.mp3",
+      "sentence": "I am all done eating.",
+      "sentence_translation": "我吃完了。",
+      "sentence_audio": "practice/high_frequency/sentences/05-level-5-done.mp3"
+    },
+    {
+      "word": "draw",
+      "phonetic": "",
+      "translation": "画",
+      "word_audio": "practice/high_frequency/words/05-level-5-draw.mp3",
+      "sentence": "I like to draw pictures.",
+      "sentence_translation": "我喜欢画画。",
+      "sentence_audio": "practice/high_frequency/sentences/05-level-5-draw.mp3"
+    },
+    {
+      "word": "drink",
+      "phonetic": "",
+      "translation": "喝",
+      "word_audio": "practice/high_frequency/words/05-level-5-drink.mp3",
+      "sentence": "I like to drink milk.",
+      "sentence_translation": "我喜欢喝牛奶。",
+      "sentence_audio": "practice/high_frequency/sentences/05-level-5-drink.mp3"
+    },
+    {
+      "word": "own",
+      "phonetic": "",
+      "translation": "自己的",
+      "word_audio": "practice/high_frequency/words/05-level-5-own.mp3",
+      "sentence": "I have my own room.",
+      "sentence_translation": "我有我自己的房间。",
+      "sentence_audio": "practice/high_frequency/sentences/05-level-5-own.mp3"
+    },
+    {
+      "word": "pick",
+      "phonetic": "",
+      "translation": "挑选",
+      "word_audio": "practice/high_frequency/words/05-level-5-pick.mp3",
+      "sentence": "You can pick a book to read.",
+      "sentence_translation": "你可以挑一本书读。",
+      "sentence_audio": "practice/high_frequency/sentences/05-level-5-pick.mp3"
+    },
+    {
+      "word": "seven",
+      "phonetic": "",
+      "translation": "七",
+      "word_audio": "practice/high_frequency/words/05-level-5-seven.mp3",
+      "sentence": "There are seven days in a week.",
+      "sentence_translation": "一周有七天。",
+      "sentence_audio": "practice/high_frequency/sentences/05-level-5-seven.mp3"
+    },
+    {
+      "word": "shall",
+      "phonetic": "",
+      "translation": "将",
+      "word_audio": "practice/high_frequency/words/05-level-5-shall.mp3",
+      "sentence": "When shall we have dinner?",
+      "sentence_translation": "我们什么时候吃晚饭？",
+      "sentence_audio": "practice/high_frequency/sentences/05-level-5-shall.mp3"
+    },
+    {
+      "word": "show",
+      "phonetic": "",
+      "translation": "展示",
+      "word_audio": "practice/high_frequency/words/05-level-5-show.mp3",
+      "sentence": "Let me show you my picture.",
+      "sentence_translation": "让我给你看我的画。",
+      "sentence_audio": "practice/high_frequency/sentences/05-level-5-show.mp3"
+    },
+    {
+      "word": "six",
+      "phonetic": "",
+      "translation": "六",
+      "word_audio": "practice/high_frequency/words/05-level-5-six.mp3",
+      "sentence": "There are six slices of pie.",
+      "sentence_translation": "有六块馅饼。",
+      "sentence_audio": "practice/high_frequency/sentences/05-level-5-six.mp3"
+    },
+    {
+      "word": "small",
+      "phonetic": "",
+      "translation": "小的",
+      "word_audio": "practice/high_frequency/words/05-level-5-small.mp3",
+      "sentence": "A mouse is very small.",
+      "sentence_translation": "老鼠非常小。",
+      "sentence_audio": "practice/high_frequency/sentences/05-level-5-small.mp3"
+    },
+    {
+      "word": "start",
+      "phonetic": "",
+      "translation": "开始",
+      "word_audio": "practice/high_frequency/words/05-level-5-start.mp3",
+      "sentence": "It's time to start the race.",
+      "sentence_translation": "是时候开始比赛了。",
+      "sentence_audio": "practice/high_frequency/sentences/05-level-5-start.mp3"
+    }
+  ]
+}

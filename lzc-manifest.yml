@@ -1,0 +1,38 @@
+lzc-sdk-version: 0.1
+package: com.nanxian.graceenglish
+version: 0.1.11
+name: 小黑猫学英语
+description: 儿童英语学习与口语评分
+license: MIT
+homepage: https://github.com/nanxian/grace_english
+author: nanxian
+application:
+  subdomain: graceenglish
+  routes:
+    - /=http://web.com.nanxian.graceenglish.lzcapp:80
+services:
+  web:
+    image: nginx:latest
+    pull_policy: never
+    depends_on:
+      - asr
+    binds:
+      - /lzcapp/pkg/content/web:/usr/share/nginx/html
+      - /lzcapp/pkg/content/nginx/default.conf:/etc/nginx/conf.d/default.conf
+  asr:
+    image: grace-asr:local-prebuilt
+    pull_policy: never
+    command: /lzcapp/pkg/content/asr/run.sh
+    environment:
+      - WHISPER_MODEL=base
+      - WHISPER_MODEL_PATH=/models/faster-whisper-base
+      - ASR_DEVICE=cpu
+      - ASR_COMPUTE_TYPE=int8
+      - CORS_ORIGINS=*
+      - HF_ENDPOINT=https://hf-mirror.com
+      - PROGRESS_DB_PATH=/models/grace_progress.sqlite3
+    binds:
+      - /lzcapp/pkg/content/asr/app.py:/app/app.py
+      - /lzcapp/pkg/content/asr/requirements.txt:/lzcapp/pkg/content/asr/requirements.txt
+      - /lzcapp/var/asr_models:/models
+      - /lzcapp/cache/huggingface:/root/.cache/huggingface

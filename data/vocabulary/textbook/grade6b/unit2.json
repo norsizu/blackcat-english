@@ -1,0 +1,68 @@
+{
+  "subCategory": "六年级下册 Unit 2",
+  "words": [
+    {
+      "word": "show ... around",
+      "phonetic": "/ʃəʊ əˈraʊnd/",
+      "translation": "带领……参观",
+      "word_audio": "practice/textbook/grade6b/words/u2_show-around.mp3",
+      "sentence": "Ted is showing Bill around his school.",
+      "sentence_translation": "Ted 正在带 Bill 参观他的学校。",
+      "sentence_audio": "practice/textbook/grade6b/sentences/u2_show-around.mp3"
+    },
+    {
+      "word": "Queen's Park",
+      "phonetic": "/kwiːnz pɑːk/",
+      "translation": "女王公园",
+      "word_audio": "practice/textbook/grade6b/words/u2_queens-park.mp3",
+      "sentence": "Queen's Park is near the art gallery.",
+      "sentence_translation": "女王公园在艺术馆附近。",
+      "sentence_audio": "practice/textbook/grade6b/sentences/u2_queens-park.mp3"
+    },
+    {
+      "word": "art gallery",
+      "phonetic": "/ɑːt ˈɡæləri/",
+      "translation": "画廊；艺术馆",
+      "word_audio": "practice/textbook/grade6b/words/u2_art-gallery.mp3",
+      "sentence": "They saw many paintings in the art gallery.",
+      "sentence_translation": "他们在艺术馆里看到了很多画。",
+      "sentence_audio": "practice/textbook/grade6b/sentences/u2_art-gallery.mp3"
+    },
+    {
+      "word": "public library",
+      "phonetic": "/ˈpʌblɪk ˈlaɪbrəri/",
+      "translation": "公共图书馆",
+      "word_audio": "practice/textbook/grade6b/words/u2_public-library.mp3",
+      "sentence": "The public library is next to the school.",
+      "sentence_translation": "公共图书馆在学校旁边。",
+      "sentence_audio": "practice/textbook/grade6b/sentences/u2_public-library.mp3"
+    },
+    {
+      "word": "downtown",
+      "phonetic": "/ˌdaʊnˈtaʊn/",
+      "translation": "闹市区；市中心",
+      "word_audio": "practice/textbook/grade6b/words/u2_downtown.mp3",
+      "sentence": "My school is in downtown Toronto.",
+      "sentence_translation": "我的学校在多伦多市中心。",
+      "sentence_audio": "practice/textbook/grade6b/sentences/u2_downtown.mp3"
+    },
+    {
+      "word": "Lake Ontario",
+      "phonetic": "/leɪk ɒnˈteəriəʊ/",
+      "translation": "安大略湖",
+      "word_audio": "practice/textbook/grade6b/words/u2_lake-ontario.mp3",
+      "sentence": "Lake Ontario is very beautiful in summer.",
+      "sentence_translation": "安大略湖在夏天很美。",
+      "sentence_audio": "practice/textbook/grade6b/sentences/u2_lake-ontario.mp3"
+    },
+    {
+      "word": "stadium",
+      "phonetic": "/ˈsteɪdiəm/",
+      "translation": "（露天）体育场",
+      "word_audio": "practice/textbook/grade6b/words/u2_stadium.mp3",
+      "sentence": "We play football in the stadium after class.",
+      "sentence_translation": "我们课后在体育场踢足球。",
+      "sentence_audio": "practice/textbook/grade6b/sentences/u2_stadium.mp3"
+    }
+  ]
+}

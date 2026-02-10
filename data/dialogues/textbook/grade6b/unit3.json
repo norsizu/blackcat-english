@@ -1,0 +1,494 @@
+{
+  "grade": "六年级",
+  "semester": "下册",
+  "unit": "Unit 3",
+  "dialogues": [
+    {
+      "id": "grade6b_unit3_lesson1_reading_c_weekends",
+      "title": "Let's Read C - Weekend Activities",
+      "category": "六年级",
+      "grade": "六年级",
+      "semester": "下册",
+      "unit": "Unit 3",
+      "lesson": "Lesson 1",
+      "scene": "C课文",
+      "roles": [
+        {
+          "id": "A",
+          "name": "Ted",
+          "avatar": null,
+          "voice_gender": "male"
+        },
+        {
+          "id": "B",
+          "name": "Bill",
+          "avatar": null,
+          "voice_gender": "male"
+        }
+      ],
+      "lines": [
+        {
+          "role": "A",
+          "voice_gender": "male",
+          "text": "Bill, what do you do on weekends in China?",
+          "translation": "Bill，你在中国周末做什么？",
+          "audio": "practice/dialogues/grade6b/grade6b_unit3_lesson1_c_line01.mp3"
+        },
+        {
+          "role": "B",
+          "voice_gender": "male",
+          "text": "On Saturday mornings, I always go to my maths club.",
+          "translation": "周六上午，我总是去数学俱乐部。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit3_lesson1_c_line02.mp3"
+        },
+        {
+          "role": "B",
+          "voice_gender": "male",
+          "text": "On Saturday afternoons, I often stay at home and do my homework.",
+          "translation": "周六下午，我经常待在家里做作业。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit3_lesson1_c_line03.mp3"
+        },
+        {
+          "role": "B",
+          "voice_gender": "male",
+          "text": "Sometimes I go shopping or go to the cinema with my mum.",
+          "translation": "有时候我会和妈妈去购物或看电影。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit3_lesson1_c_line04.mp3"
+        },
+        {
+          "role": "A",
+          "voice_gender": "male",
+          "text": "What about Sunday?",
+          "translation": "那星期天呢？",
+          "audio": "practice/dialogues/grade6b/grade6b_unit3_lesson1_c_line05.mp3"
+        },
+        {
+          "role": "B",
+          "voice_gender": "male",
+          "text": "On Sunday mornings, I always do my homework and then watch TV or play computer games.",
+          "translation": "周日上午，我总是先做作业，然后看电视或玩电脑游戏。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit3_lesson1_c_line06.mp3"
+        },
+        {
+          "role": "B",
+          "voice_gender": "male",
+          "text": "Sometimes I help my mum do the dishes.",
+          "translation": "有时候我会帮妈妈洗碗。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit3_lesson1_c_line07.mp3"
+        },
+        {
+          "role": "B",
+          "voice_gender": "male",
+          "text": "On Sunday afternoons, I always play sports.",
+          "translation": "周日下午，我总是做运动。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit3_lesson1_c_line08.mp3"
+        },
+        {
+          "role": "B",
+          "voice_gender": "male",
+          "text": "I often play ping-pong or basketball. Sometimes I go swimming.",
+          "translation": "我经常打乒乓球或篮球，有时去游泳。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit3_lesson1_c_line09.mp3"
+        },
+        {
+          "role": "B",
+          "voice_gender": "male",
+          "text": "I never do homework on Sunday nights.",
+          "translation": "周日晚上我从不做作业。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit3_lesson1_c_line10.mp3"
+        },
+        {
+          "role": "A",
+          "voice_gender": "male",
+          "text": "Wow, you're so busy on weekends!",
+          "translation": "哇，你周末真忙！",
+          "audio": "practice/dialogues/grade6b/grade6b_unit3_lesson1_c_line11.mp3"
+        },
+        {
+          "role": "B",
+          "voice_gender": "male",
+          "text": "Yes, I never have enough time. What do you do on weekends?",
+          "translation": "是的，我总觉得时间不够。你周末做什么？",
+          "audio": "practice/dialogues/grade6b/grade6b_unit3_lesson1_c_line12.mp3"
+        },
+        {
+          "role": "A",
+          "voice_gender": "male",
+          "text": "I don't have much homework, but I often do some volunteer work in my community.",
+          "translation": "我周末作业不多，但我经常在社区做志愿服务。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit3_lesson1_c_line13.mp3"
+        },
+        {
+          "role": "B",
+          "voice_gender": "male",
+          "text": "That's great.",
+          "translation": "那真好。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit3_lesson1_c_line14.mp3"
+        }
+      ]
+    },
+    {
+      "id": "grade6b_unit3_lesson2_lets_talk_b_breakfast",
+      "title": "Let's Talk B - Breakfast",
+      "category": "六年级",
+      "grade": "六年级",
+      "semester": "下册",
+      "unit": "Unit 3",
+      "lesson": "Lesson 2",
+      "scene": "B环节",
+      "roles": [
+        {
+          "id": "A",
+          "name": "A",
+          "avatar": null,
+          "voice_gender": "male"
+        },
+        {
+          "id": "B",
+          "name": "B",
+          "avatar": null,
+          "voice_gender": "female"
+        }
+      ],
+      "lines": [
+        {
+          "role": "A",
+          "voice_gender": "male",
+          "text": "What does Ted want for breakfast?",
+          "translation": "Ted 早餐想吃什么？",
+          "audio": "practice/dialogues/grade6b/grade6b_unit3_lesson2_b_line01.mp3"
+        },
+        {
+          "role": "B",
+          "voice_gender": "female",
+          "text": "He wants bread, milk and bananas.",
+          "translation": "他想要面包、牛奶和香蕉。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit3_lesson2_b_line02.mp3"
+        },
+        {
+          "role": "A",
+          "voice_gender": "male",
+          "text": "What does Bill want for breakfast?",
+          "translation": "Bill 早餐想吃什么？",
+          "audio": "practice/dialogues/grade6b/grade6b_unit3_lesson2_b_line03.mp3"
+        },
+        {
+          "role": "B",
+          "voice_gender": "female",
+          "text": "He wants eggs, meat and a cake.",
+          "translation": "他想要鸡蛋、肉和一个蛋糕。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit3_lesson2_b_line04.mp3"
+        },
+        {
+          "role": "A",
+          "voice_gender": "male",
+          "text": "What do you have for breakfast?",
+          "translation": "你早餐吃什么？",
+          "audio": "practice/dialogues/grade6b/grade6b_unit3_lesson2_b_line05.mp3"
+        },
+        {
+          "role": "B",
+          "voice_gender": "female",
+          "text": "I often have milk, eggs and bread.",
+          "translation": "我经常喝牛奶，吃鸡蛋和面包。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit3_lesson2_b_line06.mp3"
+        },
+        {
+          "role": "A",
+          "voice_gender": "male",
+          "text": "Do you like eggs, meat and juice?",
+          "translation": "你喜欢鸡蛋、肉和果汁吗？",
+          "audio": "practice/dialogues/grade6b/grade6b_unit3_lesson2_b_line07.mp3"
+        },
+        {
+          "role": "B",
+          "voice_gender": "female",
+          "text": "Yes, I do. But I like fruit more.",
+          "translation": "是的，我喜欢。但我更喜欢水果。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit3_lesson2_b_line08.mp3"
+        },
+        {
+          "role": "A",
+          "voice_gender": "male",
+          "text": "What's your favourite food?",
+          "translation": "你最喜欢的食物是什么？",
+          "audio": "practice/dialogues/grade6b/grade6b_unit3_lesson2_b_line09.mp3"
+        },
+        {
+          "role": "B",
+          "voice_gender": "female",
+          "text": "My favourite food is sandwiches.",
+          "translation": "我最喜欢的食物是三明治。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit3_lesson2_b_line10.mp3"
+        }
+      ]
+    },
+    {
+      "id": "grade6b_unit3_lesson3_look_talk_b_advice",
+      "title": "Look and Talk B - Health Advice",
+      "category": "六年级",
+      "grade": "六年级",
+      "semester": "下册",
+      "unit": "Unit 3",
+      "lesson": "Lesson 3",
+      "scene": "B环节",
+      "roles": [
+        {
+          "id": "A",
+          "name": "A",
+          "avatar": null,
+          "voice_gender": "male"
+        },
+        {
+          "id": "B",
+          "name": "B",
+          "avatar": null,
+          "voice_gender": "female"
+        }
+      ],
+      "lines": [
+        {
+          "role": "A",
+          "voice_gender": "male",
+          "text": "What's wrong with the girl?",
+          "translation": "这个女孩怎么了？",
+          "audio": "practice/dialogues/grade6b/grade6b_unit3_lesson3_b_line01.mp3"
+        },
+        {
+          "role": "B",
+          "voice_gender": "female",
+          "text": "She has a bad cold.",
+          "translation": "她得了重感冒。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit3_lesson3_b_line02.mp3"
+        },
+        {
+          "role": "A",
+          "voice_gender": "male",
+          "text": "Oh! That's too bad. She should drink a lot of water.",
+          "translation": "噢，太糟了。她应该多喝水。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit3_lesson3_b_line03.mp3"
+        },
+        {
+          "role": "B",
+          "voice_gender": "female",
+          "text": "Yes! She should also see a doctor.",
+          "translation": "是的！她还应该去看医生。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit3_lesson3_b_line04.mp3"
+        },
+        {
+          "role": "A",
+          "voice_gender": "male",
+          "text": "Should she eat too much candy?",
+          "translation": "她应该吃很多糖吗？",
+          "audio": "practice/dialogues/grade6b/grade6b_unit3_lesson3_b_line05.mp3"
+        },
+        {
+          "role": "B",
+          "voice_gender": "female",
+          "text": "No, she shouldn't eat too much candy.",
+          "translation": "不，她不应该吃太多糖果。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit3_lesson3_b_line06.mp3"
+        },
+        {
+          "role": "A",
+          "voice_gender": "male",
+          "text": "Should she eat more fruit and vegetables?",
+          "translation": "她应该多吃水果和蔬菜吗？",
+          "audio": "practice/dialogues/grade6b/grade6b_unit3_lesson3_b_line07.mp3"
+        },
+        {
+          "role": "B",
+          "voice_gender": "female",
+          "text": "Yes, she should eat fruit and vegetables every day.",
+          "translation": "是的，她应该每天吃水果和蔬菜。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit3_lesson3_b_line08.mp3"
+        }
+      ]
+    },
+    {
+      "id": "grade6b_unit3_lesson3_reading_c_healthy_habits",
+      "title": "Read and Write C - Healthy Habits",
+      "category": "六年级",
+      "grade": "六年级",
+      "semester": "下册",
+      "unit": "Unit 3",
+      "lesson": "Lesson 3",
+      "scene": "C课文",
+      "roles": [
+        {
+          "id": "A",
+          "name": "Teacher",
+          "avatar": null,
+          "voice_gender": "male"
+        },
+        {
+          "id": "B",
+          "name": "Students",
+          "avatar": null,
+          "voice_gender": "female"
+        }
+      ],
+      "lines": [
+        {
+          "role": "A",
+          "voice_gender": "male",
+          "text": "Hello, kids. Today we're going to talk about healthy habits. What should we do to keep healthy?",
+          "translation": "孩子们好。今天我们来谈谈健康习惯。我们该怎么做才能保持健康？",
+          "audio": "practice/dialogues/grade6b/grade6b_unit3_lesson3_c_line01.mp3"
+        },
+        {
+          "role": "B",
+          "voice_gender": "female",
+          "text": "We shouldn't eat hamburgers, sandwiches and ice-cream every day.",
+          "translation": "我们不应该每天都吃汉堡、三明治和冰淇淋。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit3_lesson3_c_line02.mp3"
+        },
+        {
+          "role": "B",
+          "voice_gender": "female",
+          "text": "We should eat more fruit and vegetables, and less meat and candy.",
+          "translation": "我们应该多吃水果和蔬菜，少吃肉和糖果。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit3_lesson3_c_line03.mp3"
+        },
+        {
+          "role": "B",
+          "voice_gender": "female",
+          "text": "We should keep clean: wash our hands before eating and brush our teeth twice a day.",
+          "translation": "我们要保持清洁：饭前洗手，每天刷牙两次。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit3_lesson3_c_line04.mp3"
+        },
+        {
+          "role": "B",
+          "voice_gender": "female",
+          "text": "We should exercise often, at least one hour a day.",
+          "translation": "我们应该经常锻炼，每天至少一小时。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit3_lesson3_c_line05.mp3"
+        },
+        {
+          "role": "B",
+          "voice_gender": "female",
+          "text": "We shouldn't watch too much TV or play computer games for too long.",
+          "translation": "我们不应看太多电视，也不应长时间玩电脑游戏。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit3_lesson3_c_line06.mp3"
+        },
+        {
+          "role": "B",
+          "voice_gender": "female",
+          "text": "We should get enough sleep and be happy every day.",
+          "translation": "我们应该有充足睡眠，并且每天保持快乐。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit3_lesson3_c_line07.mp3"
+        },
+        {
+          "role": "A",
+          "voice_gender": "male",
+          "text": "Great ideas! We should always be healthy and happy.",
+          "translation": "好主意！我们要一直健康、快乐。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit3_lesson3_c_line08.mp3"
+        }
+      ]
+    },
+    {
+      "id": "grade6b_unit3_project_time_a_keep_healthy",
+      "title": "Project Time A - How to Keep Healthy",
+      "category": "六年级",
+      "grade": "六年级",
+      "semester": "下册",
+      "unit": "Unit 3",
+      "lesson": "Project Time",
+      "scene": "A环节",
+      "roles": [
+        {
+          "id": "A",
+          "name": "A",
+          "avatar": null,
+          "voice_gender": "male"
+        },
+        {
+          "id": "B",
+          "name": "B",
+          "avatar": null,
+          "voice_gender": "female"
+        }
+      ],
+      "lines": [
+        {
+          "role": "A",
+          "voice_gender": "male",
+          "text": "Here's my list for keeping healthy.",
+          "translation": "这是我的健康清单。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit3_project_time_a_line01.mp3"
+        },
+        {
+          "role": "B",
+          "voice_gender": "female",
+          "text": "Drink a lot of water.",
+          "translation": "多喝水。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit3_project_time_a_line02.mp3"
+        },
+        {
+          "role": "A",
+          "voice_gender": "male",
+          "text": "Do not eat too much junk food.",
+          "translation": "不要吃太多垃圾食品。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit3_project_time_a_line03.mp3"
+        },
+        {
+          "role": "B",
+          "voice_gender": "female",
+          "text": "Eat fruit and vegetables often.",
+          "translation": "经常吃水果和蔬菜。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit3_project_time_a_line04.mp3"
+        },
+        {
+          "role": "A",
+          "voice_gender": "male",
+          "text": "Get enough sleep.",
+          "translation": "保证充足睡眠。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit3_project_time_a_line05.mp3"
+        },
+        {
+          "role": "B",
+          "voice_gender": "female",
+          "text": "Brush your teeth every day.",
+          "translation": "每天刷牙。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit3_project_time_a_line06.mp3"
+        },
+        {
+          "role": "A",
+          "voice_gender": "male",
+          "text": "Exercise often.",
+          "translation": "经常锻炼。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit3_project_time_a_line07.mp3"
+        },
+        {
+          "role": "B",
+          "voice_gender": "female",
+          "text": "We should exercise every day.",
+          "translation": "我们应该每天锻炼。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit3_project_time_a_line08.mp3"
+        },
+        {
+          "role": "A",
+          "voice_gender": "male",
+          "text": "We should get enough sleep.",
+          "translation": "我们应该有充足睡眠。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit3_project_time_a_line09.mp3"
+        },
+        {
+          "role": "B",
+          "voice_gender": "female",
+          "text": "We should brush our teeth every day.",
+          "translation": "我们应该每天刷牙。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit3_project_time_a_line10.mp3"
+        },
+        {
+          "role": "A",
+          "voice_gender": "male",
+          "text": "Yes, twice a day.",
+          "translation": "是的，一天两次。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit3_project_time_a_line11.mp3"
+        }
+      ]
+    }
+  ]
+}

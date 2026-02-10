@@ -1,0 +1,563 @@
+{
+  "subCategory": "小学必背单词 形容词 (Adjectives)",
+  "words": [
+    {
+      "word": "big",
+      "phonetic": "/bɪg/",
+      "translation": "大的",
+      "word_audio": "practice/primary_required/words/24-adjectives-big.mp3",
+      "sentence": "Look! These apples are so big.",
+      "sentence_translation": "看！这些苹果真大。",
+      "sentence_audio": "practice/primary_required/sentences/24-adjectives-big.mp3"
+    },
+    {
+      "word": "small",
+      "phonetic": "/smɔ:l/",
+      "translation": "小的",
+      "word_audio": "practice/primary_required/words/24-adjectives-small.mp3",
+      "sentence": "They have a small plane.",
+      "sentence_translation": "他们有一架小型飞机。",
+      "sentence_audio": "practice/primary_required/sentences/24-adjectives-small.mp3"
+    },
+    {
+      "word": "long",
+      "phonetic": "/lɒŋ/",
+      "translation": "长的",
+      "word_audio": "practice/primary_required/words/24-adjectives-long.mp3",
+      "sentence": "The Nile River is long.",
+      "sentence_translation": "尼罗河很长。",
+      "sentence_audio": "practice/primary_required/sentences/24-adjectives-long.mp3"
+    },
+    {
+      "word": "tall",
+      "phonetic": "/tɔ:l/",
+      "translation": "高的",
+      "word_audio": "practice/primary_required/words/24-adjectives-tall.mp3",
+      "sentence": "Tall trees cut out the sunlight.",
+      "sentence_translation": "高高的树木遮住了阳光。",
+      "sentence_audio": "practice/primary_required/sentences/24-adjectives-tall.mp3"
+    },
+    {
+      "word": "short",
+      "phonetic": "/ʃɔ:t/",
+      "translation": "短的；矮的",
+      "word_audio": "practice/primary_required/words/24-adjectives-short.mp3",
+      "sentence": "(1) That dress is too short.",
+      "sentence_translation": "那件连衣裙太短了。",
+      "sentence_audio": "practice/primary_required/sentences/24-adjectives-short.mp3"
+    },
+    {
+      "word": "young",
+      "phonetic": "/jʌŋ/",
+      "translation": "年轻的",
+      "word_audio": "practice/primary_required/words/24-adjectives-young.mp3",
+      "sentence": "Many young people are out of work.",
+      "sentence_translation": "许多年轻人失业了。",
+      "sentence_audio": "practice/primary_required/sentences/24-adjectives-young.mp3"
+    },
+    {
+      "word": "old",
+      "phonetic": "/əʊld/",
+      "translation": "老的",
+      "word_audio": "practice/primary_required/words/24-adjectives-old.mp3",
+      "sentence": "She is a very friendly old lady.",
+      "sentence_translation": "她是一位非常友善的老太太。",
+      "sentence_audio": "practice/primary_required/sentences/24-adjectives-old.mp3"
+    },
+    {
+      "word": "strong",
+      "phonetic": "/strɒŋ/",
+      "translation": "强壮的",
+      "word_audio": "practice/primary_required/words/24-adjectives-strong.mp3",
+      "sentence": "I'm not strong enough to carry him.",
+      "sentence_translation": "我不够强壮，抱不动他。",
+      "sentence_audio": "practice/primary_required/sentences/24-adjectives-strong.mp3"
+    },
+    {
+      "word": "thin",
+      "phonetic": "/θɪn/",
+      "translation": "瘦的",
+      "word_audio": "practice/primary_required/words/24-adjectives-thin.mp3",
+      "sentence": "The actress is tall and thin.",
+      "sentence_translation": "这个女演员又高又瘦。",
+      "sentence_audio": "practice/primary_required/sentences/24-adjectives-thin.mp3"
+    },
+    {
+      "word": "active",
+      "phonetic": "/'æktɪv/",
+      "translation": "积极的；活跃的",
+      "word_audio": "practice/primary_required/words/24-adjectives-active.mp3",
+      "sentence": "He is very active in English class.",
+      "sentence_translation": "他在英语课上很活跃。",
+      "sentence_audio": "practice/primary_required/sentences/24-adjectives-active.mp3"
+    },
+    {
+      "word": "quiet",
+      "phonetic": "/'kwaɪət/",
+      "translation": "安静的",
+      "word_audio": "practice/primary_required/words/24-adjectives-quiet.mp3",
+      "sentence": "Be quiet. Your father is sleeping.",
+      "sentence_translation": "安静些。你爸爸在睡觉。",
+      "sentence_audio": "practice/primary_required/sentences/24-adjectives-quiet.mp3"
+    },
+    {
+      "word": "nice",
+      "phonetic": "/naɪs/",
+      "translation": "好的；令人愉快的",
+      "word_audio": "practice/primary_required/words/24-adjectives-nice.mp3",
+      "sentence": "Today is a nice day.",
+      "sentence_translation": "今天天气不错。",
+      "sentence_audio": "practice/primary_required/sentences/24-adjectives-nice.mp3"
+    },
+    {
+      "word": "kind",
+      "phonetic": "/kaɪnd/",
+      "translation": "善良的；和蔼的",
+      "word_audio": "practice/primary_required/words/24-adjectives-kind.mp3",
+      "sentence": "She has a kind heart.",
+      "sentence_translation": "她有一颗善良的心。",
+      "sentence_audio": "practice/primary_required/sentences/24-adjectives-kind.mp3"
+    },
+    {
+      "word": "strict",
+      "phonetic": "/strɪkt/",
+      "translation": "严格的；严厉的",
+      "word_audio": "practice/primary_required/words/24-adjectives-strict.mp3",
+      "sentence": "My maths teacher is really strict.",
+      "sentence_translation": "我的数学老师十分严厉。",
+      "sentence_audio": "practice/primary_required/sentences/24-adjectives-strict.mp3"
+    },
+    {
+      "word": "smart",
+      "phonetic": "/smɑ:t/",
+      "translation": "聪明的",
+      "word_audio": "practice/primary_required/words/24-adjectives-smart.mp3",
+      "sentence": "What a smart boy!",
+      "sentence_translation": "多聪明的男孩啊！",
+      "sentence_audio": "practice/primary_required/sentences/24-adjectives-smart.mp3"
+    },
+    {
+      "word": "funny",
+      "phonetic": "/'fʌni/",
+      "translation": "滑稽的",
+      "word_audio": "practice/primary_required/words/24-adjectives-funny.mp3",
+      "sentence": "The little monkey is so funny.",
+      "sentence_translation": "那只小猴子真滑稽。",
+      "sentence_audio": "practice/primary_required/sentences/24-adjectives-funny.mp3"
+    },
+    {
+      "word": "sweet",
+      "phonetic": "/swi:t/",
+      "translation": "甜的",
+      "word_audio": "practice/primary_required/words/24-adjectives-sweet.mp3",
+      "sentence": "I'd like a cup of hot sweet tea.",
+      "sentence_translation": "我想要一杯加糖热茶。",
+      "sentence_audio": "practice/primary_required/sentences/24-adjectives-sweet.mp3"
+    },
+    {
+      "word": "salty",
+      "phonetic": "/'sɔ:lti/",
+      "translation": "咸的",
+      "word_audio": "practice/primary_required/words/24-adjectives-salty.mp3",
+      "sentence": "This dish is not salty enough.",
+      "sentence_translation": "这道菜不够咸。",
+      "sentence_audio": "practice/primary_required/sentences/24-adjectives-salty.mp3"
+    },
+    {
+      "word": "sour",
+      "phonetic": "/'saʊə(r)/",
+      "translation": "酸的",
+      "word_audio": "practice/primary_required/words/24-adjectives-sour.mp3",
+      "sentence": "How sour these grapes are!",
+      "sentence_translation": "这些葡萄真酸啊！",
+      "sentence_audio": "practice/primary_required/sentences/24-adjectives-sour.mp3"
+    },
+    {
+      "word": "fresh",
+      "phonetic": "/freʃ/",
+      "translation": "新鲜的",
+      "word_audio": "practice/primary_required/words/24-adjectives-fresh.mp3",
+      "sentence": "I take a deep breath of the fresh air.",
+      "sentence_translation": "我深吸了一口新鲜空气。",
+      "sentence_audio": "practice/primary_required/sentences/24-adjectives-fresh.mp3"
+    },
+    {
+      "word": "favourite",
+      "phonetic": "/'feɪvərɪt/",
+      "translation": "最喜欢的",
+      "word_audio": "practice/primary_required/words/24-adjectives-favourite.mp3",
+      "sentence": "My favourite colour is blue.",
+      "sentence_translation": "我最喜欢的颜色是蓝色。",
+      "sentence_audio": "practice/primary_required/sentences/24-adjectives-favourite.mp3"
+    },
+    {
+      "word": "clean",
+      "phonetic": "/kli:n/",
+      "translation": "干净的",
+      "word_audio": "practice/primary_required/words/24-adjectives-clean.mp3",
+      "sentence": "Cats are very clean animals.",
+      "sentence_translation": "猫是颇爱干净的动物。",
+      "sentence_audio": "practice/primary_required/sentences/24-adjectives-clean.mp3"
+    },
+    {
+      "word": "tired",
+      "phonetic": "/'taɪəd/",
+      "translation": "累的",
+      "word_audio": "practice/primary_required/words/24-adjectives-tired.mp3",
+      "sentence": "I'm tired and hungry.",
+      "sentence_translation": "我又累又饿。",
+      "sentence_audio": "practice/primary_required/sentences/24-adjectives-tired.mp3"
+    },
+    {
+      "word": "excited",
+      "phonetic": "/ɪk'saɪtɪd/",
+      "translation": "兴奋的",
+      "word_audio": "practice/primary_required/words/24-adjectives-excited.mp3",
+      "sentence": "I'm feeling very excited now.",
+      "sentence_translation": "我现在感到非常激动。",
+      "sentence_audio": "practice/primary_required/sentences/24-adjectives-excited.mp3"
+    },
+    {
+      "word": "angry",
+      "phonetic": "/'æŋgri/",
+      "translation": "生气的",
+      "word_audio": "practice/primary_required/words/24-adjectives-angry.mp3",
+      "sentence": "She is angry with her son.",
+      "sentence_translation": "她生她儿子的气。",
+      "sentence_audio": "practice/primary_required/sentences/24-adjectives-angry.mp3"
+    },
+    {
+      "word": "happy",
+      "phonetic": "/'hæpi/",
+      "translation": "高兴的",
+      "word_audio": "practice/primary_required/words/24-adjectives-happy.mp3",
+      "sentence": "I feel so happy today.",
+      "sentence_translation": "我今天感到非常开心。",
+      "sentence_audio": "practice/primary_required/sentences/24-adjectives-happy.mp3"
+    },
+    {
+      "word": "bored",
+      "phonetic": "/bɔ:d/",
+      "translation": "无聊的",
+      "word_audio": "practice/primary_required/words/24-adjectives-bored.mp3",
+      "sentence": "I'm bored. Let's go home.",
+      "sentence_translation": "我很无聊。我们回家吧。",
+      "sentence_audio": "practice/primary_required/sentences/24-adjectives-bored.mp3"
+    },
+    {
+      "word": "sad",
+      "phonetic": "/sæd/",
+      "translation": "难过的",
+      "word_audio": "practice/primary_required/words/24-adjectives-sad.mp3",
+      "sentence": "I'm sad to say goodbye to you.",
+      "sentence_translation": "我很难过跟你说再见。",
+      "sentence_audio": "practice/primary_required/sentences/24-adjectives-sad.mp3"
+    },
+    {
+      "word": "taller",
+      "phonetic": "/'tɔ:lə(r)/",
+      "translation": "更高的",
+      "word_audio": "practice/primary_required/words/24-adjectives-taller.mp3",
+      "sentence": "She is much taller than you.",
+      "sentence_translation": "她比你高多了。",
+      "sentence_audio": "practice/primary_required/sentences/24-adjectives-taller.mp3"
+    },
+    {
+      "word": "shorter",
+      "phonetic": "/ʃɔ:tə(r)/",
+      "translation": "更短的；更矮的",
+      "word_audio": "practice/primary_required/words/24-adjectives-shorter.mp3",
+      "sentence": "(1) The days are shorter in winter.",
+      "sentence_translation": "冬天白天较短。",
+      "sentence_audio": "practice/primary_required/sentences/24-adjectives-shorter.mp3"
+    },
+    {
+      "word": "stronger",
+      "phonetic": "/strɒŋgə(r)/",
+      "translation": "更强壮的",
+      "word_audio": "practice/primary_required/words/24-adjectives-stronger.mp3",
+      "sentence": "I'm much stronger than her.",
+      "sentence_translation": "我比她强壮得多。",
+      "sentence_audio": "practice/primary_required/sentences/24-adjectives-stronger.mp3"
+    },
+    {
+      "word": "older",
+      "phonetic": "/'əʊldə(r)/",
+      "translation": "更年长的",
+      "word_audio": "practice/primary_required/words/24-adjectives-older.mp3",
+      "sentence": "She is older than you.",
+      "sentence_translation": "她比你(年龄)大。",
+      "sentence_audio": "practice/primary_required/sentences/24-adjectives-older.mp3"
+    },
+    {
+      "word": "younger",
+      "phonetic": "/'jʌŋgə(r)/",
+      "translation": "更年轻的",
+      "word_audio": "practice/primary_required/words/24-adjectives-younger.mp3",
+      "sentence": "Lily is younger than Amy.",
+      "sentence_translation": "莉莉比埃米(年龄)小。",
+      "sentence_audio": "practice/primary_required/sentences/24-adjectives-younger.mp3"
+    },
+    {
+      "word": "bigger",
+      "phonetic": "/bɪgə(r)/",
+      "translation": "更大的",
+      "word_audio": "practice/primary_required/words/24-adjectives-bigger.mp3",
+      "sentence": "Your schoolbag is bigger than mine.",
+      "sentence_translation": "你的书包比我的大。",
+      "sentence_audio": "practice/primary_required/sentences/24-adjectives-bigger.mp3"
+    },
+    {
+      "word": "heavier",
+      "phonetic": "/'heviə(r)/",
+      "translation": "更重的",
+      "word_audio": "practice/primary_required/words/24-adjectives-heavier.mp3",
+      "sentence": "You are five kilograms heavier than me.",
+      "sentence_translation": "你比我重五公斤。",
+      "sentence_audio": "practice/primary_required/sentences/24-adjectives-heavier.mp3"
+    },
+    {
+      "word": "longer",
+      "phonetic": "/'lɒŋgə(r)/",
+      "translation": "更长的",
+      "word_audio": "practice/primary_required/words/24-adjectives-longer.mp3",
+      "sentence": "The nights are getting longer and longer.",
+      "sentence_translation": "夜越来越长。",
+      "sentence_audio": "practice/primary_required/sentences/24-adjectives-longer.mp3"
+    },
+    {
+      "word": "thinner",
+      "phonetic": "/'θɪnə(r)/",
+      "translation": "更瘦的",
+      "word_audio": "practice/primary_required/words/24-adjectives-thinner.mp3",
+      "sentence": "She looks thinner than before.",
+      "sentence_translation": "她看起来比以前瘦。",
+      "sentence_audio": "practice/primary_required/sentences/24-adjectives-thinner.mp3"
+    },
+    {
+      "word": "smaller",
+      "phonetic": "/smɔ:lə(r)/",
+      "translation": "更小的",
+      "word_audio": "practice/primary_required/words/24-adjectives-smaller.mp3",
+      "sentence": "The snowball is becoming smaller and smaller.",
+      "sentence_translation": "雪球变得越来越小了。",
+      "sentence_audio": "practice/primary_required/sentences/24-adjectives-smaller.mp3"
+    },
+    {
+      "word": "good",
+      "phonetic": "/gʊd/",
+      "translation": "好的",
+      "word_audio": "practice/primary_required/words/24-adjectives-good.mp3",
+      "sentence": "He is a good boy.",
+      "sentence_translation": "他是一个好男孩。",
+      "sentence_audio": "practice/primary_required/sentences/24-adjectives-good.mp3"
+    },
+    {
+      "word": "better",
+      "phonetic": "/'betə(r)/",
+      "translation": "更好的",
+      "word_audio": "practice/primary_required/words/24-adjectives-better.mp3",
+      "sentence": "She is much better today.",
+      "sentence_translation": "她今天好多了。",
+      "sentence_audio": "practice/primary_required/sentences/24-adjectives-better.mp3"
+    },
+    {
+      "word": "higher",
+      "phonetic": "/'haɪə(r)/",
+      "translation": "更高的",
+      "word_audio": "practice/primary_required/words/24-adjectives-higher.mp3",
+      "sentence": "I can't jump any higher.",
+      "sentence_translation": "我没法跳得更高了。",
+      "sentence_audio": "practice/primary_required/sentences/24-adjectives-higher.mp3"
+    },
+    {
+      "word": "fine",
+      "phonetic": "/faɪn/",
+      "translation": "好的；健康的；晴朗的",
+      "word_audio": "practice/primary_required/words/24-adjectives-fine.mp3",
+      "sentence": "I'm fine.",
+      "sentence_translation": "我很好。",
+      "sentence_audio": "practice/primary_required/sentences/24-adjectives-fine.mp3"
+    },
+    {
+      "word": "great",
+      "phonetic": "/greɪt/",
+      "translation": "棒的",
+      "word_audio": "practice/primary_required/words/24-adjectives-great.mp3",
+      "sentence": "These photos are really great!",
+      "sentence_translation": "这些照片真的很棒！",
+      "sentence_audio": "practice/primary_required/sentences/24-adjectives-great.mp3"
+    },
+    {
+      "word": "heavy",
+      "phonetic": "/'hevi/",
+      "translation": "重的",
+      "word_audio": "practice/primary_required/words/24-adjectives-heavy.mp3",
+      "sentence": "We were caught in a heavy rain.",
+      "sentence_translation": "我们遇上了一场大雨。",
+      "sentence_audio": "practice/primary_required/sentences/24-adjectives-heavy.mp3"
+    },
+    {
+      "word": "new",
+      "phonetic": "/nju:/",
+      "translation": "新的",
+      "word_audio": "practice/primary_required/words/24-adjectives-new.mp3",
+      "sentence": "These ideas are nothing new.",
+      "sentence_translation": "这些想法并不新鲜。",
+      "sentence_audio": "practice/primary_required/sentences/24-adjectives-new.mp3"
+    },
+    {
+      "word": "fat",
+      "phonetic": "/fæt/",
+      "translation": "胖的",
+      "word_audio": "practice/primary_required/words/24-adjectives-fat.mp3",
+      "sentence": "That hen is really fat.",
+      "sentence_translation": "那只母鸡真胖。",
+      "sentence_audio": "practice/primary_required/sentences/24-adjectives-fat.mp3"
+    },
+    {
+      "word": "right",
+      "phonetic": "/raɪt/",
+      "translation": "对的，右",
+      "word_audio": "practice/primary_required/words/24-adjectives-right.mp3",
+      "sentence": "You made the right choice.",
+      "sentence_translation": "你做出了正确的选择。",
+      "sentence_audio": "practice/primary_required/sentences/24-adjectives-right.mp3"
+    },
+    {
+      "word": "hungry",
+      "phonetic": "/'hʌŋgri/",
+      "translation": "饿的",
+      "word_audio": "practice/primary_required/words/24-adjectives-hungry.mp3",
+      "sentence": "I'm so hungry!",
+      "sentence_translation": "我很饿！",
+      "sentence_audio": "practice/primary_required/sentences/24-adjectives-hungry.mp3"
+    },
+    {
+      "word": "cute",
+      "phonetic": "/kju:t/",
+      "translation": "可爱的",
+      "word_audio": "practice/primary_required/words/24-adjectives-cute.mp3",
+      "sentence": "They are very cute animals.",
+      "sentence_translation": "它们是非常可爱的动物。",
+      "sentence_audio": "practice/primary_required/sentences/24-adjectives-cute.mp3"
+    },
+    {
+      "word": "little",
+      "phonetic": "/'lɪtl/",
+      "translation": "小的",
+      "word_audio": "practice/primary_required/words/24-adjectives-little.mp3",
+      "sentence": "A little girl is crying.",
+      "sentence_translation": "一个小女孩在哭。",
+      "sentence_audio": "practice/primary_required/sentences/24-adjectives-little.mp3"
+    },
+    {
+      "word": "lovely",
+      "phonetic": "/'lʌvli/",
+      "translation": "可爱的",
+      "word_audio": "practice/primary_required/words/24-adjectives-lovely.mp3",
+      "sentence": "What a lovely dog!",
+      "sentence_translation": "多可爱的小狗啊！",
+      "sentence_audio": "practice/primary_required/sentences/24-adjectives-lovely.mp3"
+    },
+    {
+      "word": "beautiful",
+      "phonetic": "/'bju:tɪfl/",
+      "translation": "漂亮的",
+      "word_audio": "practice/primary_required/words/24-adjectives-beautiful.mp3",
+      "sentence": "Those flowers are really beautiful!",
+      "sentence_translation": "那些花真漂亮！",
+      "sentence_audio": "practice/primary_required/sentences/24-adjectives-beautiful.mp3"
+    },
+    {
+      "word": "colourful",
+      "phonetic": "/'kʌləfl/",
+      "translation": "五颜六色的；丰富多彩的",
+      "word_audio": "practice/primary_required/words/24-adjectives-colourful.mp3",
+      "sentence": "Children's world is colourful.",
+      "sentence_translation": "孩子们的世界是多彩的。",
+      "sentence_audio": "practice/primary_required/sentences/24-adjectives-colourful.mp3"
+    },
+    {
+      "word": "pretty",
+      "phonetic": "/'prɪti/",
+      "translation": "漂亮的",
+      "word_audio": "practice/primary_required/words/24-adjectives-pretty.mp3",
+      "sentence": "You look so pretty in that dress!",
+      "sentence_translation": "你穿那件连衣裙真漂亮！",
+      "sentence_audio": "practice/primary_required/sentences/24-adjectives-pretty.mp3"
+    },
+    {
+      "word": "cheap",
+      "phonetic": "/tʃi:p/",
+      "translation": "便宜的",
+      "word_audio": "practice/primary_required/words/24-adjectives-cheap.mp3",
+      "sentence": "The meal is really cheap.",
+      "sentence_translation": "这顿饭真便宜。",
+      "sentence_audio": "practice/primary_required/sentences/24-adjectives-cheap.mp3"
+    },
+    {
+      "word": "expensive",
+      "phonetic": "/ɪk'spensɪv/",
+      "translation": "贵的",
+      "word_audio": "practice/primary_required/words/24-adjectives-expensive.mp3",
+      "sentence": "The sunglasses are very expensive.",
+      "sentence_translation": "这副太阳镜很贵。",
+      "sentence_audio": "practice/primary_required/sentences/24-adjectives-expensive.mp3"
+    },
+    {
+      "word": "juicy",
+      "phonetic": "/'dʒu:si/",
+      "translation": "多汁的",
+      "word_audio": "practice/primary_required/words/24-adjectives-juicy.mp3",
+      "sentence": "My favourite fruit is juicy peaches.",
+      "sentence_translation": "我最喜欢的水果是多汁的水蜜桃。",
+      "sentence_audio": "practice/primary_required/sentences/24-adjectives-juicy.mp3"
+    },
+    {
+      "word": "healthy",
+      "phonetic": "/'helθi/",
+      "translation": "健康的",
+      "word_audio": "practice/primary_required/words/24-adjectives-healthy.mp3",
+      "sentence": "We should keep a healthy diet.",
+      "sentence_translation": "我们要保持健康的饮食。",
+      "sentence_audio": "practice/primary_required/sentences/24-adjectives-healthy.mp3"
+    },
+    {
+      "word": "helpful",
+      "phonetic": "/'helpfl/",
+      "translation": "有帮助的",
+      "word_audio": "practice/primary_required/words/24-adjectives-helpful.mp3",
+      "sentence": "Sorry, I can't be more helpful.",
+      "sentence_translation": "对不起，我帮不上更多的忙了。",
+      "sentence_audio": "practice/primary_required/sentences/24-adjectives-helpful.mp3"
+    },
+    {
+      "word": "high",
+      "phonetic": "/haɪ/",
+      "translation": "高的",
+      "word_audio": "practice/primary_required/words/24-adjectives-high.mp3",
+      "sentence": "The house has a high wall all the way round it.",
+      "sentence_translation": "这栋房子的四周围着高墙。",
+      "sentence_audio": "practice/primary_required/sentences/24-adjectives-high.mp3"
+    },
+    {
+      "word": "easy",
+      "phonetic": "/'i:zi/",
+      "translation": "简单的",
+      "word_audio": "practice/primary_required/words/24-adjectives-easy.mp3",
+      "sentence": "It's easy for me to ride a bike.",
+      "sentence_translation": "对我来说骑自行车很简单。",
+      "sentence_audio": "practice/primary_required/sentences/24-adjectives-easy.mp3"
+    },
+    {
+      "word": "proud",
+      "phonetic": "/praʊd/",
+      "translation": "骄傲的；自豪的",
+      "word_audio": "practice/primary_required/words/24-adjectives-proud.mp3",
+      "sentence": "She is proud of her father.",
+      "sentence_translation": "她为她的父亲感到自豪。",
+      "sentence_audio": "practice/primary_required/sentences/24-adjectives-proud.mp3"
+    }
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "subCategory": "小学必背单词 代词 (Pronouns)",
+  "words": [
+    {
+      "word": "I",
+      "phonetic": "/aɪ/",
+      "translation": "我",
+      "word_audio": "practice/primary_required/words/26-pronouns-i.mp3",
+      "sentence": "I went to the cinema yesterday.",
+      "sentence_translation": "我昨天去了电影院。",
+      "sentence_audio": "practice/primary_required/sentences/26-pronouns-i.mp3"
+    },
+    {
+      "word": "we",
+      "phonetic": "/wi:/",
+      "translation": "我们",
+      "word_audio": "practice/primary_required/words/26-pronouns-we.mp3",
+      "sentence": "We are having an art class.",
+      "sentence_translation": "我们正在上美术课。",
+      "sentence_audio": "practice/primary_required/sentences/26-pronouns-we.mp3"
+    },
+    {
+      "word": "you",
+      "phonetic": "/ju:/",
+      "translation": "你；你们",
+      "word_audio": "practice/primary_required/words/26-pronouns-you.mp3",
+      "sentence": "You look so happy.",
+      "sentence_translation": "你看起来很高兴。",
+      "sentence_audio": "practice/primary_required/sentences/26-pronouns-you.mp3"
+    },
+    {
+      "word": "he",
+      "phonetic": "/hi:/",
+      "translation": "他",
+      "word_audio": "practice/primary_required/words/26-pronouns-he.mp3",
+      "sentence": "He gets up early today.",
+      "sentence_translation": "他今天起得很早。",
+      "sentence_audio": "practice/primary_required/sentences/26-pronouns-he.mp3"
+    },
+    {
+      "word": "she",
+      "phonetic": "/ʃi:/",
+      "translation": "她",
+      "word_audio": "practice/primary_required/words/26-pronouns-she.mp3",
+      "sentence": "She is in the classroom now.",
+      "sentence_translation": "她现在在教室。",
+      "sentence_audio": "practice/primary_required/sentences/26-pronouns-she.mp3"
+    },
+    {
+      "word": "it",
+      "phonetic": "/ɪt/",
+      "translation": "它",
+      "word_audio": "practice/primary_required/words/26-pronouns-it.mp3",
+      "sentence": "It is drinking water.",
+      "sentence_translation": "它正在喝水。",
+      "sentence_audio": "practice/primary_required/sentences/26-pronouns-it.mp3"
+    },
+    {
+      "word": "they",
+      "phonetic": "/ðeɪ/",
+      "translation": "他们；她们；它们",
+      "word_audio": "practice/primary_required/words/26-pronouns-they.mp3",
+      "sentence": "They have a school trip in May.",
+      "sentence_translation": "他们五月份有一场学校旅行。",
+      "sentence_audio": "practice/primary_required/sentences/26-pronouns-they.mp3"
+    },
+    {
+      "word": "my",
+      "phonetic": "/maɪ/",
+      "translation": "我的",
+      "word_audio": "practice/primary_required/words/26-pronouns-my.mp3",
+      "sentence": "Look at my bedroom. It's big and nice.",
+      "sentence_translation": "看我的卧室。它又大又漂亮。",
+      "sentence_audio": "practice/primary_required/sentences/26-pronouns-my.mp3"
+    },
+    {
+      "word": "our",
+      "phonetic": "/'aʊə(r)/",
+      "translation": "我们的",
+      "word_audio": "practice/primary_required/words/26-pronouns-our.mp3",
+      "sentence": "We all like our music teacher.",
+      "sentence_translation": "我们都喜欢我们的音乐老师。",
+      "sentence_audio": "practice/primary_required/sentences/26-pronouns-our.mp3"
+    },
+    {
+      "word": "your",
+      "phonetic": "/jɔ:(r)/",
+      "translation": "你的，你们的",
+      "word_audio": "practice/primary_required/words/26-pronouns-your.mp3",
+      "sentence": "This is your coat.",
+      "sentence_translation": "这是你的外套。",
+      "sentence_audio": "practice/primary_required/sentences/26-pronouns-your.mp3"
+    },
+    {
+      "word": "his",
+      "phonetic": "/hɪz/",
+      "translation": "他的",
+      "word_audio": "practice/primary_required/words/26-pronouns-his.mp3",
+      "sentence": "He usually washes his clothes on Sunday.",
+      "sentence_translation": "他通常周日洗衣服。",
+      "sentence_audio": "practice/primary_required/sentences/26-pronouns-his.mp3"
+    },
+    {
+      "word": "her",
+      "phonetic": "/hɜ:(r)/",
+      "translation": "她的",
+      "word_audio": "practice/primary_required/words/26-pronouns-her.mp3",
+      "sentence": "She likes her new dress very much.",
+      "sentence_translation": "她非常喜欢她的新连衣裙。",
+      "sentence_audio": "practice/primary_required/sentences/26-pronouns-her.mp3"
+    }
+  ]
+}

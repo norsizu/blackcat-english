@@ -1,0 +1,365 @@
+{
+  "subCategory": "小学必背单词 数词 (Numbers)",
+  "words": [
+    {
+      "word": "one",
+      "phonetic": "/wʌn/",
+      "translation": "一",
+      "word_audio": "practice/primary_required/words/23-numbers-one.mp3",
+      "sentence": "I will see you at one o'clock.",
+      "sentence_translation": "我会在一点钟见你。",
+      "sentence_audio": "practice/primary_required/sentences/23-numbers-one.mp3"
+    },
+    {
+      "word": "two",
+      "phonetic": "/tu:/",
+      "translation": "二",
+      "word_audio": "practice/primary_required/words/23-numbers-two.mp3",
+      "sentence": "She spends two weeks in hospital.",
+      "sentence_translation": "她在医院住了两周。",
+      "sentence_audio": "practice/primary_required/sentences/23-numbers-two.mp3"
+    },
+    {
+      "word": "three",
+      "phonetic": "/θri:/",
+      "translation": "三",
+      "word_audio": "practice/primary_required/words/23-numbers-three.mp3",
+      "sentence": "Three boys are playing on the playground.",
+      "sentence_translation": "三个男孩正在操场上玩。",
+      "sentence_audio": "practice/primary_required/sentences/23-numbers-three.mp3"
+    },
+    {
+      "word": "four",
+      "phonetic": "/fɔ:(r)/",
+      "translation": "四",
+      "word_audio": "practice/primary_required/words/23-numbers-four.mp3",
+      "sentence": "There are four children in this family.",
+      "sentence_translation": "这个家里有四个孩子。",
+      "sentence_audio": "practice/primary_required/sentences/23-numbers-four.mp3"
+    },
+    {
+      "word": "five",
+      "phonetic": "/faɪv/",
+      "translation": "五",
+      "word_audio": "practice/primary_required/words/23-numbers-five.mp3",
+      "sentence": "There are only five cookies left.",
+      "sentence_translation": "只剩下五块曲奇了。",
+      "sentence_audio": "practice/primary_required/sentences/23-numbers-five.mp3"
+    },
+    {
+      "word": "six",
+      "phonetic": "/sɪks/",
+      "translation": "六",
+      "word_audio": "practice/primary_required/words/23-numbers-six.mp3",
+      "sentence": "Six bottles should be enough.",
+      "sentence_translation": "六个瓶子应该够了。",
+      "sentence_audio": "practice/primary_required/sentences/23-numbers-six.mp3"
+    },
+    {
+      "word": "seven",
+      "phonetic": "/'sevn/",
+      "translation": "七",
+      "word_audio": "practice/primary_required/words/23-numbers-seven.mp3",
+      "sentence": "There are seven days in a week.",
+      "sentence_translation": "一个星期有七天。",
+      "sentence_audio": "practice/primary_required/sentences/23-numbers-seven.mp3"
+    },
+    {
+      "word": "eight",
+      "phonetic": "/eɪt/",
+      "translation": "八",
+      "word_audio": "practice/primary_required/words/23-numbers-eight.mp3",
+      "sentence": "Wake up! It's eight o'clock.",
+      "sentence_translation": "醒醒吧！已经八点钟了。",
+      "sentence_audio": "practice/primary_required/sentences/23-numbers-eight.mp3"
+    },
+    {
+      "word": "nine",
+      "phonetic": "/naɪn/",
+      "translation": "九",
+      "word_audio": "practice/primary_required/words/23-numbers-nine.mp3",
+      "sentence": "I go to bed before nine every day.",
+      "sentence_translation": "我每天九点之前睡觉。",
+      "sentence_audio": "practice/primary_required/sentences/23-numbers-nine.mp3"
+    },
+    {
+      "word": "ten",
+      "phonetic": "/ten/",
+      "translation": "十",
+      "word_audio": "practice/primary_required/words/23-numbers-ten.mp3",
+      "sentence": "A ticket costs ten dollars.",
+      "sentence_translation": "每张票价为十美元。",
+      "sentence_audio": "practice/primary_required/sentences/23-numbers-ten.mp3"
+    },
+    {
+      "word": "eleven",
+      "phonetic": "/ɪ'levn/",
+      "translation": "十一",
+      "word_audio": "practice/primary_required/words/23-numbers-eleven.mp3",
+      "sentence": "Her brother Rick is eleven.",
+      "sentence_translation": "她的哥哥瑞克十一岁。",
+      "sentence_audio": "practice/primary_required/sentences/23-numbers-eleven.mp3"
+    },
+    {
+      "word": "twelve",
+      "phonetic": "/twelv/",
+      "translation": "十二",
+      "word_audio": "practice/primary_required/words/23-numbers-twelve.mp3",
+      "sentence": "There are twelve months in a year.",
+      "sentence_translation": "一年有十二个月。",
+      "sentence_audio": "practice/primary_required/sentences/23-numbers-twelve.mp3"
+    },
+    {
+      "word": "thirteen",
+      "phonetic": "/ˌθɜ:'ti:n/",
+      "translation": "十三",
+      "word_audio": "practice/primary_required/words/23-numbers-thirteen.mp3",
+      "sentence": "I see thirteen sheep on the farm.",
+      "sentence_translation": "我在农场看到了13只羊。",
+      "sentence_audio": "practice/primary_required/sentences/23-numbers-thirteen.mp3"
+    },
+    {
+      "word": "fourteen",
+      "phonetic": "/ˌfɔ:'ti:n/",
+      "translation": "十四",
+      "word_audio": "practice/primary_required/words/23-numbers-fourteen.mp3",
+      "sentence": "This skirt is only fourteen yuan.",
+      "sentence_translation": "这条短裙只要14元。",
+      "sentence_audio": "practice/primary_required/sentences/23-numbers-fourteen.mp3"
+    },
+    {
+      "word": "fifteen",
+      "phonetic": "/ˌfɪf'ti:n/",
+      "translation": "十五",
+      "word_audio": "practice/primary_required/words/23-numbers-fifteen.mp3",
+      "sentence": "You must return the book in fifteen days.",
+      "sentence_translation": "你必须在十五天内归还这本书。",
+      "sentence_audio": "practice/primary_required/sentences/23-numbers-fifteen.mp3"
+    },
+    {
+      "word": "sixteen",
+      "phonetic": "/ˌsɪks'ti:n/",
+      "translation": "十六",
+      "word_audio": "practice/primary_required/words/23-numbers-sixteen.mp3",
+      "sentence": "He works sixteen hours a day.",
+      "sentence_translation": "他一天工作十六个小时。",
+      "sentence_audio": "practice/primary_required/sentences/23-numbers-sixteen.mp3"
+    },
+    {
+      "word": "seventeen",
+      "phonetic": "/ˌsevn'ti:n/",
+      "translation": "十七",
+      "word_audio": "practice/primary_required/words/23-numbers-seventeen.mp3",
+      "sentence": "There are seventeen books on the shelf.",
+      "sentence_translation": "架子上有十七本书。",
+      "sentence_audio": "practice/primary_required/sentences/23-numbers-seventeen.mp3"
+    },
+    {
+      "word": "eighteen",
+      "phonetic": "/ˌeɪ'ti:n/",
+      "translation": "十八",
+      "word_audio": "practice/primary_required/words/23-numbers-eighteen.mp3",
+      "sentence": "I met her eighteen years ago.",
+      "sentence_translation": "我十八年前见过她。",
+      "sentence_audio": "practice/primary_required/sentences/23-numbers-eighteen.mp3"
+    },
+    {
+      "word": "nineteen",
+      "phonetic": "/ˌnaɪn'ti:n/",
+      "translation": "十九",
+      "word_audio": "practice/primary_required/words/23-numbers-nineteen.mp3",
+      "sentence": "I will be nineteen years old tomorrow.",
+      "sentence_translation": "我明天就十九岁了。",
+      "sentence_audio": "practice/primary_required/sentences/23-numbers-nineteen.mp3"
+    },
+    {
+      "word": "twenty",
+      "phonetic": "/'twenti/",
+      "translation": "二十",
+      "word_audio": "practice/primary_required/words/23-numbers-twenty.mp3",
+      "sentence": "I have twenty new pencils.",
+      "sentence_translation": "我有二十支新铅笔。",
+      "sentence_audio": "practice/primary_required/sentences/23-numbers-twenty.mp3"
+    },
+    {
+      "word": "thirty",
+      "phonetic": "/'θɜ:ti/",
+      "translation": "三十",
+      "word_audio": "practice/primary_required/words/23-numbers-thirty.mp3",
+      "sentence": "My aunt is thirty years old.",
+      "sentence_translation": "我的姑姑三十岁了。",
+      "sentence_audio": "practice/primary_required/sentences/23-numbers-thirty.mp3"
+    },
+    {
+      "word": "forty",
+      "phonetic": "/'fɔ:ti/",
+      "translation": "四十",
+      "word_audio": "practice/primary_required/words/23-numbers-forty.mp3",
+      "sentence": "Uncle Ben has forty cows.",
+      "sentence_translation": "本叔叔有四十头奶牛。",
+      "sentence_audio": "practice/primary_required/sentences/23-numbers-forty.mp3"
+    },
+    {
+      "word": "fifty",
+      "phonetic": "/'fɪfti/",
+      "translation": "五十",
+      "word_audio": "practice/primary_required/words/23-numbers-fifty.mp3",
+      "sentence": "There are fifty students in our class.",
+      "sentence_translation": "我们班有五十名学生。",
+      "sentence_audio": "practice/primary_required/sentences/23-numbers-fifty.mp3"
+    },
+    {
+      "word": "sixty",
+      "phonetic": "/'sɪksti/",
+      "translation": "六十",
+      "word_audio": "practice/primary_required/words/23-numbers-sixty.mp3",
+      "sentence": "My grandma is sixty years old.",
+      "sentence_translation": "我的奶奶六十岁了。",
+      "sentence_audio": "practice/primary_required/sentences/23-numbers-sixty.mp3"
+    },
+    {
+      "word": "seventy",
+      "phonetic": "/'sevnti/",
+      "translation": "七十",
+      "word_audio": "practice/primary_required/words/23-numbers-seventy.mp3",
+      "sentence": "The stick is seventy centimetres long.",
+      "sentence_translation": "这根棍子长七十厘米。",
+      "sentence_audio": "practice/primary_required/sentences/23-numbers-seventy.mp3"
+    },
+    {
+      "word": "eighty",
+      "phonetic": "/'eɪti/",
+      "translation": "八十",
+      "word_audio": "practice/primary_required/words/23-numbers-eighty.mp3",
+      "sentence": "The tower is about eighty feet high.",
+      "sentence_translation": "这座塔大约有八十英尺高。",
+      "sentence_audio": "practice/primary_required/sentences/23-numbers-eighty.mp3"
+    },
+    {
+      "word": "ninety",
+      "phonetic": "/'naɪnti/",
+      "translation": "九十",
+      "word_audio": "practice/primary_required/words/23-numbers-ninety.mp3",
+      "sentence": "Her weight is about ninety kilograms.",
+      "sentence_translation": "她的体重与其九十公斤。",
+      "sentence_audio": "practice/primary_required/sentences/23-numbers-ninety.mp3"
+    },
+    {
+      "word": "hundred",
+      "phonetic": "/'hʌndrəd/",
+      "translation": "一百",
+      "word_audio": "practice/primary_required/words/23-numbers-hundred.mp3",
+      "sentence": "It costs one hundred and fifty pounds.",
+      "sentence_translation": "那东西花了一百五十英镑。",
+      "sentence_audio": "practice/primary_required/sentences/23-numbers-hundred.mp3"
+    },
+    {
+      "word": "first",
+      "phonetic": "/f3:st/",
+      "translation": "第一",
+      "word_audio": "practice/primary_required/words/23-numbers-first.mp3",
+      "sentence": "My first class today is English.",
+      "sentence_translation": "我今天第一节课是英语。",
+      "sentence_audio": "practice/primary_required/sentences/23-numbers-first.mp3"
+    },
+    {
+      "word": "second",
+      "phonetic": "/'sekənd/",
+      "translation": "第二",
+      "word_audio": "practice/primary_required/words/23-numbers-second.mp3",
+      "sentence": "He is the second in the race.",
+      "sentence_translation": "他在这场比赛中的第二名。",
+      "sentence_audio": "practice/primary_required/sentences/23-numbers-second.mp3"
+    },
+    {
+      "word": "third",
+      "phonetic": "/θɜ:d/",
+      "translation": "第三",
+      "word_audio": "practice/primary_required/words/23-numbers-third.mp3",
+      "sentence": "The library is on the third floor.",
+      "sentence_translation": "图书馆在三楼。",
+      "sentence_audio": "practice/primary_required/sentences/23-numbers-third.mp3"
+    },
+    {
+      "word": "fourth",
+      "phonetic": "/fɔ:θ/",
+      "translation": "第四",
+      "word_audio": "practice/primary_required/words/23-numbers-fourth.mp3",
+      "sentence": "I like the fourth picture.",
+      "sentence_translation": "我喜欢第四张图片。",
+      "sentence_audio": "practice/primary_required/sentences/23-numbers-fourth.mp3"
+    },
+    {
+      "word": "fifth",
+      "phonetic": "/fɪfθ/",
+      "translation": "第五",
+      "word_audio": "practice/primary_required/words/23-numbers-fifth.mp3",
+      "sentence": "It's her fifth birthday today.",
+      "sentence_translation": "今天是她的五岁生日。",
+      "sentence_audio": "practice/primary_required/sentences/23-numbers-fifth.mp3"
+    },
+    {
+      "word": "sixth",
+      "phonetic": "/sɪksθ/",
+      "translation": "第六",
+      "word_audio": "practice/primary_required/words/23-numbers-sixth.mp3",
+      "sentence": "The dictionary is now in its sixth edition.",
+      "sentence_translation": "这本词典现在是第六版。",
+      "sentence_audio": "practice/primary_required/sentences/23-numbers-sixth.mp3"
+    },
+    {
+      "word": "seventh",
+      "phonetic": "/'sevnθ/",
+      "translation": "第七",
+      "word_audio": "practice/primary_required/words/23-numbers-seventh.mp3",
+      "sentence": "This is the seventh rule.",
+      "sentence_translation": "这是第七项规则。",
+      "sentence_audio": "practice/primary_required/sentences/23-numbers-seventh.mp3"
+    },
+    {
+      "word": "eighth",
+      "phonetic": "/eɪtθ/",
+      "translation": "第八",
+      "word_audio": "practice/primary_required/words/23-numbers-eighth.mp3",
+      "sentence": "I'll get off at the eighth stop.",
+      "sentence_translation": "我会在第八站下车。",
+      "sentence_audio": "practice/primary_required/sentences/23-numbers-eighth.mp3"
+    },
+    {
+      "word": "ninth",
+      "phonetic": "/naɪnθ/",
+      "translation": "第九",
+      "word_audio": "practice/primary_required/words/23-numbers-ninth.mp3",
+      "sentence": "The ninth boy is from Canada.",
+      "sentence_translation": "第九个男孩来自加拿大。",
+      "sentence_audio": "practice/primary_required/sentences/23-numbers-ninth.mp3"
+    },
+    {
+      "word": "tenth",
+      "phonetic": "/tenθ/",
+      "translation": "第十",
+      "word_audio": "practice/primary_required/words/23-numbers-tenth.mp3",
+      "sentence": "Your room is on the tenth floor.",
+      "sentence_translation": "你的房间在十楼。",
+      "sentence_audio": "practice/primary_required/sentences/23-numbers-tenth.mp3"
+    },
+    {
+      "word": "eleventh",
+      "phonetic": "/ɪ'levnθ/",
+      "translation": "第十一",
+      "word_audio": "practice/primary_required/words/23-numbers-eleventh.mp3",
+      "sentence": "I live on the eleventh floor.",
+      "sentence_translation": "我住在十一楼。",
+      "sentence_audio": "practice/primary_required/sentences/23-numbers-eleventh.mp3"
+    },
+    {
+      "word": "twelfth",
+      "phonetic": "/twelfθ/",
+      "translation": "第十二",
+      "word_audio": "practice/primary_required/words/23-numbers-twelfth.mp3",
+      "sentence": "My birthday is on March twelfth.",
+      "sentence_translation": "我的生日在三月十二日。",
+      "sentence_audio": "practice/primary_required/sentences/23-numbers-twelfth.mp3"
+    }
+  ]
+}

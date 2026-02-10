@@ -1,0 +1,563 @@
+{
+  "subCategory": "小学必背单词 动作类单词 (Action Verbs)",
+  "words": [
+    {
+      "word": "play",
+      "phonetic": "/pleɪ/",
+      "translation": "玩",
+      "word_audio": "practice/primary_required/words/27-action-verbs-play.mp3",
+      "sentence": "We are going to play basketball after school.",
+      "sentence_translation": "放学后我们打算打篮球。",
+      "sentence_audio": "practice/primary_required/sentences/27-action-verbs-play.mp3"
+    },
+    {
+      "word": "swim",
+      "phonetic": "/swɪm/",
+      "translation": "游泳",
+      "word_audio": "practice/primary_required/words/27-action-verbs-swim.mp3",
+      "sentence": "Don't swim in the river. It's dangerous.",
+      "sentence_translation": "不要在河里游泳。那很危险。",
+      "sentence_audio": "practice/primary_required/sentences/27-action-verbs-swim.mp3"
+    },
+    {
+      "word": "skate",
+      "phonetic": "/skeɪt/",
+      "translation": "溜冰",
+      "word_audio": "practice/primary_required/words/27-action-verbs-skate.mp3",
+      "sentence": "I like winter because I can skate.",
+      "sentence_translation": "我喜欢冬天因为我可以滑冰。",
+      "sentence_audio": "practice/primary_required/sentences/27-action-verbs-skate.mp3"
+    },
+    {
+      "word": "fly",
+      "phonetic": "/flaɪ/",
+      "translation": "飞",
+      "word_audio": "practice/primary_required/words/27-action-verbs-fly.mp3",
+      "sentence": "Today is warm and windy. You can fly kites.",
+      "sentence_translation": "今天暖和且有风。你们可以放风筝。",
+      "sentence_audio": "practice/primary_required/sentences/27-action-verbs-fly.mp3"
+    },
+    {
+      "word": "jump",
+      "phonetic": "/dʒʌmp/",
+      "translation": "跳",
+      "word_audio": "practice/primary_required/words/27-action-verbs-jump.mp3",
+      "sentence": "Kangaroos can jump high.",
+      "sentence_translation": "袋鼠跳得高。",
+      "sentence_audio": "practice/primary_required/sentences/27-action-verbs-jump.mp3"
+    },
+    {
+      "word": "walk",
+      "phonetic": "/wɔ:k/",
+      "translation": "走；步行",
+      "word_audio": "practice/primary_required/words/27-action-verbs-walk.mp3",
+      "sentence": "Sometimes I walk to school.",
+      "sentence_translation": "有时候我走路去上学。",
+      "sentence_audio": "practice/primary_required/sentences/27-action-verbs-walk.mp3"
+    },
+    {
+      "word": "run",
+      "phonetic": "/rʌn/",
+      "translation": "跑",
+      "word_audio": "practice/primary_required/words/27-action-verbs-run.mp3",
+      "sentence": "Don't run on the ferry.",
+      "sentence_translation": "别在渡轮上跑。",
+      "sentence_audio": "practice/primary_required/sentences/27-action-verbs-run.mp3"
+    },
+    {
+      "word": "climb",
+      "phonetic": "/klaɪm/",
+      "translation": "爬",
+      "word_audio": "practice/primary_required/words/27-action-verbs-climb.mp3",
+      "sentence": "We didn't climb the Great Wall last year.",
+      "sentence_translation": "我们去年没有爬长城。",
+      "sentence_audio": "practice/primary_required/sentences/27-action-verbs-climb.mp3"
+    },
+    {
+      "word": "fight",
+      "phonetic": "/faɪt/",
+      "translation": "打架",
+      "word_audio": "practice/primary_required/words/27-action-verbs-fight.mp3",
+      "sentence": "The two tigers are fighting with each other.",
+      "sentence_translation": "那两只老虎在打架。",
+      "sentence_audio": "practice/primary_required/sentences/27-action-verbs-fight.mp3"
+    },
+    {
+      "word": "swing",
+      "phonetic": "/swɪŋ/",
+      "translation": "摆动；摇荡",
+      "word_audio": "practice/primary_required/words/27-action-verbs-swing.mp3",
+      "sentence": "The monkeys are swinging on a rope.",
+      "sentence_translation": "猴子们抓着绳子荡来荡去。",
+      "sentence_audio": "practice/primary_required/sentences/27-action-verbs-swing.mp3"
+    },
+    {
+      "word": "eat",
+      "phonetic": "/i:t/",
+      "translation": "吃",
+      "word_audio": "practice/primary_required/words/27-action-verbs-eat.mp3",
+      "sentence": "I always eat an egg in the morning.",
+      "sentence_translation": "我早上总是吃一个鸡蛋。",
+      "sentence_audio": "practice/primary_required/sentences/27-action-verbs-eat.mp3"
+    },
+    {
+      "word": "sleep",
+      "phonetic": "/sli:p/",
+      "translation": "睡觉",
+      "word_audio": "practice/primary_required/words/27-action-verbs-sleep.mp3",
+      "sentence": "My mother didn't sleep well last night.",
+      "sentence_translation": "昨晚我妈妈没有睡好。",
+      "sentence_audio": "practice/primary_required/sentences/27-action-verbs-sleep.mp3"
+    },
+    {
+      "word": "like",
+      "phonetic": "/laɪk/",
+      "translation": "喜欢",
+      "word_audio": "practice/primary_required/words/27-action-verbs-like.mp3",
+      "sentence": "I don't like grapes, but I like watermelons.",
+      "sentence_translation": "我不喜欢葡萄，但我喜欢西瓜。",
+      "sentence_audio": "practice/primary_required/sentences/27-action-verbs-like.mp3"
+    },
+    {
+      "word": "have",
+      "phonetic": "/hæv/",
+      "translation": "有",
+      "word_audio": "practice/primary_required/words/27-action-verbs-have.mp3",
+      "sentence": "I have two pens and four pencils.",
+      "sentence_translation": "我有两支钢笔和四支铅笔。",
+      "sentence_audio": "practice/primary_required/sentences/27-action-verbs-have.mp3"
+    },
+    {
+      "word": "buy",
+      "phonetic": "/baɪ/",
+      "translation": "买",
+      "word_audio": "practice/primary_required/words/27-action-verbs-buy.mp3",
+      "sentence": "I want to buy a postcard.",
+      "sentence_translation": "我想买一张明信片。",
+      "sentence_audio": "practice/primary_required/sentences/27-action-verbs-buy.mp3"
+    },
+    {
+      "word": "take",
+      "phonetic": "/teɪk/",
+      "translation": "拍(照)；带",
+      "word_audio": "practice/primary_required/words/27-action-verbs-take.mp3",
+      "sentence": "(1) Don't forget to take some photos on Tian'anmen Square.",
+      "sentence_translation": "别忘了在天安门广场拍一些照片。",
+      "sentence_audio": "practice/primary_required/sentences/27-action-verbs-take.mp3"
+    },
+    {
+      "word": "live",
+      "phonetic": "/lɪv/",
+      "translation": "居住",
+      "word_audio": "practice/primary_required/words/27-action-verbs-live.mp3",
+      "sentence": "I live in London with my family.",
+      "sentence_translation": "我和我家人住在伦敦。",
+      "sentence_audio": "practice/primary_required/sentences/27-action-verbs-live.mp3"
+    },
+    {
+      "word": "teach",
+      "phonetic": "/ti:tʃ/",
+      "translation": "教",
+      "word_audio": "practice/primary_required/words/27-action-verbs-teach.mp3",
+      "sentence": "My father is going to teach me to swim.",
+      "sentence_translation": "我爸爸打算教我游泳。",
+      "sentence_audio": "practice/primary_required/sentences/27-action-verbs-teach.mp3"
+    },
+    {
+      "word": "go",
+      "phonetic": "/gəʊ/",
+      "translation": "去",
+      "word_audio": "practice/primary_required/words/27-action-verbs-go.mp3",
+      "sentence": "Let's go by bus. It's faster than walking.",
+      "sentence_translation": "我们乘公交车去吧。那比走路快。",
+      "sentence_audio": "practice/primary_required/sentences/27-action-verbs-go.mp3"
+    },
+    {
+      "word": "study",
+      "phonetic": "/'stʌdi/",
+      "translation": "学习",
+      "word_audio": "practice/primary_required/words/27-action-verbs-study.mp3",
+      "sentence": "He usually studies Chinese on the weekend.",
+      "sentence_translation": "他通常周末学汉语。",
+      "sentence_audio": "practice/primary_required/sentences/27-action-verbs-study.mp3"
+    },
+    {
+      "word": "learn",
+      "phonetic": "/l3:n/",
+      "translation": "学习",
+      "word_audio": "practice/primary_required/words/27-action-verbs-learn.mp3",
+      "sentence": "Lily wants to learn to cook.",
+      "sentence_translation": "莉莉想学做饭。",
+      "sentence_audio": "practice/primary_required/sentences/27-action-verbs-learn.mp3"
+    },
+    {
+      "word": "sing",
+      "phonetic": "/sɪŋ/",
+      "translation": "唱歌",
+      "word_audio": "practice/primary_required/words/27-action-verbs-sing.mp3",
+      "sentence": "The woman is a singer. She often sings on TV.",
+      "sentence_translation": "这位女士是一位歌手。她经常在电视上唱歌。",
+      "sentence_audio": "practice/primary_required/sentences/27-action-verbs-sing.mp3"
+    },
+    {
+      "word": "dance",
+      "phonetic": "/dɑ:ns/",
+      "translation": "跳舞",
+      "word_audio": "practice/primary_required/words/27-action-verbs-dance.mp3",
+      "sentence": "My sister can dance very well.",
+      "sentence_translation": "我姐姐跳舞跳得非常好。",
+      "sentence_audio": "practice/primary_required/sentences/27-action-verbs-dance.mp3"
+    },
+    {
+      "word": "row",
+      "phonetic": "/rəʊ/",
+      "translation": "划(船)",
+      "word_audio": "practice/primary_required/words/27-action-verbs-row.mp3",
+      "sentence": "They will row a boat on the West Lake.",
+      "sentence_translation": "他们将在西湖划船。",
+      "sentence_audio": "practice/primary_required/sentences/27-action-verbs-row.mp3"
+    },
+    {
+      "word": "meet",
+      "phonetic": "/mi:t/",
+      "translation": "遇见",
+      "word_audio": "practice/primary_required/words/27-action-verbs-meet.mp3",
+      "sentence": "Nice to meet you.",
+      "sentence_translation": "见到你很高兴。",
+      "sentence_audio": "practice/primary_required/sentences/27-action-verbs-meet.mp3"
+    },
+    {
+      "word": "welcome",
+      "phonetic": "/'welkəm/",
+      "translation": "欢迎",
+      "word_audio": "practice/primary_required/words/27-action-verbs-welcome.mp3",
+      "sentence": "Welcome to China!",
+      "sentence_translation": "欢迎到中国来！",
+      "sentence_audio": "practice/primary_required/sentences/27-action-verbs-welcome.mp3"
+    },
+    {
+      "word": "thank",
+      "phonetic": "/θæŋk/",
+      "translation": "谢谢",
+      "word_audio": "practice/primary_required/words/27-action-verbs-thank.mp3",
+      "sentence": "Thank you.",
+      "sentence_translation": "谢谢你。",
+      "sentence_audio": "practice/primary_required/sentences/27-action-verbs-thank.mp3"
+    },
+    {
+      "word": "work",
+      "phonetic": "/w3:k/",
+      "translation": "工作",
+      "word_audio": "practice/primary_required/words/27-action-verbs-work.mp3",
+      "sentence": "John's father works in a post office.",
+      "sentence_translation": "约翰的爸爸在邮局工作。",
+      "sentence_audio": "practice/primary_required/sentences/27-action-verbs-work.mp3"
+    },
+    {
+      "word": "drink",
+      "phonetic": "/drɪŋk/",
+      "translation": "喝",
+      "word_audio": "practice/primary_required/words/27-action-verbs-drink.mp3",
+      "sentence": "I'm thirsty. I'd like to drink some juice.",
+      "sentence_translation": "我渴了。我想喝些果汁。",
+      "sentence_audio": "practice/primary_required/sentences/27-action-verbs-drink.mp3"
+    },
+    {
+      "word": "taste",
+      "phonetic": "/teɪst/",
+      "translation": "尝",
+      "word_audio": "practice/primary_required/words/27-action-verbs-taste.mp3",
+      "sentence": "I like grapes. They taste good.",
+      "sentence_translation": "我喜欢葡萄。它们味道很好。",
+      "sentence_audio": "practice/primary_required/sentences/27-action-verbs-taste.mp3"
+    },
+    {
+      "word": "smell",
+      "phonetic": "/smel/",
+      "translation": "闻",
+      "word_audio": "practice/primary_required/words/27-action-verbs-smell.mp3",
+      "sentence": "Durian smells bad, but it tastes delicious.",
+      "sentence_translation": "榴莲闻起来臭，但吃起来香。",
+      "sentence_audio": "practice/primary_required/sentences/27-action-verbs-smell.mp3"
+    },
+    {
+      "word": "feed",
+      "phonetic": "/fi:d/",
+      "translation": "喂",
+      "word_audio": "practice/primary_required/words/27-action-verbs-feed.mp3",
+      "sentence": "Don't feed the animals.",
+      "sentence_translation": "禁止投喂动物。",
+      "sentence_audio": "practice/primary_required/sentences/27-action-verbs-feed.mp3"
+    },
+    {
+      "word": "milk",
+      "phonetic": "/mɪlk/",
+      "translation": "挤奶",
+      "word_audio": "practice/primary_required/words/27-action-verbs-milk.mp3",
+      "sentence": "Sometimes I help my grandpa milk the cows.",
+      "sentence_translation": "我有时帮助我的爷爷挤牛奶。",
+      "sentence_audio": "practice/primary_required/sentences/27-action-verbs-milk.mp3"
+    },
+    {
+      "word": "look",
+      "phonetic": "/lʊk/",
+      "translation": "看",
+      "word_audio": "practice/primary_required/words/27-action-verbs-look.mp3",
+      "sentence": "The boy is looking out of the window.",
+      "sentence_translation": "那个男孩正在向窗外看。",
+      "sentence_audio": "practice/primary_required/sentences/27-action-verbs-look.mp3"
+    },
+    {
+      "word": "guess",
+      "phonetic": "/ges/",
+      "translation": "猜",
+      "word_audio": "practice/primary_required/words/27-action-verbs-guess.mp3",
+      "sentence": "I guess Henry is right.",
+      "sentence_translation": "我猜亨利是正确的。",
+      "sentence_audio": "practice/primary_required/sentences/27-action-verbs-guess.mp3"
+    },
+    {
+      "word": "help",
+      "phonetic": "/help/",
+      "translation": "帮助",
+      "word_audio": "practice/primary_required/words/27-action-verbs-help.mp3",
+      "sentence": "Let me help you.",
+      "sentence_translation": "让我来帮助你。",
+      "sentence_audio": "practice/primary_required/sentences/27-action-verbs-help.mp3"
+    },
+    {
+      "word": "pass",
+      "phonetic": "/pɑ:s/",
+      "translation": "传递",
+      "word_audio": "practice/primary_required/words/27-action-verbs-pass.mp3",
+      "sentence": "Please pass me the book.",
+      "sentence_translation": "请把那本书递给我。",
+      "sentence_audio": "practice/primary_required/sentences/27-action-verbs-pass.mp3"
+    },
+    {
+      "word": "show",
+      "phonetic": "/ʃəʊ/",
+      "translation": "展示；给……看",
+      "word_audio": "practice/primary_required/words/27-action-verbs-show.mp3",
+      "sentence": "Show me your pen.",
+      "sentence_translation": "给我看看你的钢笔。",
+      "sentence_audio": "practice/primary_required/sentences/27-action-verbs-show.mp3"
+    },
+    {
+      "word": "use",
+      "phonetic": "/ju:z/",
+      "translation": "用",
+      "word_audio": "practice/primary_required/words/27-action-verbs-use.mp3",
+      "sentence": "Can we use your crayons?",
+      "sentence_translation": "我们能用你的蜡笔吗？",
+      "sentence_audio": "practice/primary_required/sentences/27-action-verbs-use.mp3"
+    },
+    {
+      "word": "clean",
+      "phonetic": "/kli:n/",
+      "translation": "打扫",
+      "word_audio": "practice/primary_required/words/27-action-verbs-clean.mp3",
+      "sentence": "I often clean my bedroom on Sundays.",
+      "sentence_translation": "我经常在周日打扫我的卧室。",
+      "sentence_audio": "practice/primary_required/sentences/27-action-verbs-clean.mp3"
+    },
+    {
+      "word": "open",
+      "phonetic": "/'əʊpən/",
+      "translation": "打开",
+      "word_audio": "practice/primary_required/words/27-action-verbs-open.mp3",
+      "sentence": "Open the door, please.",
+      "sentence_translation": "请打开门。",
+      "sentence_audio": "practice/primary_required/sentences/27-action-verbs-open.mp3"
+    },
+    {
+      "word": "close",
+      "phonetic": "/kləʊz/",
+      "translation": "关",
+      "word_audio": "practice/primary_required/words/27-action-verbs-close.mp3",
+      "sentence": "Close the window, please.",
+      "sentence_translation": "请关上窗户。",
+      "sentence_audio": "practice/primary_required/sentences/27-action-verbs-close.mp3"
+    },
+    {
+      "word": "put",
+      "phonetic": "/pʊt/",
+      "translation": "放",
+      "word_audio": "practice/primary_required/words/27-action-verbs-put.mp3",
+      "sentence": "Mr Smith puts his ticket on the piano.",
+      "sentence_translation": "史密斯先生把他的票放在钢琴上。",
+      "sentence_audio": "practice/primary_required/sentences/27-action-verbs-put.mp3"
+    },
+    {
+      "word": "read",
+      "phonetic": "/ri:d/",
+      "translation": "读；看",
+      "word_audio": "practice/primary_required/words/27-action-verbs-read.mp3",
+      "sentence": "Your grandpa is reading the newspaper.",
+      "sentence_translation": "你的爷爷正在看报纸。",
+      "sentence_audio": "practice/primary_required/sentences/27-action-verbs-read.mp3"
+    },
+    {
+      "word": "write",
+      "phonetic": "/raɪt/",
+      "translation": "写",
+      "word_audio": "practice/primary_required/words/27-action-verbs-write.mp3",
+      "sentence": "Remember to write to me.",
+      "sentence_translation": "记得给我写信。",
+      "sentence_audio": "practice/primary_required/sentences/27-action-verbs-write.mp3"
+    },
+    {
+      "word": "paint",
+      "phonetic": "/peɪnt/",
+      "translation": "画画",
+      "word_audio": "practice/primary_required/words/27-action-verbs-paint.mp3",
+      "sentence": "I can paint a picture after I finish my homework.",
+      "sentence_translation": "完成作业后我可以画一幅画。",
+      "sentence_audio": "practice/primary_required/sentences/27-action-verbs-paint.mp3"
+    },
+    {
+      "word": "tell",
+      "phonetic": "/tel/",
+      "translation": "告诉",
+      "word_audio": "practice/primary_required/words/27-action-verbs-tell.mp3",
+      "sentence": "I won't tell anyone about that.",
+      "sentence_translation": "我不会告诉任何人那件事。",
+      "sentence_audio": "practice/primary_required/sentences/27-action-verbs-tell.mp3"
+    },
+    {
+      "word": "kick",
+      "phonetic": "/kɪk/",
+      "translation": "踢",
+      "word_audio": "practice/primary_required/words/27-action-verbs-kick.mp3",
+      "sentence": "He kicked the door hard.",
+      "sentence_translation": "他用力踢门。",
+      "sentence_audio": "practice/primary_required/sentences/27-action-verbs-kick.mp3"
+    },
+    {
+      "word": "ride",
+      "phonetic": "/raɪd/",
+      "translation": "骑",
+      "word_audio": "practice/primary_required/words/27-action-verbs-ride.mp3",
+      "sentence": "I want to ride a horse in the nature park.",
+      "sentence_translation": "我想在自然公园骑马。",
+      "sentence_audio": "practice/primary_required/sentences/27-action-verbs-ride.mp3"
+    },
+    {
+      "word": "stop",
+      "phonetic": "/stɒp/",
+      "translation": "停",
+      "word_audio": "practice/primary_required/words/27-action-verbs-stop.mp3",
+      "sentence": "The car stops slowly.",
+      "sentence_translation": "那辆车慢慢地停了下来。",
+      "sentence_audio": "practice/primary_required/sentences/27-action-verbs-stop.mp3"
+    },
+    {
+      "word": "wait",
+      "phonetic": "/weɪt/",
+      "translation": "等",
+      "word_audio": "practice/primary_required/words/27-action-verbs-wait.mp3",
+      "sentence": "The students are waiting for the school bus.",
+      "sentence_translation": "同学们正在等校车。",
+      "sentence_audio": "practice/primary_required/sentences/27-action-verbs-wait.mp3"
+    },
+    {
+      "word": "find",
+      "phonetic": "/faɪnd/",
+      "translation": "找",
+      "word_audio": "practice/primary_required/words/27-action-verbs-find.mp3",
+      "sentence": "I can't find my ID card.",
+      "sentence_translation": "我找不到我的身份证。",
+      "sentence_audio": "practice/primary_required/sentences/27-action-verbs-find.mp3"
+    },
+    {
+      "word": "drive",
+      "phonetic": "/draɪv/",
+      "translation": "驾驶",
+      "word_audio": "practice/primary_required/words/27-action-verbs-drive.mp3",
+      "sentence": "My father drives his car to the train station.",
+      "sentence_translation": "我爸爸开着车去火车站。",
+      "sentence_audio": "practice/primary_required/sentences/27-action-verbs-drive.mp3"
+    },
+    {
+      "word": "send",
+      "phonetic": "/send/",
+      "translation": "送；寄",
+      "word_audio": "practice/primary_required/words/27-action-verbs-send.mp3",
+      "sentence": "They want to send the postcards to Miss White.",
+      "sentence_translation": "他们想把这些明信片寄给怀特女士。",
+      "sentence_audio": "practice/primary_required/sentences/27-action-verbs-send.mp3"
+    },
+    {
+      "word": "wash",
+      "phonetic": "/wɒʃ/",
+      "translation": "洗",
+      "word_audio": "practice/primary_required/words/27-action-verbs-wash.mp3",
+      "sentence": "Please wash your hands before meals.",
+      "sentence_translation": "饭前请洗手。",
+      "sentence_audio": "practice/primary_required/sentences/27-action-verbs-wash.mp3"
+    },
+    {
+      "word": "shine",
+      "phonetic": "/ʃaɪn/",
+      "translation": "照耀",
+      "word_audio": "practice/primary_required/words/27-action-verbs-shine.mp3",
+      "sentence": "The sun begins to shine again.",
+      "sentence_translation": "太阳又开始照耀了。",
+      "sentence_audio": "practice/primary_required/sentences/27-action-verbs-shine.mp3"
+    },
+    {
+      "word": "become",
+      "phonetic": "/bɪ'kʌm/",
+      "translation": "变成",
+      "word_audio": "practice/primary_required/words/27-action-verbs-become.mp3",
+      "sentence": "You are becoming a big beautiful bird!",
+      "sentence_translation": "你正在变成一只美丽的大鸟！",
+      "sentence_audio": "practice/primary_required/sentences/27-action-verbs-become.mp3"
+    },
+    {
+      "word": "feel",
+      "phonetic": "/fi:l/",
+      "translation": "感觉",
+      "word_audio": "practice/primary_required/words/27-action-verbs-feel.mp3",
+      "sentence": "She feels worried because her cat is ill.",
+      "sentence_translation": "她感到担心，因为她的猫生病了。",
+      "sentence_audio": "practice/primary_required/sentences/27-action-verbs-feel.mp3"
+    },
+    {
+      "word": "think",
+      "phonetic": "/θɪŋk/",
+      "translation": "想",
+      "word_audio": "practice/primary_required/words/27-action-verbs-think.mp3",
+      "sentence": "I think it's dangerous to play football on the street.",
+      "sentence_translation": "我认为在街上踢足球很危险。",
+      "sentence_audio": "practice/primary_required/sentences/27-action-verbs-think.mp3"
+    },
+    {
+      "word": "fall",
+      "phonetic": "/fɔ:l/",
+      "translation": "掉下，落下",
+      "word_audio": "practice/primary_required/words/27-action-verbs-fall.mp3",
+      "sentence": "In autumn, the leaves fall and fall and fall.",
+      "sentence_translation": "秋天，树叶落啊落。",
+      "sentence_audio": "practice/primary_required/sentences/27-action-verbs-fall.mp3"
+    },
+    {
+      "word": "leave",
+      "phonetic": "/li:v/",
+      "translation": "离开",
+      "word_audio": "practice/primary_required/words/27-action-verbs-leave.mp3",
+      "sentence": "It's time to leave our school.",
+      "sentence_translation": "该离开我们的学校了。",
+      "sentence_audio": "practice/primary_required/sentences/27-action-verbs-leave.mp3"
+    },
+    {
+      "word": "wear",
+      "phonetic": "/weə(r)/",
+      "translation": "穿",
+      "word_audio": "practice/primary_required/words/27-action-verbs-wear.mp3",
+      "sentence": "I want to wear the red dress to the party.",
+      "sentence_translation": "我想穿着这条红色连衣裙去派对。",
+      "sentence_audio": "practice/primary_required/sentences/27-action-verbs-wear.mp3"
+    }
+  ]
+}

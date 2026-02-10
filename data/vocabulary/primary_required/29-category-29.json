@@ -1,0 +1,176 @@
+{
+  "subCategory": "小学必背单词 疑问词(组) (Question Words/Phrases)",
+  "words": [
+    {
+      "word": "what",
+      "phonetic": "/wɒt/",
+      "translation": "什么",
+      "word_audio": "practice/primary_required/words/29-category-29-what.mp3",
+      "sentence": "What do you do on Sundays?",
+      "sentence_translation": "你每逢周日做什么？",
+      "sentence_audio": "practice/primary_required/sentences/29-category-29-what.mp3"
+    },
+    {
+      "word": "what colour",
+      "phonetic": "/wɒt 'kʌlə(r)/",
+      "translation": "什么颜色",
+      "word_audio": "practice/primary_required/words/29-category-29-what-colour.mp3",
+      "sentence": "What colour is your new schoolbag?",
+      "sentence_translation": "你的新书包是什么颜色的？",
+      "sentence_audio": "practice/primary_required/sentences/29-category-29-what-colour.mp3"
+    },
+    {
+      "word": "what time",
+      "phonetic": "/wɒt taɪm/",
+      "translation": "几点",
+      "word_audio": "practice/primary_required/words/29-category-29-what-time.mp3",
+      "sentence": "What time do you usually get up?",
+      "sentence_translation": "你通常几点起床？",
+      "sentence_audio": "practice/primary_required/sentences/29-category-29-what-time.mp3"
+    },
+    {
+      "word": "what day",
+      "phonetic": "/wɒt deɪ/",
+      "translation": "星期几",
+      "word_audio": "practice/primary_required/words/29-category-29-what-day.mp3",
+      "sentence": "What day is it today?",
+      "sentence_translation": "今天星期几？",
+      "sentence_audio": "practice/primary_required/sentences/29-category-29-what-day.mp3"
+    },
+    {
+      "word": "how",
+      "phonetic": "/haʊ/",
+      "translation": "怎样",
+      "word_audio": "practice/primary_required/words/29-category-29-how.mp3",
+      "sentence": "How do you feel?",
+      "sentence_translation": "你感觉怎么样？",
+      "sentence_audio": "practice/primary_required/sentences/29-category-29-how.mp3"
+    },
+    {
+      "word": "how old",
+      "phonetic": "/haʊ əʊld/",
+      "translation": "年龄多大；几岁",
+      "word_audio": "practice/primary_required/words/29-category-29-how-old.mp3",
+      "sentence": "How old is your grandpa?",
+      "sentence_translation": "你(外)祖父多大年龄了？",
+      "sentence_audio": "practice/primary_required/sentences/29-category-29-how-old.mp3"
+    },
+    {
+      "word": "how many",
+      "phonetic": "/haʊ 'meni/",
+      "translation": "多少(可数)",
+      "word_audio": "practice/primary_required/words/29-category-29-how-many.mp3",
+      "sentence": "How many crayons do you have?",
+      "sentence_translation": "你有多少支蜡笔？",
+      "sentence_audio": "practice/primary_required/sentences/29-category-29-how-many.mp3"
+    },
+    {
+      "word": "how much",
+      "phonetic": "/haʊ mʌtʃ/",
+      "translation": "多少；多少钱",
+      "word_audio": "practice/primary_required/words/29-category-29-how-much.mp3",
+      "sentence": "(1) How much beef do you want?",
+      "sentence_translation": "你想要多少牛肉？ Half a kilo. 半公斤。",
+      "sentence_audio": "practice/primary_required/sentences/29-category-29-how-much.mp3"
+    },
+    {
+      "word": "how tall",
+      "phonetic": "/haʊ tɔ:l/",
+      "translation": "多高",
+      "word_audio": "practice/primary_required/words/29-category-29-how-tall.mp3",
+      "sentence": "How tall is your uncle?",
+      "sentence_translation": "你的叔叔身高多少？",
+      "sentence_audio": "practice/primary_required/sentences/29-category-29-how-tall.mp3"
+    },
+    {
+      "word": "how heavy",
+      "phonetic": "/haʊ 'hevi/",
+      "translation": "多重",
+      "word_audio": "practice/primary_required/words/29-category-29-how-heavy.mp3",
+      "sentence": "How heavy is the baby?",
+      "sentence_translation": "这个婴儿体重多少？",
+      "sentence_audio": "practice/primary_required/sentences/29-category-29-how-heavy.mp3"
+    },
+    {
+      "word": "how long",
+      "phonetic": "/haʊ lɒŋ/",
+      "translation": "多长",
+      "word_audio": "practice/primary_required/words/29-category-29-how-long.mp3",
+      "sentence": "How long is the Yangtze River?",
+      "sentence_translation": "长江有多长？",
+      "sentence_audio": "practice/primary_required/sentences/29-category-29-how-long.mp3"
+    },
+    {
+      "word": "how big",
+      "phonetic": "/haʊ bɪg/",
+      "translation": "多大",
+      "word_audio": "practice/primary_required/words/29-category-29-how-big.mp3",
+      "sentence": "How big is Beijing?",
+      "sentence_translation": "北京多大？",
+      "sentence_audio": "practice/primary_required/sentences/29-category-29-how-big.mp3"
+    },
+    {
+      "word": "how often",
+      "phonetic": "/haʊ 'ɒfn/",
+      "translation": "多长时间一次",
+      "word_audio": "practice/primary_required/words/29-category-29-how-often.mp3",
+      "sentence": "How often do you brush your teeth?",
+      "sentence_translation": "你多长时间刷一次牙？",
+      "sentence_audio": "practice/primary_required/sentences/29-category-29-how-often.mp3"
+    },
+    {
+      "word": "who",
+      "phonetic": "/hu:/",
+      "translation": "谁",
+      "word_audio": "practice/primary_required/words/29-category-29-who.mp3",
+      "sentence": "Who is that young man?",
+      "sentence_translation": "那位年轻男士是谁？",
+      "sentence_audio": "practice/primary_required/sentences/29-category-29-who.mp3"
+    },
+    {
+      "word": "when",
+      "phonetic": "/wen/",
+      "translation": "什么时候",
+      "word_audio": "practice/primary_required/words/29-category-29-when.mp3",
+      "sentence": "When is the school trip this year?",
+      "sentence_translation": "今年的学校旅行是什么时候？",
+      "sentence_audio": "practice/primary_required/sentences/29-category-29-when.mp3"
+    },
+    {
+      "word": "whose",
+      "phonetic": "/hu:z/",
+      "translation": "谁的",
+      "word_audio": "practice/primary_required/words/29-category-29-whose.mp3",
+      "sentence": "Whose bike is that?",
+      "sentence_translation": "那是谁的自行车？",
+      "sentence_audio": "practice/primary_required/sentences/29-category-29-whose.mp3"
+    },
+    {
+      "word": "where",
+      "phonetic": "/weə(r)/",
+      "translation": "在哪里",
+      "word_audio": "practice/primary_required/words/29-category-29-where.mp3",
+      "sentence": "Where is your blue shirt?",
+      "sentence_translation": "你的蓝色衬衫在哪里？",
+      "sentence_audio": "practice/primary_required/sentences/29-category-29-where.mp3"
+    },
+    {
+      "word": "why",
+      "phonetic": "/waɪ/",
+      "translation": "为什么",
+      "word_audio": "practice/primary_required/words/29-category-29-why.mp3",
+      "sentence": "Why do you like winter best?",
+      "sentence_translation": "为什么你最喜欢冬天？",
+      "sentence_audio": "practice/primary_required/sentences/29-category-29-why.mp3"
+    },
+    {
+      "word": "which",
+      "phonetic": "/wɪtʃ/",
+      "translation": "哪一个",
+      "word_audio": "practice/primary_required/words/29-category-29-which.mp3",
+      "sentence": "Which dress is cheaper?",
+      "sentence_translation": "哪条连衣裙更便宜？",
+      "sentence_audio": "practice/primary_required/sentences/29-category-29-which.mp3"
+    }
+  ]
+}

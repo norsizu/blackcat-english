@@ -1,0 +1,2552 @@
+{
+  "items": [
+    {
+      "text": "What does Ted's mother do?",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit1_lesson2_b_line01.mp3",
+      "voice_override": "en-US-Journey-D",
+      "type": "dialogue",
+      "source_id": "grade6b_unit1_lesson2_lets_talk_b"
+    },
+    {
+      "text": "She's a nurse.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit1_lesson2_b_line02.mp3",
+      "voice_override": "en-US-Journey-F",
+      "type": "dialogue",
+      "source_id": "grade6b_unit1_lesson2_lets_talk_b"
+    },
+    {
+      "text": "What does Ted's father do?",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit1_lesson2_b_line03.mp3",
+      "voice_override": "en-US-Journey-D",
+      "type": "dialogue",
+      "source_id": "grade6b_unit1_lesson2_lets_talk_b"
+    },
+    {
+      "text": "He's a doctor.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit1_lesson2_b_line04.mp3",
+      "voice_override": "en-US-Journey-F",
+      "type": "dialogue",
+      "source_id": "grade6b_unit1_lesson2_lets_talk_b"
+    },
+    {
+      "text": "What does Bill's mother do?",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit1_lesson2_b_line05.mp3",
+      "voice_override": "en-US-Journey-D",
+      "type": "dialogue",
+      "source_id": "grade6b_unit1_lesson2_lets_talk_b"
+    },
+    {
+      "text": "She's a teacher.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit1_lesson2_b_line06.mp3",
+      "voice_override": "en-US-Journey-F",
+      "type": "dialogue",
+      "source_id": "grade6b_unit1_lesson2_lets_talk_b"
+    },
+    {
+      "text": "What does Bill's father do?",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit1_lesson2_b_line07.mp3",
+      "voice_override": "en-US-Journey-D",
+      "type": "dialogue",
+      "source_id": "grade6b_unit1_lesson2_lets_talk_b"
+    },
+    {
+      "text": "He's a pilot.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit1_lesson2_b_line08.mp3",
+      "voice_override": "en-US-Journey-F",
+      "type": "dialogue",
+      "source_id": "grade6b_unit1_lesson2_lets_talk_b"
+    },
+    {
+      "text": "What are Tina's hobbies?",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit1_lesson2_b_line09.mp3",
+      "voice_override": "en-US-Journey-D",
+      "type": "dialogue",
+      "source_id": "grade6b_unit1_lesson2_lets_talk_b"
+    },
+    {
+      "text": "She likes singing, dancing and drawing.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit1_lesson2_b_line10.mp3",
+      "voice_override": "en-US-Journey-F",
+      "type": "dialogue",
+      "source_id": "grade6b_unit1_lesson2_lets_talk_b"
+    },
+    {
+      "text": "What does your mother do?",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit1_lesson2_b_line11.mp3",
+      "voice_override": "en-US-Journey-D",
+      "type": "dialogue",
+      "source_id": "grade6b_unit1_lesson2_lets_talk_b"
+    },
+    {
+      "text": "She's a doctor.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit1_lesson2_b_line12.mp3",
+      "voice_override": "en-US-Journey-F",
+      "type": "dialogue",
+      "source_id": "grade6b_unit1_lesson2_lets_talk_b"
+    },
+    {
+      "text": "What does your father do?",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit1_lesson2_b_line13.mp3",
+      "voice_override": "en-US-Journey-D",
+      "type": "dialogue",
+      "source_id": "grade6b_unit1_lesson2_lets_talk_b"
+    },
+    {
+      "text": "He's an engineer.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit1_lesson2_b_line14.mp3",
+      "voice_override": "en-US-Journey-F",
+      "type": "dialogue",
+      "source_id": "grade6b_unit1_lesson2_lets_talk_b"
+    },
+    {
+      "text": "Ted, this is a nice photo. Is this your uncle's family?",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit1_lesson2_c_line01.mp3",
+      "voice_override": "en-US-Journey-D",
+      "type": "dialogue",
+      "source_id": "grade6b_unit1_lesson2_reading_c_family_photo"
+    },
+    {
+      "text": "Yes. That is my uncle Bob and aunt Lisa. My uncle is a famous artist.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit1_lesson2_c_line02.mp3",
+      "voice_override": "en-US-Journey-F",
+      "type": "dialogue",
+      "source_id": "grade6b_unit1_lesson2_reading_c_family_photo"
+    },
+    {
+      "text": "He is very funny. My aunt is a doctor in a hospital. She is very kind and friendly.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit1_lesson2_c_line03.mp3",
+      "voice_override": "en-US-Journey-F",
+      "type": "dialogue",
+      "source_id": "grade6b_unit1_lesson2_reading_c_family_photo"
+    },
+    {
+      "text": "Who is that girl? She is very pretty.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit1_lesson2_c_line04.mp3",
+      "voice_override": "en-US-Journey-D",
+      "type": "dialogue",
+      "source_id": "grade6b_unit1_lesson2_reading_c_family_photo"
+    },
+    {
+      "text": "That's Jenny, my cousin. She is ten years old.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit1_lesson2_c_line05.mp3",
+      "voice_override": "en-US-Journey-F",
+      "type": "dialogue",
+      "source_id": "grade6b_unit1_lesson2_reading_c_family_photo"
+    },
+    {
+      "text": "She's good at singing, dancing and drawing.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit1_lesson2_c_line06.mp3",
+      "voice_override": "en-US-Journey-F",
+      "type": "dialogue",
+      "source_id": "grade6b_unit1_lesson2_reading_c_family_photo"
+    },
+    {
+      "text": "Who are the people in this photo?",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit1_lesson2_c_line07.mp3",
+      "voice_override": "en-US-Journey-D",
+      "type": "dialogue",
+      "source_id": "grade6b_unit1_lesson2_reading_c_family_photo"
+    },
+    {
+      "text": "They are my grandparents. My grandpa is an artist, too.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit1_lesson2_c_line08.mp3",
+      "voice_override": "en-US-Journey-F",
+      "type": "dialogue",
+      "source_id": "grade6b_unit1_lesson2_reading_c_family_photo"
+    },
+    {
+      "text": "He draws pictures for children's books.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit1_lesson2_c_line09.mp3",
+      "voice_override": "en-US-Journey-F",
+      "type": "dialogue",
+      "source_id": "grade6b_unit1_lesson2_reading_c_family_photo"
+    },
+    {
+      "text": "My grandma is a writer. She writes books for children.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit1_lesson2_c_line10.mp3",
+      "voice_override": "en-US-Journey-F",
+      "type": "dialogue",
+      "source_id": "grade6b_unit1_lesson2_reading_c_family_photo"
+    },
+    {
+      "text": "I love my grandparents very much.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit1_lesson2_c_line11.mp3",
+      "voice_override": "en-US-Journey-F",
+      "type": "dialogue",
+      "source_id": "grade6b_unit1_lesson2_reading_c_family_photo"
+    },
+    {
+      "text": "Where did Bill go to school in Beijing?",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit1_lesson3_b_line01.mp3",
+      "voice_override": "en-US-Journey-D",
+      "type": "dialogue",
+      "source_id": "grade6b_unit1_lesson3_lets_talk_b_school"
+    },
+    {
+      "text": "He went to Star Primary School.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit1_lesson3_b_line02.mp3",
+      "voice_override": "en-US-Journey-F",
+      "type": "dialogue",
+      "source_id": "grade6b_unit1_lesson3_lets_talk_b_school"
+    },
+    {
+      "text": "How many pupils were there in his class in Beijing?",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit1_lesson3_b_line03.mp3",
+      "voice_override": "en-US-Journey-D",
+      "type": "dialogue",
+      "source_id": "grade6b_unit1_lesson3_lets_talk_b_school"
+    },
+    {
+      "text": "There were forty pupils in his class.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit1_lesson3_b_line04.mp3",
+      "voice_override": "en-US-Journey-F",
+      "type": "dialogue",
+      "source_id": "grade6b_unit1_lesson3_lets_talk_b_school"
+    },
+    {
+      "text": "Where does Jenny go to school in Canada?",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit1_lesson3_b_line05.mp3",
+      "voice_override": "en-US-Journey-D",
+      "type": "dialogue",
+      "source_id": "grade6b_unit1_lesson3_lets_talk_b_school"
+    },
+    {
+      "text": "She goes to Willow Primary School.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit1_lesson3_b_line06.mp3",
+      "voice_override": "en-US-Journey-F",
+      "type": "dialogue",
+      "source_id": "grade6b_unit1_lesson3_lets_talk_b_school"
+    },
+    {
+      "text": "How many pupils are there in her class?",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit1_lesson3_b_line07.mp3",
+      "voice_override": "en-US-Journey-D",
+      "type": "dialogue",
+      "source_id": "grade6b_unit1_lesson3_lets_talk_b_school"
+    },
+    {
+      "text": "There are only twenty pupils in her class.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit1_lesson3_b_line08.mp3",
+      "voice_override": "en-US-Journey-F",
+      "type": "dialogue",
+      "source_id": "grade6b_unit1_lesson3_lets_talk_b_school"
+    },
+    {
+      "text": "When were you born?",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit1_lesson3_b_line09.mp3",
+      "voice_override": "en-US-Journey-D",
+      "type": "dialogue",
+      "source_id": "grade6b_unit1_lesson3_lets_talk_b_school"
+    },
+    {
+      "text": "I was born on October 15, 2013.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit1_lesson3_b_line10.mp3",
+      "voice_override": "en-US-Journey-F",
+      "type": "dialogue",
+      "source_id": "grade6b_unit1_lesson3_lets_talk_b_school"
+    },
+    {
+      "text": "When was Larry born?",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit1_project_time_a_line01.mp3",
+      "voice_override": "en-US-Journey-D",
+      "type": "dialogue",
+      "source_id": "grade6b_unit1_project_time_a_larry"
+    },
+    {
+      "text": "He was born on August 12, 2004.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit1_project_time_a_line02.mp3",
+      "voice_override": "en-US-Journey-F",
+      "type": "dialogue",
+      "source_id": "grade6b_unit1_project_time_a_larry"
+    },
+    {
+      "text": "Where does he go to school?",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit1_project_time_a_line03.mp3",
+      "voice_override": "en-US-Journey-D",
+      "type": "dialogue",
+      "source_id": "grade6b_unit1_project_time_a_larry"
+    },
+    {
+      "text": "He goes to Park School.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit1_project_time_a_line04.mp3",
+      "voice_override": "en-US-Journey-F",
+      "type": "dialogue",
+      "source_id": "grade6b_unit1_project_time_a_larry"
+    },
+    {
+      "text": "Does he have a pet?",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit1_project_time_a_line05.mp3",
+      "voice_override": "en-US-Journey-D",
+      "type": "dialogue",
+      "source_id": "grade6b_unit1_project_time_a_larry"
+    },
+    {
+      "text": "Yes. He has a pet cat. Her name is Kitty.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit1_project_time_a_line06.mp3",
+      "voice_override": "en-US-Journey-F",
+      "type": "dialogue",
+      "source_id": "grade6b_unit1_project_time_a_larry"
+    },
+    {
+      "text": "What do his parents do?",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit1_project_time_a_line07.mp3",
+      "voice_override": "en-US-Journey-D",
+      "type": "dialogue",
+      "source_id": "grade6b_unit1_project_time_a_larry"
+    },
+    {
+      "text": "His father is a policeman, and his mother is a teacher.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit1_project_time_a_line08.mp3",
+      "voice_override": "en-US-Journey-F",
+      "type": "dialogue",
+      "source_id": "grade6b_unit1_project_time_a_larry"
+    },
+    {
+      "text": "What is his favourite season?",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit1_project_time_a_line09.mp3",
+      "voice_override": "en-US-Journey-D",
+      "type": "dialogue",
+      "source_id": "grade6b_unit1_project_time_a_larry"
+    },
+    {
+      "text": "His favourite season is summer.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit1_project_time_a_line10.mp3",
+      "voice_override": "en-US-Journey-F",
+      "type": "dialogue",
+      "source_id": "grade6b_unit1_project_time_a_larry"
+    },
+    {
+      "text": "What is his home like?",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit1_project_time_a_line11.mp3",
+      "voice_override": "en-US-Journey-D",
+      "type": "dialogue",
+      "source_id": "grade6b_unit1_project_time_a_larry"
+    },
+    {
+      "text": "There is a living room and two bedrooms in his home.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit1_project_time_a_line12.mp3",
+      "voice_override": "en-US-Journey-F",
+      "type": "dialogue",
+      "source_id": "grade6b_unit1_project_time_a_larry"
+    },
+    {
+      "text": "What did he do this spring?",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit1_project_time_a_line13.mp3",
+      "voice_override": "en-US-Journey-D",
+      "type": "dialogue",
+      "source_id": "grade6b_unit1_project_time_a_larry"
+    },
+    {
+      "text": "He won a prize for playing the violin.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit1_project_time_a_line14.mp3",
+      "voice_override": "en-US-Journey-F",
+      "type": "dialogue",
+      "source_id": "grade6b_unit1_project_time_a_larry"
+    },
+    {
+      "text": "What does he want to be when he grows up?",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit1_project_time_a_line15.mp3",
+      "voice_override": "en-US-Journey-D",
+      "type": "dialogue",
+      "source_id": "grade6b_unit1_project_time_a_larry"
+    },
+    {
+      "text": "He wants to be a doctor.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit1_project_time_a_line16.mp3",
+      "voice_override": "en-US-Journey-F",
+      "type": "dialogue",
+      "source_id": "grade6b_unit1_project_time_a_larry"
+    },
+    {
+      "text": "Why is spring your favourite season?",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit1_project_time_c_line01.mp3",
+      "voice_override": "en-US-Journey-D",
+      "type": "dialogue",
+      "source_id": "grade6b_unit1_project_time_c_share"
+    },
+    {
+      "text": "Because I can fly a kite in spring.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit1_project_time_c_line02.mp3",
+      "voice_override": "en-US-Journey-F",
+      "type": "dialogue",
+      "source_id": "grade6b_unit1_project_time_c_share"
+    },
+    {
+      "text": "When were you born?",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit1_project_time_c_line03.mp3",
+      "voice_override": "en-US-Journey-D",
+      "type": "dialogue",
+      "source_id": "grade6b_unit1_project_time_c_share"
+    },
+    {
+      "text": "I was born on May 1, 2013.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit1_project_time_c_line04.mp3",
+      "voice_override": "en-US-Journey-F",
+      "type": "dialogue",
+      "source_id": "grade6b_unit1_project_time_c_share"
+    },
+    {
+      "text": "Where do you go to school?",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit1_project_time_c_line05.mp3",
+      "voice_override": "en-US-Journey-D",
+      "type": "dialogue",
+      "source_id": "grade6b_unit1_project_time_c_share"
+    },
+    {
+      "text": "I go to Park School.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit1_project_time_c_line06.mp3",
+      "voice_override": "en-US-Journey-F",
+      "type": "dialogue",
+      "source_id": "grade6b_unit1_project_time_c_share"
+    },
+    {
+      "text": "What class are you in?",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit1_project_time_c_line07.mp3",
+      "voice_override": "en-US-Journey-D",
+      "type": "dialogue",
+      "source_id": "grade6b_unit1_project_time_c_share"
+    },
+    {
+      "text": "I am in Class Two, Grade Six.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit1_project_time_c_line08.mp3",
+      "voice_override": "en-US-Journey-F",
+      "type": "dialogue",
+      "source_id": "grade6b_unit1_project_time_c_share"
+    },
+    {
+      "text": "What does your mother do?",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit1_project_time_c_line09.mp3",
+      "voice_override": "en-US-Journey-D",
+      "type": "dialogue",
+      "source_id": "grade6b_unit1_project_time_c_share"
+    },
+    {
+      "text": "She is a nurse.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit1_project_time_c_line10.mp3",
+      "voice_override": "en-US-Journey-F",
+      "type": "dialogue",
+      "source_id": "grade6b_unit1_project_time_c_share"
+    },
+    {
+      "text": "What do you want to be when you grow up?",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit1_project_time_c_line11.mp3",
+      "voice_override": "en-US-Journey-D",
+      "type": "dialogue",
+      "source_id": "grade6b_unit1_project_time_c_share"
+    },
+    {
+      "text": "I want to be a doctor.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit1_project_time_c_line12.mp3",
+      "voice_override": "en-US-Journey-F",
+      "type": "dialogue",
+      "source_id": "grade6b_unit1_project_time_c_share"
+    },
+    {
+      "text": "How many people are there in your family?",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit1_project_time_c_line13.mp3",
+      "voice_override": "en-US-Journey-D",
+      "type": "dialogue",
+      "source_id": "grade6b_unit1_project_time_c_share"
+    },
+    {
+      "text": "There are four people in my family.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit1_project_time_c_line14.mp3",
+      "voice_override": "en-US-Journey-F",
+      "type": "dialogue",
+      "source_id": "grade6b_unit1_project_time_c_share"
+    },
+    {
+      "text": "Where are Bill and Ted?",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit2_lesson2_b_line01.mp3",
+      "voice_override": "en-US-Journey-D",
+      "type": "dialogue",
+      "source_id": "grade6b_unit2_lesson2_lets_talk_b_school_tour"
+    },
+    {
+      "text": "They're in Willow Primary School.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit2_lesson2_b_line02.mp3",
+      "voice_override": "en-US-Journey-F",
+      "type": "dialogue",
+      "source_id": "grade6b_unit2_lesson2_lets_talk_b_school_tour"
+    },
+    {
+      "text": "What are they doing?",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit2_lesson2_b_line03.mp3",
+      "voice_override": "en-US-Journey-D",
+      "type": "dialogue",
+      "source_id": "grade6b_unit2_lesson2_lets_talk_b_school_tour"
+    },
+    {
+      "text": "Ted is showing Bill around the school.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit2_lesson2_b_line04.mp3",
+      "voice_override": "en-US-Journey-F",
+      "type": "dialogue",
+      "source_id": "grade6b_unit2_lesson2_lets_talk_b_school_tour"
+    },
+    {
+      "text": "Where is the music room in their school?",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit2_lesson2_b_line05.mp3",
+      "voice_override": "en-US-Journey-D",
+      "type": "dialogue",
+      "source_id": "grade6b_unit2_lesson2_lets_talk_b_school_tour"
+    },
+    {
+      "text": "The music room is on the second floor.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit2_lesson2_b_line06.mp3",
+      "voice_override": "en-US-Journey-F",
+      "type": "dialogue",
+      "source_id": "grade6b_unit2_lesson2_lets_talk_b_school_tour"
+    },
+    {
+      "text": "Where is the library?",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit2_lesson2_b_line07.mp3",
+      "voice_override": "en-US-Journey-D",
+      "type": "dialogue",
+      "source_id": "grade6b_unit2_lesson2_lets_talk_b_school_tour"
+    },
+    {
+      "text": "The library is near the reading room.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit2_lesson2_b_line08.mp3",
+      "voice_override": "en-US-Journey-F",
+      "type": "dialogue",
+      "source_id": "grade6b_unit2_lesson2_lets_talk_b_school_tour"
+    },
+    {
+      "text": "What other rooms do they have in the school?",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit2_lesson2_b_line09.mp3",
+      "voice_override": "en-US-Journey-D",
+      "type": "dialogue",
+      "source_id": "grade6b_unit2_lesson2_lets_talk_b_school_tour"
+    },
+    {
+      "text": "They have an art room, a science lab and a computer room.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit2_lesson2_b_line10.mp3",
+      "voice_override": "en-US-Journey-F",
+      "type": "dialogue",
+      "source_id": "grade6b_unit2_lesson2_lets_talk_b_school_tour"
+    },
+    {
+      "text": "What does Miss Jackson look like?",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit2_lesson3_b_line01.mp3",
+      "voice_override": "en-US-Journey-D",
+      "type": "dialogue",
+      "source_id": "grade6b_unit2_lesson3_lets_talk_b_look_like"
+    },
+    {
+      "text": "She has curly black hair. She wears glasses.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit2_lesson3_b_line02.mp3",
+      "voice_override": "en-US-Journey-F",
+      "type": "dialogue",
+      "source_id": "grade6b_unit2_lesson3_lets_talk_b_look_like"
+    },
+    {
+      "text": "What does Tony look like?",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit2_lesson3_b_line03.mp3",
+      "voice_override": "en-US-Journey-D",
+      "type": "dialogue",
+      "source_id": "grade6b_unit2_lesson3_lets_talk_b_look_like"
+    },
+    {
+      "text": "He is short but handsome.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit2_lesson3_b_line04.mp3",
+      "voice_override": "en-US-Journey-F",
+      "type": "dialogue",
+      "source_id": "grade6b_unit2_lesson3_lets_talk_b_look_like"
+    },
+    {
+      "text": "What does Sherry look like?",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit2_lesson3_b_line05.mp3",
+      "voice_override": "en-US-Journey-D",
+      "type": "dialogue",
+      "source_id": "grade6b_unit2_lesson3_lets_talk_b_look_like"
+    },
+    {
+      "text": "She is very tall and active.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit2_lesson3_b_line06.mp3",
+      "voice_override": "en-US-Journey-F",
+      "type": "dialogue",
+      "source_id": "grade6b_unit2_lesson3_lets_talk_b_look_like"
+    },
+    {
+      "text": "Who is your favourite teacher?",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit2_lesson3_b_line07.mp3",
+      "voice_override": "en-US-Journey-D",
+      "type": "dialogue",
+      "source_id": "grade6b_unit2_lesson3_lets_talk_b_look_like"
+    },
+    {
+      "text": "My favourite teacher is Miss Jackson.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit2_lesson3_b_line08.mp3",
+      "voice_override": "en-US-Journey-F",
+      "type": "dialogue",
+      "source_id": "grade6b_unit2_lesson3_lets_talk_b_look_like"
+    },
+    {
+      "text": "What does your best friend look like?",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit2_lesson3_b_line09.mp3",
+      "voice_override": "en-US-Journey-D",
+      "type": "dialogue",
+      "source_id": "grade6b_unit2_lesson3_lets_talk_b_look_like"
+    },
+    {
+      "text": "He is friendly and helpful.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit2_lesson3_b_line10.mp3",
+      "voice_override": "en-US-Journey-F",
+      "type": "dialogue",
+      "source_id": "grade6b_unit2_lesson3_lets_talk_b_look_like"
+    },
+    {
+      "text": "Bill, how was your first day at Willow Primary School?",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit2_lesson3_c_line01.mp3",
+      "voice_override": "en-US-Journey-D",
+      "type": "dialogue",
+      "source_id": "grade6b_unit2_lesson3_reading_c_first_day"
+    },
+    {
+      "text": "It was great. Ted showed me around the school.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit2_lesson3_c_line02.mp3",
+      "voice_override": "en-US-Journey-F",
+      "type": "dialogue",
+      "source_id": "grade6b_unit2_lesson3_reading_c_first_day"
+    },
+    {
+      "text": "What is Tony like?",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit2_lesson3_c_line03.mp3",
+      "voice_override": "en-US-Journey-D",
+      "type": "dialogue",
+      "source_id": "grade6b_unit2_lesson3_reading_c_first_day"
+    },
+    {
+      "text": "Tony is short but handsome. He likes playing football and he is helpful.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit2_lesson3_c_line04.mp3",
+      "voice_override": "en-US-Journey-F",
+      "type": "dialogue",
+      "source_id": "grade6b_unit2_lesson3_reading_c_first_day"
+    },
+    {
+      "text": "What is Miss Jackson like?",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit2_lesson3_c_line05.mp3",
+      "voice_override": "en-US-Journey-D",
+      "type": "dialogue",
+      "source_id": "grade6b_unit2_lesson3_reading_c_first_day"
+    },
+    {
+      "text": "She is young and pretty. She has curly black hair and wears glasses.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit2_lesson3_c_line06.mp3",
+      "voice_override": "en-US-Journey-F",
+      "type": "dialogue",
+      "source_id": "grade6b_unit2_lesson3_reading_c_first_day"
+    },
+    {
+      "text": "What is Sherry like?",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit2_lesson3_c_line07.mp3",
+      "voice_override": "en-US-Journey-D",
+      "type": "dialogue",
+      "source_id": "grade6b_unit2_lesson3_reading_c_first_day"
+    },
+    {
+      "text": "She is very tall and active. She plays basketball very well.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit2_lesson3_c_line08.mp3",
+      "voice_override": "en-US-Journey-F",
+      "type": "dialogue",
+      "source_id": "grade6b_unit2_lesson3_reading_c_first_day"
+    },
+    {
+      "text": "Anything else about Sherry?",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit2_lesson3_c_line09.mp3",
+      "voice_override": "en-US-Journey-D",
+      "type": "dialogue",
+      "source_id": "grade6b_unit2_lesson3_reading_c_first_day"
+    },
+    {
+      "text": "She reads science books on the bus. I think she is very hardworking.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit2_lesson3_c_line10.mp3",
+      "voice_override": "en-US-Journey-F",
+      "type": "dialogue",
+      "source_id": "grade6b_unit2_lesson3_reading_c_first_day"
+    },
+    {
+      "text": "Where is Ted's desk?",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit2_project_time_a_line01.mp3",
+      "voice_override": "en-US-Journey-D",
+      "type": "dialogue",
+      "source_id": "grade6b_unit2_project_time_a_ted_bedroom"
+    },
+    {
+      "text": "It's under the window.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit2_project_time_a_line02.mp3",
+      "voice_override": "en-US-Journey-F",
+      "type": "dialogue",
+      "source_id": "grade6b_unit2_project_time_a_ted_bedroom"
+    },
+    {
+      "text": "Where is the bed?",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit2_project_time_a_line03.mp3",
+      "voice_override": "en-US-Journey-D",
+      "type": "dialogue",
+      "source_id": "grade6b_unit2_project_time_a_ted_bedroom"
+    },
+    {
+      "text": "It's on the right side of the room.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit2_project_time_a_line04.mp3",
+      "voice_override": "en-US-Journey-F",
+      "type": "dialogue",
+      "source_id": "grade6b_unit2_project_time_a_ted_bedroom"
+    },
+    {
+      "text": "Where is the bookshelf?",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit2_project_time_a_line05.mp3",
+      "voice_override": "en-US-Journey-D",
+      "type": "dialogue",
+      "source_id": "grade6b_unit2_project_time_a_ted_bedroom"
+    },
+    {
+      "text": "It's on the left side of the room.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit2_project_time_a_line06.mp3",
+      "voice_override": "en-US-Journey-F",
+      "type": "dialogue",
+      "source_id": "grade6b_unit2_project_time_a_ted_bedroom"
+    },
+    {
+      "text": "Where is the wardrobe?",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit2_project_time_a_line07.mp3",
+      "voice_override": "en-US-Journey-D",
+      "type": "dialogue",
+      "source_id": "grade6b_unit2_project_time_a_ted_bedroom"
+    },
+    {
+      "text": "It's near the door.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit2_project_time_a_line08.mp3",
+      "voice_override": "en-US-Journey-F",
+      "type": "dialogue",
+      "source_id": "grade6b_unit2_project_time_a_ted_bedroom"
+    },
+    {
+      "text": "Where is the chair?",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit2_project_time_a_line09.mp3",
+      "voice_override": "en-US-Journey-D",
+      "type": "dialogue",
+      "source_id": "grade6b_unit2_project_time_a_ted_bedroom"
+    },
+    {
+      "text": "It's in front of the desk.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit2_project_time_a_line10.mp3",
+      "voice_override": "en-US-Journey-F",
+      "type": "dialogue",
+      "source_id": "grade6b_unit2_project_time_a_ted_bedroom"
+    },
+    {
+      "text": "Where is the light?",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit2_project_time_a_line11.mp3",
+      "voice_override": "en-US-Journey-D",
+      "type": "dialogue",
+      "source_id": "grade6b_unit2_project_time_a_ted_bedroom"
+    },
+    {
+      "text": "It's on the desk.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit2_project_time_a_line12.mp3",
+      "voice_override": "en-US-Journey-F",
+      "type": "dialogue",
+      "source_id": "grade6b_unit2_project_time_a_ted_bedroom"
+    },
+    {
+      "text": "This is my living room.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit2_project_time_c_line01.mp3",
+      "voice_override": "en-US-Journey-D",
+      "type": "dialogue",
+      "source_id": "grade6b_unit2_project_time_c_share_room"
+    },
+    {
+      "text": "It's nice.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit2_project_time_c_line02.mp3",
+      "voice_override": "en-US-Journey-F",
+      "type": "dialogue",
+      "source_id": "grade6b_unit2_project_time_c_share_room"
+    },
+    {
+      "text": "What's under the window?",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit2_project_time_c_line03.mp3",
+      "voice_override": "en-US-Journey-D",
+      "type": "dialogue",
+      "source_id": "grade6b_unit2_project_time_c_share_room"
+    },
+    {
+      "text": "It's a sofa.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit2_project_time_c_line04.mp3",
+      "voice_override": "en-US-Journey-F",
+      "type": "dialogue",
+      "source_id": "grade6b_unit2_project_time_c_share_room"
+    },
+    {
+      "text": "Where is the TV?",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit2_project_time_c_line05.mp3",
+      "voice_override": "en-US-Journey-D",
+      "type": "dialogue",
+      "source_id": "grade6b_unit2_project_time_c_share_room"
+    },
+    {
+      "text": "It's on the wall.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit2_project_time_c_line06.mp3",
+      "voice_override": "en-US-Journey-F",
+      "type": "dialogue",
+      "source_id": "grade6b_unit2_project_time_c_share_room"
+    },
+    {
+      "text": "Where are the armchairs?",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit2_project_time_c_line07.mp3",
+      "voice_override": "en-US-Journey-D",
+      "type": "dialogue",
+      "source_id": "grade6b_unit2_project_time_c_share_room"
+    },
+    {
+      "text": "They are near the sofa.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit2_project_time_c_line08.mp3",
+      "voice_override": "en-US-Journey-F",
+      "type": "dialogue",
+      "source_id": "grade6b_unit2_project_time_c_share_room"
+    },
+    {
+      "text": "What is your room like?",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit2_project_time_c_line09.mp3",
+      "voice_override": "en-US-Journey-D",
+      "type": "dialogue",
+      "source_id": "grade6b_unit2_project_time_c_share_room"
+    },
+    {
+      "text": "My room is clean and bright.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit2_project_time_c_line10.mp3",
+      "voice_override": "en-US-Journey-F",
+      "type": "dialogue",
+      "source_id": "grade6b_unit2_project_time_c_share_room"
+    },
+    {
+      "text": "Can you show me around your room?",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit2_project_time_c_line11.mp3",
+      "voice_override": "en-US-Journey-D",
+      "type": "dialogue",
+      "source_id": "grade6b_unit2_project_time_c_share_room"
+    },
+    {
+      "text": "Sure. Welcome to my room.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit2_project_time_c_line12.mp3",
+      "voice_override": "en-US-Journey-F",
+      "type": "dialogue",
+      "source_id": "grade6b_unit2_project_time_c_share_room"
+    },
+    {
+      "text": "Bill, what do you do on weekends in China?",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit3_lesson1_c_line01.mp3",
+      "voice_override": "en-US-Journey-D",
+      "type": "dialogue",
+      "source_id": "grade6b_unit3_lesson1_reading_c_weekends"
+    },
+    {
+      "text": "On Saturday mornings, I always go to my maths club.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit3_lesson1_c_line02.mp3",
+      "voice_override": "en-US-Journey-F",
+      "type": "dialogue",
+      "source_id": "grade6b_unit3_lesson1_reading_c_weekends"
+    },
+    {
+      "text": "On Saturday afternoons, I often stay at home and do my homework.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit3_lesson1_c_line03.mp3",
+      "voice_override": "en-US-Journey-F",
+      "type": "dialogue",
+      "source_id": "grade6b_unit3_lesson1_reading_c_weekends"
+    },
+    {
+      "text": "Sometimes I go shopping or go to the cinema with my mum.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit3_lesson1_c_line04.mp3",
+      "voice_override": "en-US-Journey-F",
+      "type": "dialogue",
+      "source_id": "grade6b_unit3_lesson1_reading_c_weekends"
+    },
+    {
+      "text": "What about Sunday?",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit3_lesson1_c_line05.mp3",
+      "voice_override": "en-US-Journey-D",
+      "type": "dialogue",
+      "source_id": "grade6b_unit3_lesson1_reading_c_weekends"
+    },
+    {
+      "text": "On Sunday mornings, I always do my homework and then watch TV or play computer games.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit3_lesson1_c_line06.mp3",
+      "voice_override": "en-US-Journey-F",
+      "type": "dialogue",
+      "source_id": "grade6b_unit3_lesson1_reading_c_weekends"
+    },
+    {
+      "text": "Sometimes I help my mum do the dishes.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit3_lesson1_c_line07.mp3",
+      "voice_override": "en-US-Journey-F",
+      "type": "dialogue",
+      "source_id": "grade6b_unit3_lesson1_reading_c_weekends"
+    },
+    {
+      "text": "On Sunday afternoons, I always play sports.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit3_lesson1_c_line08.mp3",
+      "voice_override": "en-US-Journey-F",
+      "type": "dialogue",
+      "source_id": "grade6b_unit3_lesson1_reading_c_weekends"
+    },
+    {
+      "text": "I often play ping-pong or basketball. Sometimes I go swimming.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit3_lesson1_c_line09.mp3",
+      "voice_override": "en-US-Journey-F",
+      "type": "dialogue",
+      "source_id": "grade6b_unit3_lesson1_reading_c_weekends"
+    },
+    {
+      "text": "I never do homework on Sunday nights.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit3_lesson1_c_line10.mp3",
+      "voice_override": "en-US-Journey-F",
+      "type": "dialogue",
+      "source_id": "grade6b_unit3_lesson1_reading_c_weekends"
+    },
+    {
+      "text": "Wow, you're so busy on weekends!",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit3_lesson1_c_line11.mp3",
+      "voice_override": "en-US-Journey-D",
+      "type": "dialogue",
+      "source_id": "grade6b_unit3_lesson1_reading_c_weekends"
+    },
+    {
+      "text": "Yes, I never have enough time. What do you do on weekends?",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit3_lesson1_c_line12.mp3",
+      "voice_override": "en-US-Journey-F",
+      "type": "dialogue",
+      "source_id": "grade6b_unit3_lesson1_reading_c_weekends"
+    },
+    {
+      "text": "I don't have much homework, but I often do some volunteer work in my community.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit3_lesson1_c_line13.mp3",
+      "voice_override": "en-US-Journey-D",
+      "type": "dialogue",
+      "source_id": "grade6b_unit3_lesson1_reading_c_weekends"
+    },
+    {
+      "text": "That's great.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit3_lesson1_c_line14.mp3",
+      "voice_override": "en-US-Journey-F",
+      "type": "dialogue",
+      "source_id": "grade6b_unit3_lesson1_reading_c_weekends"
+    },
+    {
+      "text": "What does Ted want for breakfast?",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit3_lesson2_b_line01.mp3",
+      "voice_override": "en-US-Journey-D",
+      "type": "dialogue",
+      "source_id": "grade6b_unit3_lesson2_lets_talk_b_breakfast"
+    },
+    {
+      "text": "He wants bread, milk and bananas.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit3_lesson2_b_line02.mp3",
+      "voice_override": "en-US-Journey-F",
+      "type": "dialogue",
+      "source_id": "grade6b_unit3_lesson2_lets_talk_b_breakfast"
+    },
+    {
+      "text": "What does Bill want for breakfast?",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit3_lesson2_b_line03.mp3",
+      "voice_override": "en-US-Journey-D",
+      "type": "dialogue",
+      "source_id": "grade6b_unit3_lesson2_lets_talk_b_breakfast"
+    },
+    {
+      "text": "He wants eggs, meat and a cake.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit3_lesson2_b_line04.mp3",
+      "voice_override": "en-US-Journey-F",
+      "type": "dialogue",
+      "source_id": "grade6b_unit3_lesson2_lets_talk_b_breakfast"
+    },
+    {
+      "text": "What do you have for breakfast?",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit3_lesson2_b_line05.mp3",
+      "voice_override": "en-US-Journey-D",
+      "type": "dialogue",
+      "source_id": "grade6b_unit3_lesson2_lets_talk_b_breakfast"
+    },
+    {
+      "text": "I often have milk, eggs and bread.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit3_lesson2_b_line06.mp3",
+      "voice_override": "en-US-Journey-F",
+      "type": "dialogue",
+      "source_id": "grade6b_unit3_lesson2_lets_talk_b_breakfast"
+    },
+    {
+      "text": "Do you like eggs, meat and juice?",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit3_lesson2_b_line07.mp3",
+      "voice_override": "en-US-Journey-D",
+      "type": "dialogue",
+      "source_id": "grade6b_unit3_lesson2_lets_talk_b_breakfast"
+    },
+    {
+      "text": "Yes, I do. But I like fruit more.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit3_lesson2_b_line08.mp3",
+      "voice_override": "en-US-Journey-F",
+      "type": "dialogue",
+      "source_id": "grade6b_unit3_lesson2_lets_talk_b_breakfast"
+    },
+    {
+      "text": "What's your favourite food?",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit3_lesson2_b_line09.mp3",
+      "voice_override": "en-US-Journey-D",
+      "type": "dialogue",
+      "source_id": "grade6b_unit3_lesson2_lets_talk_b_breakfast"
+    },
+    {
+      "text": "My favourite food is sandwiches.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit3_lesson2_b_line10.mp3",
+      "voice_override": "en-US-Journey-F",
+      "type": "dialogue",
+      "source_id": "grade6b_unit3_lesson2_lets_talk_b_breakfast"
+    },
+    {
+      "text": "What's wrong with the girl?",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit3_lesson3_b_line01.mp3",
+      "voice_override": "en-US-Journey-D",
+      "type": "dialogue",
+      "source_id": "grade6b_unit3_lesson3_look_talk_b_advice"
+    },
+    {
+      "text": "She has a bad cold.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit3_lesson3_b_line02.mp3",
+      "voice_override": "en-US-Journey-F",
+      "type": "dialogue",
+      "source_id": "grade6b_unit3_lesson3_look_talk_b_advice"
+    },
+    {
+      "text": "Oh! That's too bad. She should drink a lot of water.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit3_lesson3_b_line03.mp3",
+      "voice_override": "en-US-Journey-D",
+      "type": "dialogue",
+      "source_id": "grade6b_unit3_lesson3_look_talk_b_advice"
+    },
+    {
+      "text": "Yes! She should also see a doctor.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit3_lesson3_b_line04.mp3",
+      "voice_override": "en-US-Journey-F",
+      "type": "dialogue",
+      "source_id": "grade6b_unit3_lesson3_look_talk_b_advice"
+    },
+    {
+      "text": "Should she eat too much candy?",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit3_lesson3_b_line05.mp3",
+      "voice_override": "en-US-Journey-D",
+      "type": "dialogue",
+      "source_id": "grade6b_unit3_lesson3_look_talk_b_advice"
+    },
+    {
+      "text": "No, she shouldn't eat too much candy.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit3_lesson3_b_line06.mp3",
+      "voice_override": "en-US-Journey-F",
+      "type": "dialogue",
+      "source_id": "grade6b_unit3_lesson3_look_talk_b_advice"
+    },
+    {
+      "text": "Should she eat more fruit and vegetables?",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit3_lesson3_b_line07.mp3",
+      "voice_override": "en-US-Journey-D",
+      "type": "dialogue",
+      "source_id": "grade6b_unit3_lesson3_look_talk_b_advice"
+    },
+    {
+      "text": "Yes, she should eat fruit and vegetables every day.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit3_lesson3_b_line08.mp3",
+      "voice_override": "en-US-Journey-F",
+      "type": "dialogue",
+      "source_id": "grade6b_unit3_lesson3_look_talk_b_advice"
+    },
+    {
+      "text": "Hello, kids. Today we're going to talk about healthy habits. What should we do to keep healthy?",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit3_lesson3_c_line01.mp3",
+      "voice_override": "en-US-Journey-D",
+      "type": "dialogue",
+      "source_id": "grade6b_unit3_lesson3_reading_c_healthy_habits"
+    },
+    {
+      "text": "We shouldn't eat hamburgers, sandwiches and ice-cream every day.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit3_lesson3_c_line02.mp3",
+      "voice_override": "en-US-Journey-F",
+      "type": "dialogue",
+      "source_id": "grade6b_unit3_lesson3_reading_c_healthy_habits"
+    },
+    {
+      "text": "We should eat more fruit and vegetables, and less meat and candy.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit3_lesson3_c_line03.mp3",
+      "voice_override": "en-US-Journey-F",
+      "type": "dialogue",
+      "source_id": "grade6b_unit3_lesson3_reading_c_healthy_habits"
+    },
+    {
+      "text": "We should keep clean: wash our hands before eating and brush our teeth twice a day.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit3_lesson3_c_line04.mp3",
+      "voice_override": "en-US-Journey-F",
+      "type": "dialogue",
+      "source_id": "grade6b_unit3_lesson3_reading_c_healthy_habits"
+    },
+    {
+      "text": "We should exercise often, at least one hour a day.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit3_lesson3_c_line05.mp3",
+      "voice_override": "en-US-Journey-F",
+      "type": "dialogue",
+      "source_id": "grade6b_unit3_lesson3_reading_c_healthy_habits"
+    },
+    {
+      "text": "We shouldn't watch too much TV or play computer games for too long.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit3_lesson3_c_line06.mp3",
+      "voice_override": "en-US-Journey-F",
+      "type": "dialogue",
+      "source_id": "grade6b_unit3_lesson3_reading_c_healthy_habits"
+    },
+    {
+      "text": "We should get enough sleep and be happy every day.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit3_lesson3_c_line07.mp3",
+      "voice_override": "en-US-Journey-F",
+      "type": "dialogue",
+      "source_id": "grade6b_unit3_lesson3_reading_c_healthy_habits"
+    },
+    {
+      "text": "Great ideas! We should always be healthy and happy.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit3_lesson3_c_line08.mp3",
+      "voice_override": "en-US-Journey-D",
+      "type": "dialogue",
+      "source_id": "grade6b_unit3_lesson3_reading_c_healthy_habits"
+    },
+    {
+      "text": "Here's my list for keeping healthy.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit3_project_time_a_line01.mp3",
+      "voice_override": "en-US-Journey-D",
+      "type": "dialogue",
+      "source_id": "grade6b_unit3_project_time_a_keep_healthy"
+    },
+    {
+      "text": "Drink a lot of water.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit3_project_time_a_line02.mp3",
+      "voice_override": "en-US-Journey-F",
+      "type": "dialogue",
+      "source_id": "grade6b_unit3_project_time_a_keep_healthy"
+    },
+    {
+      "text": "Do not eat too much junk food.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit3_project_time_a_line03.mp3",
+      "voice_override": "en-US-Journey-D",
+      "type": "dialogue",
+      "source_id": "grade6b_unit3_project_time_a_keep_healthy"
+    },
+    {
+      "text": "Eat fruit and vegetables often.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit3_project_time_a_line04.mp3",
+      "voice_override": "en-US-Journey-F",
+      "type": "dialogue",
+      "source_id": "grade6b_unit3_project_time_a_keep_healthy"
+    },
+    {
+      "text": "Get enough sleep.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit3_project_time_a_line05.mp3",
+      "voice_override": "en-US-Journey-D",
+      "type": "dialogue",
+      "source_id": "grade6b_unit3_project_time_a_keep_healthy"
+    },
+    {
+      "text": "Brush your teeth every day.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit3_project_time_a_line06.mp3",
+      "voice_override": "en-US-Journey-F",
+      "type": "dialogue",
+      "source_id": "grade6b_unit3_project_time_a_keep_healthy"
+    },
+    {
+      "text": "Exercise often.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit3_project_time_a_line07.mp3",
+      "voice_override": "en-US-Journey-D",
+      "type": "dialogue",
+      "source_id": "grade6b_unit3_project_time_a_keep_healthy"
+    },
+    {
+      "text": "We should exercise every day.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit3_project_time_a_line08.mp3",
+      "voice_override": "en-US-Journey-F",
+      "type": "dialogue",
+      "source_id": "grade6b_unit3_project_time_a_keep_healthy"
+    },
+    {
+      "text": "We should get enough sleep.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit3_project_time_a_line09.mp3",
+      "voice_override": "en-US-Journey-D",
+      "type": "dialogue",
+      "source_id": "grade6b_unit3_project_time_a_keep_healthy"
+    },
+    {
+      "text": "We should brush our teeth every day.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit3_project_time_a_line10.mp3",
+      "voice_override": "en-US-Journey-F",
+      "type": "dialogue",
+      "source_id": "grade6b_unit3_project_time_a_keep_healthy"
+    },
+    {
+      "text": "Yes, twice a day.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit3_project_time_a_line11.mp3",
+      "voice_override": "en-US-Journey-D",
+      "type": "dialogue",
+      "source_id": "grade6b_unit3_project_time_a_keep_healthy"
+    },
+    {
+      "text": "What does Ted usually do for fun on weekends?",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit4_lesson2_b_line01.mp3",
+      "voice_override": "en-US-Journey-D",
+      "type": "dialogue",
+      "source_id": "grade6b_unit4_lesson2_lets_talk_b_weekend_plans"
+    },
+    {
+      "text": "He often watches nature shows and reads books.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit4_lesson2_b_line02.mp3",
+      "voice_override": "en-US-Journey-F",
+      "type": "dialogue",
+      "source_id": "grade6b_unit4_lesson2_lets_talk_b_weekend_plans"
+    },
+    {
+      "text": "What are Bill and Ted going to do tomorrow?",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit4_lesson2_b_line03.mp3",
+      "voice_override": "en-US-Journey-D",
+      "type": "dialogue",
+      "source_id": "grade6b_unit4_lesson2_lets_talk_b_weekend_plans"
+    },
+    {
+      "text": "They are going to go swimming together.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit4_lesson2_b_line04.mp3",
+      "voice_override": "en-US-Journey-F",
+      "type": "dialogue",
+      "source_id": "grade6b_unit4_lesson2_lets_talk_b_weekend_plans"
+    },
+    {
+      "text": "What chores does Ted do on weekends?",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit4_lesson2_b_line05.mp3",
+      "voice_override": "en-US-Journey-D",
+      "type": "dialogue",
+      "source_id": "grade6b_unit4_lesson2_lets_talk_b_weekend_plans"
+    },
+    {
+      "text": "He often does the dishes and makes his bed.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit4_lesson2_b_line06.mp3",
+      "voice_override": "en-US-Journey-F",
+      "type": "dialogue",
+      "source_id": "grade6b_unit4_lesson2_lets_talk_b_weekend_plans"
+    },
+    {
+      "text": "What do you do for fun?",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit4_lesson2_b_line07.mp3",
+      "voice_override": "en-US-Journey-D",
+      "type": "dialogue",
+      "source_id": "grade6b_unit4_lesson2_lets_talk_b_weekend_plans"
+    },
+    {
+      "text": "I often read books.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit4_lesson2_b_line08.mp3",
+      "voice_override": "en-US-Journey-F",
+      "type": "dialogue",
+      "source_id": "grade6b_unit4_lesson2_lets_talk_b_weekend_plans"
+    },
+    {
+      "text": "What chores do you do at home?",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit4_lesson2_b_line09.mp3",
+      "voice_override": "en-US-Journey-D",
+      "type": "dialogue",
+      "source_id": "grade6b_unit4_lesson2_lets_talk_b_weekend_plans"
+    },
+    {
+      "text": "I clean my room and wash the dishes.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit4_lesson2_b_line10.mp3",
+      "voice_override": "en-US-Journey-F",
+      "type": "dialogue",
+      "source_id": "grade6b_unit4_lesson2_lets_talk_b_weekend_plans"
+    },
+    {
+      "text": "What are you going to do this weekend?",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit4_lesson2_b_line11.mp3",
+      "voice_override": "en-US-Journey-D",
+      "type": "dialogue",
+      "source_id": "grade6b_unit4_lesson2_lets_talk_b_weekend_plans"
+    },
+    {
+      "text": "I'm going to visit a park with my family.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit4_lesson2_b_line12.mp3",
+      "voice_override": "en-US-Journey-F",
+      "type": "dialogue",
+      "source_id": "grade6b_unit4_lesson2_lets_talk_b_weekend_plans"
+    },
+    {
+      "text": "How was Tony's weekend?",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit4_lesson3_b_line01.mp3",
+      "voice_override": "en-US-Journey-D",
+      "type": "dialogue",
+      "source_id": "grade6b_unit4_lesson3_lets_talk_b_how_was_weekend"
+    },
+    {
+      "text": "It was great. He went to a park and had a barbecue.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit4_lesson3_b_line02.mp3",
+      "voice_override": "en-US-Journey-F",
+      "type": "dialogue",
+      "source_id": "grade6b_unit4_lesson3_lets_talk_b_how_was_weekend"
+    },
+    {
+      "text": "How was Sherry's weekend?",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit4_lesson3_b_line03.mp3",
+      "voice_override": "en-US-Journey-D",
+      "type": "dialogue",
+      "source_id": "grade6b_unit4_lesson3_lets_talk_b_how_was_weekend"
+    },
+    {
+      "text": "It was special. She had a birthday party with her friends.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit4_lesson3_b_line04.mp3",
+      "voice_override": "en-US-Journey-F",
+      "type": "dialogue",
+      "source_id": "grade6b_unit4_lesson3_lets_talk_b_how_was_weekend"
+    },
+    {
+      "text": "How was Bill's weekend?",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit4_lesson3_b_line05.mp3",
+      "voice_override": "en-US-Journey-D",
+      "type": "dialogue",
+      "source_id": "grade6b_unit4_lesson3_lets_talk_b_how_was_weekend"
+    },
+    {
+      "text": "It was relaxing. He watched TV and read storybooks at home.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit4_lesson3_b_line06.mp3",
+      "voice_override": "en-US-Journey-F",
+      "type": "dialogue",
+      "source_id": "grade6b_unit4_lesson3_lets_talk_b_how_was_weekend"
+    },
+    {
+      "text": "How was your weekend?",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit4_lesson3_b_line07.mp3",
+      "voice_override": "en-US-Journey-D",
+      "type": "dialogue",
+      "source_id": "grade6b_unit4_lesson3_lets_talk_b_how_was_weekend"
+    },
+    {
+      "text": "It was great. I went to a park with my friends.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit4_lesson3_b_line08.mp3",
+      "voice_override": "en-US-Journey-F",
+      "type": "dialogue",
+      "source_id": "grade6b_unit4_lesson3_lets_talk_b_how_was_weekend"
+    },
+    {
+      "text": "Did you have a special weekend?",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit4_lesson3_b_line09.mp3",
+      "voice_override": "en-US-Journey-D",
+      "type": "dialogue",
+      "source_id": "grade6b_unit4_lesson3_lets_talk_b_how_was_weekend"
+    },
+    {
+      "text": "Yes, I did. We had fun together.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit4_lesson3_b_line10.mp3",
+      "voice_override": "en-US-Journey-F",
+      "type": "dialogue",
+      "source_id": "grade6b_unit4_lesson3_lets_talk_b_how_was_weekend"
+    },
+    {
+      "text": "What did you do on Saturday?",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit4_project_time_a_bills_quiz_line01.mp3",
+      "voice_override": "en-US-Journey-D",
+      "type": "dialogue",
+      "source_id": "grade6b_unit4_project_time_a_bills_quiz"
+    },
+    {
+      "text": "I went swimming on Saturday.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit4_project_time_a_bills_quiz_line02.mp3",
+      "voice_override": "en-US-Journey-F",
+      "type": "dialogue",
+      "source_id": "grade6b_unit4_project_time_a_bills_quiz"
+    },
+    {
+      "text": "How was your weekend?",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit4_project_time_a_bills_quiz_line03.mp3",
+      "voice_override": "en-US-Journey-D",
+      "type": "dialogue",
+      "source_id": "grade6b_unit4_project_time_a_bills_quiz"
+    },
+    {
+      "text": "My weekend was great.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit4_project_time_a_bills_quiz_line04.mp3",
+      "voice_override": "en-US-Journey-F",
+      "type": "dialogue",
+      "source_id": "grade6b_unit4_project_time_a_bills_quiz"
+    },
+    {
+      "text": "Did you study on Sunday?",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit4_project_time_a_bills_quiz_line05.mp3",
+      "voice_override": "en-US-Journey-D",
+      "type": "dialogue",
+      "source_id": "grade6b_unit4_project_time_a_bills_quiz"
+    },
+    {
+      "text": "Yes, I studied on Sunday.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit4_project_time_a_bills_quiz_line06.mp3",
+      "voice_override": "en-US-Journey-F",
+      "type": "dialogue",
+      "source_id": "grade6b_unit4_project_time_a_bills_quiz"
+    },
+    {
+      "text": "What did you watch on Sunday evening?",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit4_project_time_a_bills_quiz_line07.mp3",
+      "voice_override": "en-US-Journey-D",
+      "type": "dialogue",
+      "source_id": "grade6b_unit4_project_time_a_bills_quiz"
+    },
+    {
+      "text": "I watched a nature show on Sunday evening.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit4_project_time_a_bills_quiz_line08.mp3",
+      "voice_override": "en-US-Journey-F",
+      "type": "dialogue",
+      "source_id": "grade6b_unit4_project_time_a_bills_quiz"
+    },
+    {
+      "text": "What chores did you do?",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit4_project_time_a_bills_quiz_line09.mp3",
+      "voice_override": "en-US-Journey-D",
+      "type": "dialogue",
+      "source_id": "grade6b_unit4_project_time_a_bills_quiz"
+    },
+    {
+      "text": "I did the dishes.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit4_project_time_a_bills_quiz_line10.mp3",
+      "voice_override": "en-US-Journey-F",
+      "type": "dialogue",
+      "source_id": "grade6b_unit4_project_time_a_bills_quiz"
+    },
+    {
+      "text": "You get a star.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit4_project_time_a_bills_quiz_line11.mp3",
+      "voice_override": "en-US-Journey-D",
+      "type": "dialogue",
+      "source_id": "grade6b_unit4_project_time_a_bills_quiz"
+    },
+    {
+      "text": "What kind of TV shows do you like?",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit4_project_time_a_teds_quiz_line01.mp3",
+      "voice_override": "en-US-Journey-D",
+      "type": "dialogue",
+      "source_id": "grade6b_unit4_project_time_a_teds_quiz"
+    },
+    {
+      "text": "My favourite TV shows are nature shows.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit4_project_time_a_teds_quiz_line02.mp3",
+      "voice_override": "en-US-Journey-F",
+      "type": "dialogue",
+      "source_id": "grade6b_unit4_project_time_a_teds_quiz"
+    },
+    {
+      "text": "What sport do you like best?",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit4_project_time_a_teds_quiz_line03.mp3",
+      "voice_override": "en-US-Journey-D",
+      "type": "dialogue",
+      "source_id": "grade6b_unit4_project_time_a_teds_quiz"
+    },
+    {
+      "text": "I like skiing best.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit4_project_time_a_teds_quiz_line04.mp3",
+      "voice_override": "en-US-Journey-F",
+      "type": "dialogue",
+      "source_id": "grade6b_unit4_project_time_a_teds_quiz"
+    },
+    {
+      "text": "What do you often make in your free time?",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit4_project_time_a_teds_quiz_line05.mp3",
+      "voice_override": "en-US-Journey-D",
+      "type": "dialogue",
+      "source_id": "grade6b_unit4_project_time_a_teds_quiz"
+    },
+    {
+      "text": "I often make models.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit4_project_time_a_teds_quiz_line06.mp3",
+      "voice_override": "en-US-Journey-F",
+      "type": "dialogue",
+      "source_id": "grade6b_unit4_project_time_a_teds_quiz"
+    },
+    {
+      "text": "What are you good at?",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit4_project_time_a_teds_quiz_line07.mp3",
+      "voice_override": "en-US-Journey-D",
+      "type": "dialogue",
+      "source_id": "grade6b_unit4_project_time_a_teds_quiz"
+    },
+    {
+      "text": "I am good at hockey.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit4_project_time_a_teds_quiz_line08.mp3",
+      "voice_override": "en-US-Journey-F",
+      "type": "dialogue",
+      "source_id": "grade6b_unit4_project_time_a_teds_quiz"
+    },
+    {
+      "text": "How often do you go to the chess club?",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit4_project_time_a_teds_quiz_line09.mp3",
+      "voice_override": "en-US-Journey-D",
+      "type": "dialogue",
+      "source_id": "grade6b_unit4_project_time_a_teds_quiz"
+    },
+    {
+      "text": "I go to a chess club three times a week.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit4_project_time_a_teds_quiz_line10.mp3",
+      "voice_override": "en-US-Journey-F",
+      "type": "dialogue",
+      "source_id": "grade6b_unit4_project_time_a_teds_quiz"
+    },
+    {
+      "text": "Great answer. You get a star.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit4_project_time_a_teds_quiz_line11.mp3",
+      "voice_override": "en-US-Journey-D",
+      "type": "dialogue",
+      "source_id": "grade6b_unit4_project_time_a_teds_quiz"
+    },
+    {
+      "text": "Pick a card and ask me a question.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit4_project_time_c_line01.mp3",
+      "voice_override": "en-US-Journey-D",
+      "type": "dialogue",
+      "source_id": "grade6b_unit4_project_time_c_share"
+    },
+    {
+      "text": "What did you do on Sunday?",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit4_project_time_c_line02.mp3",
+      "voice_override": "en-US-Journey-F",
+      "type": "dialogue",
+      "source_id": "grade6b_unit4_project_time_c_share"
+    },
+    {
+      "text": "I went shopping on Sunday.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit4_project_time_c_line03.mp3",
+      "voice_override": "en-US-Journey-D",
+      "type": "dialogue",
+      "source_id": "grade6b_unit4_project_time_c_share"
+    },
+    {
+      "text": "You get a star.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit4_project_time_c_line04.mp3",
+      "voice_override": "en-US-Journey-F",
+      "type": "dialogue",
+      "source_id": "grade6b_unit4_project_time_c_share"
+    },
+    {
+      "text": "Now let's talk about your card.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit4_project_time_c_line05.mp3",
+      "voice_override": "en-US-Journey-D",
+      "type": "dialogue",
+      "source_id": "grade6b_unit4_project_time_c_share"
+    },
+    {
+      "text": "What did you buy?",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit4_project_time_c_line06.mp3",
+      "voice_override": "en-US-Journey-F",
+      "type": "dialogue",
+      "source_id": "grade6b_unit4_project_time_c_share"
+    },
+    {
+      "text": "I bought a special gift for my mum.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit4_project_time_c_line07.mp3",
+      "voice_override": "en-US-Journey-D",
+      "type": "dialogue",
+      "source_id": "grade6b_unit4_project_time_c_share"
+    },
+    {
+      "text": "Great. You get another star.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit4_project_time_c_line08.mp3",
+      "voice_override": "en-US-Journey-F",
+      "type": "dialogue",
+      "source_id": "grade6b_unit4_project_time_c_share"
+    },
+    {
+      "text": "What's Ted's favourite season?",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit5_lesson1_b_line01.mp3",
+      "voice_override": "en-US-Journey-D",
+      "type": "dialogue",
+      "source_id": "grade6b_unit5_lesson1_lets_talk_b_favourite_seasons"
+    },
+    {
+      "text": "Summer.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit5_lesson1_b_line02.mp3",
+      "voice_override": "en-US-Journey-F",
+      "type": "dialogue",
+      "source_id": "grade6b_unit5_lesson1_lets_talk_b_favourite_seasons"
+    },
+    {
+      "text": "What's the weather like in summer in Toronto?",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit5_lesson1_b_line03.mp3",
+      "voice_override": "en-US-Journey-D",
+      "type": "dialogue",
+      "source_id": "grade6b_unit5_lesson1_lets_talk_b_favourite_seasons"
+    },
+    {
+      "text": "It's hot and rainy.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit5_lesson1_b_line04.mp3",
+      "voice_override": "en-US-Journey-F",
+      "type": "dialogue",
+      "source_id": "grade6b_unit5_lesson1_lets_talk_b_favourite_seasons"
+    },
+    {
+      "text": "What does Ted do in summer in Toronto?",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit5_lesson1_b_line05.mp3",
+      "voice_override": "en-US-Journey-D",
+      "type": "dialogue",
+      "source_id": "grade6b_unit5_lesson1_lets_talk_b_favourite_seasons"
+    },
+    {
+      "text": "He goes swimming and plays baseball.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit5_lesson1_b_line06.mp3",
+      "voice_override": "en-US-Journey-F",
+      "type": "dialogue",
+      "source_id": "grade6b_unit5_lesson1_lets_talk_b_favourite_seasons"
+    },
+    {
+      "text": "What's Tina's favourite season?",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit5_lesson1_b_line07.mp3",
+      "voice_override": "en-US-Journey-D",
+      "type": "dialogue",
+      "source_id": "grade6b_unit5_lesson1_lets_talk_b_favourite_seasons"
+    },
+    {
+      "text": "Her favourite season is spring.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit5_lesson1_b_line08.mp3",
+      "voice_override": "en-US-Journey-F",
+      "type": "dialogue",
+      "source_id": "grade6b_unit5_lesson1_lets_talk_b_favourite_seasons"
+    },
+    {
+      "text": "What does she do in spring?",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit5_lesson1_b_line09.mp3",
+      "voice_override": "en-US-Journey-D",
+      "type": "dialogue",
+      "source_id": "grade6b_unit5_lesson1_lets_talk_b_favourite_seasons"
+    },
+    {
+      "text": "She often goes boating with her friends.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit5_lesson1_b_line10.mp3",
+      "voice_override": "en-US-Journey-F",
+      "type": "dialogue",
+      "source_id": "grade6b_unit5_lesson1_lets_talk_b_favourite_seasons"
+    },
+    {
+      "text": "What's Tony's favourite season?",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit5_lesson1_b_line11.mp3",
+      "voice_override": "en-US-Journey-D",
+      "type": "dialogue",
+      "source_id": "grade6b_unit5_lesson1_lets_talk_b_favourite_seasons"
+    },
+    {
+      "text": "His favourite season is autumn.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit5_lesson1_b_line12.mp3",
+      "voice_override": "en-US-Journey-F",
+      "type": "dialogue",
+      "source_id": "grade6b_unit5_lesson1_lets_talk_b_favourite_seasons"
+    },
+    {
+      "text": "What's Sherry's favourite season?",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit5_lesson1_b_line13.mp3",
+      "voice_override": "en-US-Journey-D",
+      "type": "dialogue",
+      "source_id": "grade6b_unit5_lesson1_lets_talk_b_favourite_seasons"
+    },
+    {
+      "text": "Her favourite season is winter. She often goes skating.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit5_lesson1_b_line14.mp3",
+      "voice_override": "en-US-Journey-F",
+      "type": "dialogue",
+      "source_id": "grade6b_unit5_lesson1_lets_talk_b_favourite_seasons"
+    },
+    {
+      "text": "What's your favourite holiday?",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit5_lesson2_b_line01.mp3",
+      "voice_override": "en-US-Journey-D",
+      "type": "dialogue",
+      "source_id": "grade6b_unit5_lesson2_think_talk_b_festivals"
+    },
+    {
+      "text": "Children's Day is my favourite holiday.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit5_lesson2_b_line02.mp3",
+      "voice_override": "en-US-Journey-F",
+      "type": "dialogue",
+      "source_id": "grade6b_unit5_lesson2_think_talk_b_festivals"
+    },
+    {
+      "text": "When is it?",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit5_lesson2_b_line03.mp3",
+      "voice_override": "en-US-Journey-D",
+      "type": "dialogue",
+      "source_id": "grade6b_unit5_lesson2_think_talk_b_festivals"
+    },
+    {
+      "text": "It's on June 1.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit5_lesson2_b_line04.mp3",
+      "voice_override": "en-US-Journey-F",
+      "type": "dialogue",
+      "source_id": "grade6b_unit5_lesson2_think_talk_b_festivals"
+    },
+    {
+      "text": "How do people celebrate it?",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit5_lesson2_b_line05.mp3",
+      "voice_override": "en-US-Journey-D",
+      "type": "dialogue",
+      "source_id": "grade6b_unit5_lesson2_think_talk_b_festivals"
+    },
+    {
+      "text": "We often have a party at school or play in the park.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit5_lesson2_b_line06.mp3",
+      "voice_override": "en-US-Journey-F",
+      "type": "dialogue",
+      "source_id": "grade6b_unit5_lesson2_think_talk_b_festivals"
+    },
+    {
+      "text": "What do you say on that day?",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit5_lesson2_b_line07.mp3",
+      "voice_override": "en-US-Journey-D",
+      "type": "dialogue",
+      "source_id": "grade6b_unit5_lesson2_think_talk_b_festivals"
+    },
+    {
+      "text": "I say \"Happy Children's Day\" to my friends.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit5_lesson2_b_line08.mp3",
+      "voice_override": "en-US-Journey-F",
+      "type": "dialogue",
+      "source_id": "grade6b_unit5_lesson2_think_talk_b_festivals"
+    },
+    {
+      "text": "What do people do at Chinese New Year?",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit5_lesson2_b_line09.mp3",
+      "voice_override": "en-US-Journey-D",
+      "type": "dialogue",
+      "source_id": "grade6b_unit5_lesson2_think_talk_b_festivals"
+    },
+    {
+      "text": "They visit families and say \"Happy New Year\".",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit5_lesson2_b_line10.mp3",
+      "voice_override": "en-US-Journey-F",
+      "type": "dialogue",
+      "source_id": "grade6b_unit5_lesson2_think_talk_b_festivals"
+    },
+    {
+      "text": "How do people celebrate Christmas?",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit5_lesson2_b_line11.mp3",
+      "voice_override": "en-US-Journey-D",
+      "type": "dialogue",
+      "source_id": "grade6b_unit5_lesson2_think_talk_b_festivals"
+    },
+    {
+      "text": "They put up a Christmas tree and give presents.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit5_lesson2_b_line12.mp3",
+      "voice_override": "en-US-Journey-F",
+      "type": "dialogue",
+      "source_id": "grade6b_unit5_lesson2_think_talk_b_festivals"
+    },
+    {
+      "text": "What do children do on Halloween?",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit5_lesson2_b_line13.mp3",
+      "voice_override": "en-US-Journey-D",
+      "type": "dialogue",
+      "source_id": "grade6b_unit5_lesson2_think_talk_b_festivals"
+    },
+    {
+      "text": "They wear costumes and ask for candy.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit5_lesson2_b_line14.mp3",
+      "voice_override": "en-US-Journey-F",
+      "type": "dialogue",
+      "source_id": "grade6b_unit5_lesson2_think_talk_b_festivals"
+    },
+    {
+      "text": "What animals did the children see at Animal World?",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit5_lesson3_b_line01.mp3",
+      "voice_override": "en-US-Journey-D",
+      "type": "dialogue",
+      "source_id": "grade6b_unit5_lesson3_lets_talk_b_animal_world"
+    },
+    {
+      "text": "They saw many mammals, reptiles, fish, insects and birds.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit5_lesson3_b_line02.mp3",
+      "voice_override": "en-US-Journey-F",
+      "type": "dialogue",
+      "source_id": "grade6b_unit5_lesson3_lets_talk_b_animal_world"
+    },
+    {
+      "text": "What mammals did they see?",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit5_lesson3_b_line03.mp3",
+      "voice_override": "en-US-Journey-D",
+      "type": "dialogue",
+      "source_id": "grade6b_unit5_lesson3_lets_talk_b_animal_world"
+    },
+    {
+      "text": "They saw elephants, bears, monkeys and tigers.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit5_lesson3_b_line04.mp3",
+      "voice_override": "en-US-Journey-F",
+      "type": "dialogue",
+      "source_id": "grade6b_unit5_lesson3_lets_talk_b_animal_world"
+    },
+    {
+      "text": "What reptiles did they see?",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit5_lesson3_b_line05.mp3",
+      "voice_override": "en-US-Journey-D",
+      "type": "dialogue",
+      "source_id": "grade6b_unit5_lesson3_lets_talk_b_animal_world"
+    },
+    {
+      "text": "They saw snakes and crocodiles.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit5_lesson3_b_line06.mp3",
+      "voice_override": "en-US-Journey-F",
+      "type": "dialogue",
+      "source_id": "grade6b_unit5_lesson3_lets_talk_b_animal_world"
+    },
+    {
+      "text": "What insects did they see?",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit5_lesson3_b_line07.mp3",
+      "voice_override": "en-US-Journey-D",
+      "type": "dialogue",
+      "source_id": "grade6b_unit5_lesson3_lets_talk_b_animal_world"
+    },
+    {
+      "text": "They saw butterflies and bees.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit5_lesson3_b_line08.mp3",
+      "voice_override": "en-US-Journey-F",
+      "type": "dialogue",
+      "source_id": "grade6b_unit5_lesson3_lets_talk_b_animal_world"
+    },
+    {
+      "text": "What animal do you like best? Why?",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit5_lesson3_b_line09.mp3",
+      "voice_override": "en-US-Journey-D",
+      "type": "dialogue",
+      "source_id": "grade6b_unit5_lesson3_lets_talk_b_animal_world"
+    },
+    {
+      "text": "I like penguins best because they are cute.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit5_lesson3_b_line10.mp3",
+      "voice_override": "en-US-Journey-F",
+      "type": "dialogue",
+      "source_id": "grade6b_unit5_lesson3_lets_talk_b_animal_world"
+    },
+    {
+      "text": "It is very big. It is a mammal. It has a long nose and two big ears. What animal is it?",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit5_project_time_a_line01.mp3",
+      "voice_override": "en-US-Journey-D",
+      "type": "dialogue",
+      "source_id": "grade6b_unit5_project_time_a_animal_bingo"
+    },
+    {
+      "text": "It's an elephant.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit5_project_time_a_line02.mp3",
+      "voice_override": "en-US-Journey-F",
+      "type": "dialogue",
+      "source_id": "grade6b_unit5_project_time_a_animal_bingo"
+    },
+    {
+      "text": "It is small. It is an insect. It is black and yellow. It likes flowers and can make honey. What animal is it?",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit5_project_time_a_line03.mp3",
+      "voice_override": "en-US-Journey-D",
+      "type": "dialogue",
+      "source_id": "grade6b_unit5_project_time_a_animal_bingo"
+    },
+    {
+      "text": "It's a bee.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit5_project_time_a_line04.mp3",
+      "voice_override": "en-US-Journey-F",
+      "type": "dialogue",
+      "source_id": "grade6b_unit5_project_time_a_animal_bingo"
+    },
+    {
+      "text": "It is a bird, but it can't fly. It is black and white. It lives on the ice. What animal is it?",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit5_project_time_a_line05.mp3",
+      "voice_override": "en-US-Journey-D",
+      "type": "dialogue",
+      "source_id": "grade6b_unit5_project_time_a_animal_bingo"
+    },
+    {
+      "text": "It's a penguin.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit5_project_time_a_line06.mp3",
+      "voice_override": "en-US-Journey-F",
+      "type": "dialogue",
+      "source_id": "grade6b_unit5_project_time_a_animal_bingo"
+    },
+    {
+      "text": "It is a mammal. It has four legs. It can help keep your home safe. What animal is it?",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit5_project_time_a_line07.mp3",
+      "voice_override": "en-US-Journey-D",
+      "type": "dialogue",
+      "source_id": "grade6b_unit5_project_time_a_animal_bingo"
+    },
+    {
+      "text": "It's a dog.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit5_project_time_a_line08.mp3",
+      "voice_override": "en-US-Journey-F",
+      "type": "dialogue",
+      "source_id": "grade6b_unit5_project_time_a_animal_bingo"
+    },
+    {
+      "text": "It is big. It is a mammal. It can make milk for us. What animal is it?",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit5_project_time_a_line09.mp3",
+      "voice_override": "en-US-Journey-D",
+      "type": "dialogue",
+      "source_id": "grade6b_unit5_project_time_a_animal_bingo"
+    },
+    {
+      "text": "It's a cow.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit5_project_time_a_line10.mp3",
+      "voice_override": "en-US-Journey-F",
+      "type": "dialogue",
+      "source_id": "grade6b_unit5_project_time_a_animal_bingo"
+    },
+    {
+      "text": "It is a mammal. It is very clever. It is good at climbing trees. What animal is it?",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit5_project_time_a_line11.mp3",
+      "voice_override": "en-US-Journey-D",
+      "type": "dialogue",
+      "source_id": "grade6b_unit5_project_time_a_animal_bingo"
+    },
+    {
+      "text": "It's a monkey.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit5_project_time_a_line12.mp3",
+      "voice_override": "en-US-Journey-F",
+      "type": "dialogue",
+      "source_id": "grade6b_unit5_project_time_a_animal_bingo"
+    },
+    {
+      "text": "It is a reptile. It has no legs. It can be long or short. What animal is it?",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit5_project_time_a_line13.mp3",
+      "voice_override": "en-US-Journey-D",
+      "type": "dialogue",
+      "source_id": "grade6b_unit5_project_time_a_animal_bingo"
+    },
+    {
+      "text": "It's a snake.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit5_project_time_a_line14.mp3",
+      "voice_override": "en-US-Journey-F",
+      "type": "dialogue",
+      "source_id": "grade6b_unit5_project_time_a_animal_bingo"
+    },
+    {
+      "text": "This is a mammal. It is big and can run very fast. Some people like to ride it. What animal is it?",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit5_project_time_a_line15.mp3",
+      "voice_override": "en-US-Journey-D",
+      "type": "dialogue",
+      "source_id": "grade6b_unit5_project_time_a_animal_bingo"
+    },
+    {
+      "text": "It's a horse.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit5_project_time_a_line16.mp3",
+      "voice_override": "en-US-Journey-F",
+      "type": "dialogue",
+      "source_id": "grade6b_unit5_project_time_a_animal_bingo"
+    },
+    {
+      "text": "This is a reptile. It has four legs, but it walks very slowly. What animal is it?",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit5_project_time_a_line17.mp3",
+      "voice_override": "en-US-Journey-D",
+      "type": "dialogue",
+      "source_id": "grade6b_unit5_project_time_a_animal_bingo"
+    },
+    {
+      "text": "It's a turtle.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit5_project_time_a_line18.mp3",
+      "voice_override": "en-US-Journey-F",
+      "type": "dialogue",
+      "source_id": "grade6b_unit5_project_time_a_animal_bingo"
+    },
+    {
+      "text": "Let's play Animal Bingo together.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit5_project_time_c_line01.mp3",
+      "voice_override": "en-US-Journey-D",
+      "type": "dialogue",
+      "source_id": "grade6b_unit5_project_time_c_lets_share"
+    },
+    {
+      "text": "Great! Pick a square and ask a question.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit5_project_time_c_line02.mp3",
+      "voice_override": "en-US-Journey-F",
+      "type": "dialogue",
+      "source_id": "grade6b_unit5_project_time_c_lets_share"
+    },
+    {
+      "text": "It is a mammal. It has four legs. It can help keep your home safe. What animal is it?",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit5_project_time_c_line03.mp3",
+      "voice_override": "en-US-Journey-D",
+      "type": "dialogue",
+      "source_id": "grade6b_unit5_project_time_c_lets_share"
+    },
+    {
+      "text": "It's a dog.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit5_project_time_c_line04.mp3",
+      "voice_override": "en-US-Journey-F",
+      "type": "dialogue",
+      "source_id": "grade6b_unit5_project_time_c_lets_share"
+    },
+    {
+      "text": "Right! You can put a tick on your card.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit5_project_time_c_line05.mp3",
+      "voice_override": "en-US-Journey-D",
+      "type": "dialogue",
+      "source_id": "grade6b_unit5_project_time_c_lets_share"
+    },
+    {
+      "text": "Now it's my turn. It is a reptile. It has four legs, but it walks very slowly. What animal is it?",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit5_project_time_c_line06.mp3",
+      "voice_override": "en-US-Journey-F",
+      "type": "dialogue",
+      "source_id": "grade6b_unit5_project_time_c_lets_share"
+    },
+    {
+      "text": "It's a turtle.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit5_project_time_c_line07.mp3",
+      "voice_override": "en-US-Journey-D",
+      "type": "dialogue",
+      "source_id": "grade6b_unit5_project_time_c_lets_share"
+    },
+    {
+      "text": "Right! You can put a tick on your card, too.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit5_project_time_c_line08.mp3",
+      "voice_override": "en-US-Journey-F",
+      "type": "dialogue",
+      "source_id": "grade6b_unit5_project_time_c_lets_share"
+    },
+    {
+      "text": "BINGO!",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit5_project_time_c_line09.mp3",
+      "voice_override": "en-US-Journey-D",
+      "type": "dialogue",
+      "source_id": "grade6b_unit5_project_time_c_lets_share"
+    },
+    {
+      "text": "Great game!",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit5_project_time_c_line10.mp3",
+      "voice_override": "en-US-Journey-F",
+      "type": "dialogue",
+      "source_id": "grade6b_unit5_project_time_c_lets_share"
+    },
+    {
+      "text": "Where is Tina going on her summer vacation?",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit6_lesson1_b_line01.mp3",
+      "voice_override": "en-US-Journey-D",
+      "type": "dialogue",
+      "source_id": "grade6b_unit6_lesson1_lets_talk_b_summer_vacation"
+    },
+    {
+      "text": "She is going to Sydney.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit6_lesson1_b_line02.mp3",
+      "voice_override": "en-US-Journey-F",
+      "type": "dialogue",
+      "source_id": "grade6b_unit6_lesson1_lets_talk_b_summer_vacation"
+    },
+    {
+      "text": "How is Tina going there?",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit6_lesson1_b_line03.mp3",
+      "voice_override": "en-US-Journey-D",
+      "type": "dialogue",
+      "source_id": "grade6b_unit6_lesson1_lets_talk_b_summer_vacation"
+    },
+    {
+      "text": "She is going there by plane.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit6_lesson1_b_line04.mp3",
+      "voice_override": "en-US-Journey-F",
+      "type": "dialogue",
+      "source_id": "grade6b_unit6_lesson1_lets_talk_b_summer_vacation"
+    },
+    {
+      "text": "What is she going to do there?",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit6_lesson1_b_line05.mp3",
+      "voice_override": "en-US-Journey-D",
+      "type": "dialogue",
+      "source_id": "grade6b_unit6_lesson1_lets_talk_b_summer_vacation"
+    },
+    {
+      "text": "She is going to visit the Opera House.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit6_lesson1_b_line06.mp3",
+      "voice_override": "en-US-Journey-F",
+      "type": "dialogue",
+      "source_id": "grade6b_unit6_lesson1_lets_talk_b_summer_vacation"
+    },
+    {
+      "text": "Where is Linda going?",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit6_lesson1_b_line07.mp3",
+      "voice_override": "en-US-Journey-D",
+      "type": "dialogue",
+      "source_id": "grade6b_unit6_lesson1_lets_talk_b_summer_vacation"
+    },
+    {
+      "text": "She is going to Washington, D.C.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit6_lesson1_b_line08.mp3",
+      "voice_override": "en-US-Journey-F",
+      "type": "dialogue",
+      "source_id": "grade6b_unit6_lesson1_lets_talk_b_summer_vacation"
+    },
+    {
+      "text": "How is Linda going there?",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit6_lesson1_b_line09.mp3",
+      "voice_override": "en-US-Journey-D",
+      "type": "dialogue",
+      "source_id": "grade6b_unit6_lesson1_lets_talk_b_summer_vacation"
+    },
+    {
+      "text": "She is going there by car.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit6_lesson1_b_line10.mp3",
+      "voice_override": "en-US-Journey-F",
+      "type": "dialogue",
+      "source_id": "grade6b_unit6_lesson1_lets_talk_b_summer_vacation"
+    },
+    {
+      "text": "What is Linda going to do there?",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit6_lesson1_b_line11.mp3",
+      "voice_override": "en-US-Journey-D",
+      "type": "dialogue",
+      "source_id": "grade6b_unit6_lesson1_lets_talk_b_summer_vacation"
+    },
+    {
+      "text": "She is going to visit the White House.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit6_lesson1_b_line12.mp3",
+      "voice_override": "en-US-Journey-F",
+      "type": "dialogue",
+      "source_id": "grade6b_unit6_lesson1_lets_talk_b_summer_vacation"
+    },
+    {
+      "text": "Where is Sherry going?",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit6_lesson1_b_line13.mp3",
+      "voice_override": "en-US-Journey-D",
+      "type": "dialogue",
+      "source_id": "grade6b_unit6_lesson1_lets_talk_b_summer_vacation"
+    },
+    {
+      "text": "She is going to London to visit the British Museum.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit6_lesson1_b_line14.mp3",
+      "voice_override": "en-US-Journey-F",
+      "type": "dialogue",
+      "source_id": "grade6b_unit6_lesson1_lets_talk_b_summer_vacation"
+    },
+    {
+      "text": "What did Ted buy for his mum?",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit6_lesson2_b_line01.mp3",
+      "voice_override": "en-US-Journey-D",
+      "type": "dialogue",
+      "source_id": "grade6b_unit6_lesson2_lets_talk_b_shopping"
+    },
+    {
+      "text": "He bought a pink scarf.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit6_lesson2_b_line02.mp3",
+      "voice_override": "en-US-Journey-F",
+      "type": "dialogue",
+      "source_id": "grade6b_unit6_lesson2_lets_talk_b_shopping"
+    },
+    {
+      "text": "How much was it?",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit6_lesson2_b_line03.mp3",
+      "voice_override": "en-US-Journey-D",
+      "type": "dialogue",
+      "source_id": "grade6b_unit6_lesson2_lets_talk_b_shopping"
+    },
+    {
+      "text": "It was ninety yuan.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit6_lesson2_b_line04.mp3",
+      "voice_override": "en-US-Journey-F",
+      "type": "dialogue",
+      "source_id": "grade6b_unit6_lesson2_lets_talk_b_shopping"
+    },
+    {
+      "text": "What did Ted buy for his dad?",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit6_lesson2_b_line05.mp3",
+      "voice_override": "en-US-Journey-D",
+      "type": "dialogue",
+      "source_id": "grade6b_unit6_lesson2_lets_talk_b_shopping"
+    },
+    {
+      "text": "He bought a white shirt.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit6_lesson2_b_line06.mp3",
+      "voice_override": "en-US-Journey-F",
+      "type": "dialogue",
+      "source_id": "grade6b_unit6_lesson2_lets_talk_b_shopping"
+    },
+    {
+      "text": "How much was it?",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit6_lesson2_b_line07.mp3",
+      "voice_override": "en-US-Journey-D",
+      "type": "dialogue",
+      "source_id": "grade6b_unit6_lesson2_lets_talk_b_shopping"
+    },
+    {
+      "text": "It was one hundred and eighty yuan.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit6_lesson2_b_line08.mp3",
+      "voice_override": "en-US-Journey-F",
+      "type": "dialogue",
+      "source_id": "grade6b_unit6_lesson2_lets_talk_b_shopping"
+    },
+    {
+      "text": "What did Ted buy for his sister Tina?",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit6_lesson2_b_line09.mp3",
+      "voice_override": "en-US-Journey-D",
+      "type": "dialogue",
+      "source_id": "grade6b_unit6_lesson2_lets_talk_b_shopping"
+    },
+    {
+      "text": "He bought a panda doll in a pink dress.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit6_lesson2_b_line10.mp3",
+      "voice_override": "en-US-Journey-F",
+      "type": "dialogue",
+      "source_id": "grade6b_unit6_lesson2_lets_talk_b_shopping"
+    },
+    {
+      "text": "How much was it?",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit6_lesson2_b_line11.mp3",
+      "voice_override": "en-US-Journey-D",
+      "type": "dialogue",
+      "source_id": "grade6b_unit6_lesson2_lets_talk_b_shopping"
+    },
+    {
+      "text": "It was two hundred yuan.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit6_lesson2_b_line12.mp3",
+      "voice_override": "en-US-Journey-F",
+      "type": "dialogue",
+      "source_id": "grade6b_unit6_lesson2_lets_talk_b_shopping"
+    },
+    {
+      "text": "What did Ted buy for his cousin Jenny?",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit6_lesson2_b_line13.mp3",
+      "voice_override": "en-US-Journey-D",
+      "type": "dialogue",
+      "source_id": "grade6b_unit6_lesson2_lets_talk_b_shopping"
+    },
+    {
+      "text": "He bought a panda doll.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit6_lesson2_b_line14.mp3",
+      "voice_override": "en-US-Journey-F",
+      "type": "dialogue",
+      "source_id": "grade6b_unit6_lesson2_lets_talk_b_shopping"
+    },
+    {
+      "text": "How much was it?",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit6_lesson2_b_line15.mp3",
+      "voice_override": "en-US-Journey-D",
+      "type": "dialogue",
+      "source_id": "grade6b_unit6_lesson2_lets_talk_b_shopping"
+    },
+    {
+      "text": "It was one hundred and fifty yuan.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit6_lesson2_b_line16.mp3",
+      "voice_override": "en-US-Journey-F",
+      "type": "dialogue",
+      "source_id": "grade6b_unit6_lesson2_lets_talk_b_shopping"
+    },
+    {
+      "text": "What can you do in Sichuan?",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit6_lesson3_b_line01.mp3",
+      "voice_override": "en-US-Journey-D",
+      "type": "dialogue",
+      "source_id": "grade6b_unit6_lesson3_lets_talk_b_travel_plan"
+    },
+    {
+      "text": "We can see pandas and eat hot pot there.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit6_lesson3_b_line02.mp3",
+      "voice_override": "en-US-Journey-F",
+      "type": "dialogue",
+      "source_id": "grade6b_unit6_lesson3_lets_talk_b_travel_plan"
+    },
+    {
+      "text": "How far is Sichuan from Beijing?",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit6_lesson3_b_line03.mp3",
+      "voice_override": "en-US-Journey-D",
+      "type": "dialogue",
+      "source_id": "grade6b_unit6_lesson3_lets_talk_b_travel_plan"
+    },
+    {
+      "text": "It's three hours by plane from Beijing.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit6_lesson3_b_line04.mp3",
+      "voice_override": "en-US-Journey-F",
+      "type": "dialogue",
+      "source_id": "grade6b_unit6_lesson3_lets_talk_b_travel_plan"
+    },
+    {
+      "text": "How far is Henan from Beijing?",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit6_lesson3_b_line05.mp3",
+      "voice_override": "en-US-Journey-D",
+      "type": "dialogue",
+      "source_id": "grade6b_unit6_lesson3_lets_talk_b_travel_plan"
+    },
+    {
+      "text": "It's four hours by train from Beijing.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit6_lesson3_b_line06.mp3",
+      "voice_override": "en-US-Journey-F",
+      "type": "dialogue",
+      "source_id": "grade6b_unit6_lesson3_lets_talk_b_travel_plan"
+    },
+    {
+      "text": "How long is the trip to Shaanxi?",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit6_lesson3_b_line07.mp3",
+      "voice_override": "en-US-Journey-D",
+      "type": "dialogue",
+      "source_id": "grade6b_unit6_lesson3_lets_talk_b_travel_plan"
+    },
+    {
+      "text": "It's about eight hours by train.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit6_lesson3_b_line08.mp3",
+      "voice_override": "en-US-Journey-F",
+      "type": "dialogue",
+      "source_id": "grade6b_unit6_lesson3_lets_talk_b_travel_plan"
+    },
+    {
+      "text": "How can we get to Tibet?",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit6_lesson3_b_line09.mp3",
+      "voice_override": "en-US-Journey-D",
+      "type": "dialogue",
+      "source_id": "grade6b_unit6_lesson3_lets_talk_b_travel_plan"
+    },
+    {
+      "text": "We can go there by plane. It's more than four hours.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit6_lesson3_b_line10.mp3",
+      "voice_override": "en-US-Journey-F",
+      "type": "dialogue",
+      "source_id": "grade6b_unit6_lesson3_lets_talk_b_travel_plan"
+    },
+    {
+      "text": "Where do you want to go most?",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit6_lesson3_b_line11.mp3",
+      "voice_override": "en-US-Journey-D",
+      "type": "dialogue",
+      "source_id": "grade6b_unit6_lesson3_lets_talk_b_travel_plan"
+    },
+    {
+      "text": "I want to go to Tibet and see the Potala Palace.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit6_lesson3_b_line12.mp3",
+      "voice_override": "en-US-Journey-F",
+      "type": "dialogue",
+      "source_id": "grade6b_unit6_lesson3_lets_talk_b_travel_plan"
+    },
+    {
+      "text": "What places did Ted visit in Beijing?",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit6_lesson3_c_line01.mp3",
+      "voice_override": "en-US-Journey-D",
+      "type": "dialogue",
+      "source_id": "grade6b_unit6_lesson3_reading_c_my_wonderful_holiday"
+    },
+    {
+      "text": "He visited the Great Wall, the Forbidden City, Tian'anmen Square and the Summer Palace.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit6_lesson3_c_line02.mp3",
+      "voice_override": "en-US-Journey-F",
+      "type": "dialogue",
+      "source_id": "grade6b_unit6_lesson3_reading_c_my_wonderful_holiday"
+    },
+    {
+      "text": "Where did Ted go last week?",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit6_lesson3_c_line03.mp3",
+      "voice_override": "en-US-Journey-D",
+      "type": "dialogue",
+      "source_id": "grade6b_unit6_lesson3_reading_c_my_wonderful_holiday"
+    },
+    {
+      "text": "Bill's family took him to Xi'an by train.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit6_lesson3_c_line04.mp3",
+      "voice_override": "en-US-Journey-F",
+      "type": "dialogue",
+      "source_id": "grade6b_unit6_lesson3_reading_c_my_wonderful_holiday"
+    },
+    {
+      "text": "What did they do in Xi'an?",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit6_lesson3_c_line05.mp3",
+      "voice_override": "en-US-Journey-D",
+      "type": "dialogue",
+      "source_id": "grade6b_unit6_lesson3_reading_c_my_wonderful_holiday"
+    },
+    {
+      "text": "They visited the Terracotta Army and ate delicious noodles.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit6_lesson3_c_line06.mp3",
+      "voice_override": "en-US-Journey-F",
+      "type": "dialogue",
+      "source_id": "grade6b_unit6_lesson3_reading_c_my_wonderful_holiday"
+    },
+    {
+      "text": "What is Sichuan famous for?",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit6_lesson3_c_line07.mp3",
+      "voice_override": "en-US-Journey-D",
+      "type": "dialogue",
+      "source_id": "grade6b_unit6_lesson3_reading_c_my_wonderful_holiday"
+    },
+    {
+      "text": "Sichuan is famous for hot pot.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit6_lesson3_c_line08.mp3",
+      "voice_override": "en-US-Journey-F",
+      "type": "dialogue",
+      "source_id": "grade6b_unit6_lesson3_reading_c_my_wonderful_holiday"
+    },
+    {
+      "text": "What did they see on Mount Emei?",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit6_lesson3_c_line09.mp3",
+      "voice_override": "en-US-Journey-D",
+      "type": "dialogue",
+      "source_id": "grade6b_unit6_lesson3_reading_c_my_wonderful_holiday"
+    },
+    {
+      "text": "They saw many funny monkeys.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit6_lesson3_c_line10.mp3",
+      "voice_override": "en-US-Journey-F",
+      "type": "dialogue",
+      "source_id": "grade6b_unit6_lesson3_reading_c_my_wonderful_holiday"
+    },
+    {
+      "text": "Where is Tibet?",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit6_lesson3_c_line11.mp3",
+      "voice_override": "en-US-Journey-D",
+      "type": "dialogue",
+      "source_id": "grade6b_unit6_lesson3_reading_c_my_wonderful_holiday"
+    },
+    {
+      "text": "It's in the southwest of China.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit6_lesson3_c_line12.mp3",
+      "voice_override": "en-US-Journey-F",
+      "type": "dialogue",
+      "source_id": "grade6b_unit6_lesson3_reading_c_my_wonderful_holiday"
+    },
+    {
+      "text": "What did they do in Tibet?",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit6_lesson3_c_line13.mp3",
+      "voice_override": "en-US-Journey-D",
+      "type": "dialogue",
+      "source_id": "grade6b_unit6_lesson3_reading_c_my_wonderful_holiday"
+    },
+    {
+      "text": "They visited the Potala Palace and took many photos.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit6_lesson3_c_line14.mp3",
+      "voice_override": "en-US-Journey-F",
+      "type": "dialogue",
+      "source_id": "grade6b_unit6_lesson3_reading_c_my_wonderful_holiday"
+    },
+    {
+      "text": "Let's make a postcard from London.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit6_project_time_b_line01.mp3",
+      "voice_override": "en-US-Journey-D",
+      "type": "dialogue",
+      "source_id": "grade6b_unit6_project_time_b_make_postcard"
+    },
+    {
+      "text": "Great! What is London famous for?",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit6_project_time_b_line02.mp3",
+      "voice_override": "en-US-Journey-F",
+      "type": "dialogue",
+      "source_id": "grade6b_unit6_project_time_b_make_postcard"
+    },
+    {
+      "text": "It is famous for Big Ben, Tower Bridge and Buckingham Palace.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit6_project_time_b_line03.mp3",
+      "voice_override": "en-US-Journey-D",
+      "type": "dialogue",
+      "source_id": "grade6b_unit6_project_time_b_make_postcard"
+    },
+    {
+      "text": "How can we get there?",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit6_project_time_b_line04.mp3",
+      "voice_override": "en-US-Journey-F",
+      "type": "dialogue",
+      "source_id": "grade6b_unit6_project_time_b_make_postcard"
+    },
+    {
+      "text": "We can get there by plane.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit6_project_time_b_line05.mp3",
+      "voice_override": "en-US-Journey-D",
+      "type": "dialogue",
+      "source_id": "grade6b_unit6_project_time_b_make_postcard"
+    },
+    {
+      "text": "What can we do there?",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit6_project_time_b_line06.mp3",
+      "voice_override": "en-US-Journey-F",
+      "type": "dialogue",
+      "source_id": "grade6b_unit6_project_time_b_make_postcard"
+    },
+    {
+      "text": "We can visit museums and buy English books.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit6_project_time_b_line07.mp3",
+      "voice_override": "en-US-Journey-D",
+      "type": "dialogue",
+      "source_id": "grade6b_unit6_project_time_b_make_postcard"
+    },
+    {
+      "text": "What food can we eat there?",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit6_project_time_b_line08.mp3",
+      "voice_override": "en-US-Journey-F",
+      "type": "dialogue",
+      "source_id": "grade6b_unit6_project_time_b_make_postcard"
+    },
+    {
+      "text": "We can try fish and chips.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit6_project_time_b_line09.mp3",
+      "voice_override": "en-US-Journey-D",
+      "type": "dialogue",
+      "source_id": "grade6b_unit6_project_time_b_make_postcard"
+    },
+    {
+      "text": "Great! Let's write our postcard now.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit6_project_time_b_line10.mp3",
+      "voice_override": "en-US-Journey-F",
+      "type": "dialogue",
+      "source_id": "grade6b_unit6_project_time_b_make_postcard"
+    },
+    {
+      "text": "Hi Yaoyao, I'm now in Haikou.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit6_project_time_c_line01.mp3",
+      "voice_override": "en-US-Journey-D",
+      "type": "dialogue",
+      "source_id": "grade6b_unit6_project_time_c_share_postcard"
+    },
+    {
+      "text": "What did you do there?",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit6_project_time_c_line02.mp3",
+      "voice_override": "en-US-Journey-F",
+      "type": "dialogue",
+      "source_id": "grade6b_unit6_project_time_c_share_postcard"
+    },
+    {
+      "text": "I went for a walk by the seaside this morning.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit6_project_time_c_line03.mp3",
+      "voice_override": "en-US-Journey-D",
+      "type": "dialogue",
+      "source_id": "grade6b_unit6_project_time_c_share_postcard"
+    },
+    {
+      "text": "I didn't swim in the sea. I just sat by the seaside and put my feet in the sea.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit6_project_time_c_line04.mp3",
+      "voice_override": "en-US-Journey-D",
+      "type": "dialogue",
+      "source_id": "grade6b_unit6_project_time_c_share_postcard"
+    },
+    {
+      "text": "The sea water was so warm. A wave came and got me all wet.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit6_project_time_c_line05.mp3",
+      "voice_override": "en-US-Journey-D",
+      "type": "dialogue",
+      "source_id": "grade6b_unit6_project_time_c_share_postcard"
+    },
+    {
+      "text": "Hi Lily, I'm now in London.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit6_project_time_c_line06.mp3",
+      "voice_override": "en-US-Journey-F",
+      "type": "dialogue",
+      "source_id": "grade6b_unit6_project_time_c_share_postcard"
+    },
+    {
+      "text": "There are lots of interesting places to see here.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit6_project_time_c_line07.mp3",
+      "voice_override": "en-US-Journey-F",
+      "type": "dialogue",
+      "source_id": "grade6b_unit6_project_time_c_share_postcard"
+    },
+    {
+      "text": "I visited Big Ben, Tower Bridge and Buckingham Palace.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit6_project_time_c_line08.mp3",
+      "voice_override": "en-US-Journey-F",
+      "type": "dialogue",
+      "source_id": "grade6b_unit6_project_time_c_share_postcard"
+    },
+    {
+      "text": "There are lots of bookshops here, too. I bought many English books.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit6_project_time_c_line09.mp3",
+      "voice_override": "en-US-Journey-F",
+      "type": "dialogue",
+      "source_id": "grade6b_unit6_project_time_c_share_postcard"
+    },
+    {
+      "text": "I will give you some of them when I'm back.",
+      "audio_path": "practice/dialogues/grade6b/grade6b_unit6_project_time_c_line10.mp3",
+      "voice_override": "en-US-Journey-F",
+      "type": "dialogue",
+      "source_id": "grade6b_unit6_project_time_c_share_postcard"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+# 系统缓存和临时文件
+.DS_Store
+.vercel/
+__pycache__/
+*.pyc
+*.pyo
+
+# ASR 相关 (用户需自行下载)
+asr_cache/
+asr_models/
+
+# 环境配置 (包含敏感信息)
+.env
+.env.local
+
+# 日志
+*.log
+
+# Node.js
+node_modules/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# 编译输出 (用户需自行运行 node build.js)
+dist/
+
+# 懒猫打包产物/临时构建目录
+lpk-dist/
+lzc-content/
+.lzc-cli-build*/
+*.lpk
+
+# 奖励画廊
+# 保留内置示例系列 (gallery/hei) 供开箱体验
+# 用户自定义建议放在 gallery/custom/ 并默认忽略
+gallery/*
+!gallery/.gitkeep
+!gallery/hei/
+!gallery/hei/**
+gallery/custom/
+
+# 非范例词汇库 (用户可自行添加)
+# 当前保留 grade6b 课本示例，其他课本目录按需忽略
+data/vocabulary/exam_points/
+data/vocabulary/textbook/*
+!data/vocabulary/textbook/grade6b/
+!data/vocabulary/textbook/grade6b/**
+data/vocabulary/custom/
+practice/exam_points/
+practice/textbook/*
+!practice/textbook/grade6b/
+!practice/textbook/grade6b/**
+
+# 自定义音频/对话素材 (用户可自行添加)
+practice/custom/
+audio/custom/
+data/dialogues/custom/

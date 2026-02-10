@@ -1,0 +1,501 @@
+{
+  "grade": "六年级",
+  "semester": "下册",
+  "unit": "Unit 4",
+  "dialogues": [
+    {
+      "id": "grade6b_unit4_lesson2_lets_talk_b_weekend_plans",
+      "title": "Let's Talk B - Weekend Plans",
+      "category": "六年级",
+      "grade": "六年级",
+      "semester": "下册",
+      "unit": "Unit 4",
+      "lesson": "Lesson 2",
+      "scene": "B环节",
+      "roles": [
+        {
+          "id": "A",
+          "name": "A",
+          "avatar": null,
+          "voice_gender": "male"
+        },
+        {
+          "id": "B",
+          "name": "B",
+          "avatar": null,
+          "voice_gender": "female"
+        }
+      ],
+      "lines": [
+        {
+          "role": "A",
+          "voice_gender": "male",
+          "text": "What does Ted usually do for fun on weekends?",
+          "translation": "Ted 周末通常做什么娱乐活动？",
+          "audio": "practice/dialogues/grade6b/grade6b_unit4_lesson2_b_line01.mp3"
+        },
+        {
+          "role": "B",
+          "voice_gender": "female",
+          "text": "He often watches nature shows and reads books.",
+          "translation": "他经常看自然节目和读书。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit4_lesson2_b_line02.mp3"
+        },
+        {
+          "role": "A",
+          "voice_gender": "male",
+          "text": "What are Bill and Ted going to do tomorrow?",
+          "translation": "Bill 和 Ted 明天打算做什么？",
+          "audio": "practice/dialogues/grade6b/grade6b_unit4_lesson2_b_line03.mp3"
+        },
+        {
+          "role": "B",
+          "voice_gender": "female",
+          "text": "They are going to go swimming together.",
+          "translation": "他们打算一起去游泳。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit4_lesson2_b_line04.mp3"
+        },
+        {
+          "role": "A",
+          "voice_gender": "male",
+          "text": "What chores does Ted do on weekends?",
+          "translation": "Ted 周末做哪些家务？",
+          "audio": "practice/dialogues/grade6b/grade6b_unit4_lesson2_b_line05.mp3"
+        },
+        {
+          "role": "B",
+          "voice_gender": "female",
+          "text": "He often does the dishes and makes his bed.",
+          "translation": "他经常洗碗和整理床铺。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit4_lesson2_b_line06.mp3"
+        },
+        {
+          "role": "A",
+          "voice_gender": "male",
+          "text": "What do you do for fun?",
+          "translation": "你平时做什么娱乐活动？",
+          "audio": "practice/dialogues/grade6b/grade6b_unit4_lesson2_b_line07.mp3"
+        },
+        {
+          "role": "B",
+          "voice_gender": "female",
+          "text": "I often read books.",
+          "translation": "我经常读书。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit4_lesson2_b_line08.mp3"
+        },
+        {
+          "role": "A",
+          "voice_gender": "male",
+          "text": "What chores do you do at home?",
+          "translation": "你在家做什么家务？",
+          "audio": "practice/dialogues/grade6b/grade6b_unit4_lesson2_b_line09.mp3"
+        },
+        {
+          "role": "B",
+          "voice_gender": "female",
+          "text": "I clean my room and wash the dishes.",
+          "translation": "我会打扫房间和洗碗。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit4_lesson2_b_line10.mp3"
+        },
+        {
+          "role": "A",
+          "voice_gender": "male",
+          "text": "What are you going to do this weekend?",
+          "translation": "你这个周末打算做什么？",
+          "audio": "practice/dialogues/grade6b/grade6b_unit4_lesson2_b_line11.mp3"
+        },
+        {
+          "role": "B",
+          "voice_gender": "female",
+          "text": "I'm going to visit a park with my family.",
+          "translation": "我打算和家人去公园。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit4_lesson2_b_line12.mp3"
+        }
+      ]
+    },
+    {
+      "id": "grade6b_unit4_lesson3_lets_talk_b_how_was_weekend",
+      "title": "Let's Talk B - How Was Your Weekend",
+      "category": "六年级",
+      "grade": "六年级",
+      "semester": "下册",
+      "unit": "Unit 4",
+      "lesson": "Lesson 3",
+      "scene": "B环节",
+      "roles": [
+        {
+          "id": "A",
+          "name": "A",
+          "avatar": null,
+          "voice_gender": "male"
+        },
+        {
+          "id": "B",
+          "name": "B",
+          "avatar": null,
+          "voice_gender": "female"
+        }
+      ],
+      "lines": [
+        {
+          "role": "A",
+          "voice_gender": "male",
+          "text": "How was Tony's weekend?",
+          "translation": "Tony 的周末怎么样？",
+          "audio": "practice/dialogues/grade6b/grade6b_unit4_lesson3_b_line01.mp3"
+        },
+        {
+          "role": "B",
+          "voice_gender": "female",
+          "text": "It was great. He went to a park and had a barbecue.",
+          "translation": "很棒。他去了公园并且烧烤了。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit4_lesson3_b_line02.mp3"
+        },
+        {
+          "role": "A",
+          "voice_gender": "male",
+          "text": "How was Sherry's weekend?",
+          "translation": "Sherry 的周末怎么样？",
+          "audio": "practice/dialogues/grade6b/grade6b_unit4_lesson3_b_line03.mp3"
+        },
+        {
+          "role": "B",
+          "voice_gender": "female",
+          "text": "It was special. She had a birthday party with her friends.",
+          "translation": "很特别。她和朋友们开了生日派对。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit4_lesson3_b_line04.mp3"
+        },
+        {
+          "role": "A",
+          "voice_gender": "male",
+          "text": "How was Bill's weekend?",
+          "translation": "Bill 的周末怎么样？",
+          "audio": "practice/dialogues/grade6b/grade6b_unit4_lesson3_b_line05.mp3"
+        },
+        {
+          "role": "B",
+          "voice_gender": "female",
+          "text": "It was relaxing. He watched TV and read storybooks at home.",
+          "translation": "很轻松。他在家看电视、读故事书。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit4_lesson3_b_line06.mp3"
+        },
+        {
+          "role": "A",
+          "voice_gender": "male",
+          "text": "How was your weekend?",
+          "translation": "你的周末怎么样？",
+          "audio": "practice/dialogues/grade6b/grade6b_unit4_lesson3_b_line07.mp3"
+        },
+        {
+          "role": "B",
+          "voice_gender": "female",
+          "text": "It was great. I went to a park with my friends.",
+          "translation": "很棒。我和朋友去了公园。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit4_lesson3_b_line08.mp3"
+        },
+        {
+          "role": "A",
+          "voice_gender": "male",
+          "text": "Did you have a special weekend?",
+          "translation": "你过了一个特别的周末吗？",
+          "audio": "practice/dialogues/grade6b/grade6b_unit4_lesson3_b_line09.mp3"
+        },
+        {
+          "role": "B",
+          "voice_gender": "female",
+          "text": "Yes, I did. We had fun together.",
+          "translation": "是的。我们一起玩得很开心。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit4_lesson3_b_line10.mp3"
+        }
+      ]
+    },
+    {
+      "id": "grade6b_unit4_project_time_a_bills_quiz",
+      "title": "Project Time A - Bill's Quiz: Last Weekend",
+      "category": "六年级",
+      "grade": "六年级",
+      "semester": "下册",
+      "unit": "Unit 4",
+      "lesson": "Project Time",
+      "scene": "A环节",
+      "roles": [
+        {
+          "id": "A",
+          "name": "A",
+          "avatar": null,
+          "voice_gender": "male"
+        },
+        {
+          "id": "B",
+          "name": "B",
+          "avatar": null,
+          "voice_gender": "female"
+        }
+      ],
+      "lines": [
+        {
+          "role": "A",
+          "voice_gender": "male",
+          "text": "What did you do on Saturday?",
+          "translation": "你周六做了什么？",
+          "audio": "practice/dialogues/grade6b/grade6b_unit4_project_time_a_bills_quiz_line01.mp3"
+        },
+        {
+          "role": "B",
+          "voice_gender": "female",
+          "text": "I went swimming on Saturday.",
+          "translation": "我周六去游泳了。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit4_project_time_a_bills_quiz_line02.mp3"
+        },
+        {
+          "role": "A",
+          "voice_gender": "male",
+          "text": "How was your weekend?",
+          "translation": "你的周末过得怎么样？",
+          "audio": "practice/dialogues/grade6b/grade6b_unit4_project_time_a_bills_quiz_line03.mp3"
+        },
+        {
+          "role": "B",
+          "voice_gender": "female",
+          "text": "My weekend was great.",
+          "translation": "我的周末很棒。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit4_project_time_a_bills_quiz_line04.mp3"
+        },
+        {
+          "role": "A",
+          "voice_gender": "male",
+          "text": "Did you study on Sunday?",
+          "translation": "你周日学习了吗？",
+          "audio": "practice/dialogues/grade6b/grade6b_unit4_project_time_a_bills_quiz_line05.mp3"
+        },
+        {
+          "role": "B",
+          "voice_gender": "female",
+          "text": "Yes, I studied on Sunday.",
+          "translation": "是的，我周日学习了。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit4_project_time_a_bills_quiz_line06.mp3"
+        },
+        {
+          "role": "A",
+          "voice_gender": "male",
+          "text": "What did you watch on Sunday evening?",
+          "translation": "你周日晚上看了什么？",
+          "audio": "practice/dialogues/grade6b/grade6b_unit4_project_time_a_bills_quiz_line07.mp3"
+        },
+        {
+          "role": "B",
+          "voice_gender": "female",
+          "text": "I watched a nature show on Sunday evening.",
+          "translation": "我周日晚上看了自然节目。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit4_project_time_a_bills_quiz_line08.mp3"
+        },
+        {
+          "role": "A",
+          "voice_gender": "male",
+          "text": "What chores did you do?",
+          "translation": "你做了什么家务？",
+          "audio": "practice/dialogues/grade6b/grade6b_unit4_project_time_a_bills_quiz_line09.mp3"
+        },
+        {
+          "role": "B",
+          "voice_gender": "female",
+          "text": "I did the dishes.",
+          "translation": "我洗了碗。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit4_project_time_a_bills_quiz_line10.mp3"
+        },
+        {
+          "role": "A",
+          "voice_gender": "male",
+          "text": "You get a star.",
+          "translation": "你得到一颗星。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit4_project_time_a_bills_quiz_line11.mp3"
+        }
+      ]
+    },
+    {
+      "id": "grade6b_unit4_project_time_a_teds_quiz",
+      "title": "Project Time A - Ted's Quiz: Free Time",
+      "category": "六年级",
+      "grade": "六年级",
+      "semester": "下册",
+      "unit": "Unit 4",
+      "lesson": "Project Time",
+      "scene": "A环节",
+      "roles": [
+        {
+          "id": "A",
+          "name": "A",
+          "avatar": null,
+          "voice_gender": "male"
+        },
+        {
+          "id": "B",
+          "name": "B",
+          "avatar": null,
+          "voice_gender": "female"
+        }
+      ],
+      "lines": [
+        {
+          "role": "A",
+          "voice_gender": "male",
+          "text": "What kind of TV shows do you like?",
+          "translation": "你喜欢哪类电视节目？",
+          "audio": "practice/dialogues/grade6b/grade6b_unit4_project_time_a_teds_quiz_line01.mp3"
+        },
+        {
+          "role": "B",
+          "voice_gender": "female",
+          "text": "My favourite TV shows are nature shows.",
+          "translation": "我最喜欢自然节目。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit4_project_time_a_teds_quiz_line02.mp3"
+        },
+        {
+          "role": "A",
+          "voice_gender": "male",
+          "text": "What sport do you like best?",
+          "translation": "你最喜欢什么运动？",
+          "audio": "practice/dialogues/grade6b/grade6b_unit4_project_time_a_teds_quiz_line03.mp3"
+        },
+        {
+          "role": "B",
+          "voice_gender": "female",
+          "text": "I like skiing best.",
+          "translation": "我最喜欢滑雪。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit4_project_time_a_teds_quiz_line04.mp3"
+        },
+        {
+          "role": "A",
+          "voice_gender": "male",
+          "text": "What do you often make in your free time?",
+          "translation": "你空闲时经常做什么模型？",
+          "audio": "practice/dialogues/grade6b/grade6b_unit4_project_time_a_teds_quiz_line05.mp3"
+        },
+        {
+          "role": "B",
+          "voice_gender": "female",
+          "text": "I often make models.",
+          "translation": "我经常做模型。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit4_project_time_a_teds_quiz_line06.mp3"
+        },
+        {
+          "role": "A",
+          "voice_gender": "male",
+          "text": "What are you good at?",
+          "translation": "你擅长什么？",
+          "audio": "practice/dialogues/grade6b/grade6b_unit4_project_time_a_teds_quiz_line07.mp3"
+        },
+        {
+          "role": "B",
+          "voice_gender": "female",
+          "text": "I am good at hockey.",
+          "translation": "我擅长曲棍球。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit4_project_time_a_teds_quiz_line08.mp3"
+        },
+        {
+          "role": "A",
+          "voice_gender": "male",
+          "text": "How often do you go to the chess club?",
+          "translation": "你多久去一次国际象棋俱乐部？",
+          "audio": "practice/dialogues/grade6b/grade6b_unit4_project_time_a_teds_quiz_line09.mp3"
+        },
+        {
+          "role": "B",
+          "voice_gender": "female",
+          "text": "I go to a chess club three times a week.",
+          "translation": "我一周去三次国际象棋俱乐部。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit4_project_time_a_teds_quiz_line10.mp3"
+        },
+        {
+          "role": "A",
+          "voice_gender": "male",
+          "text": "Great answer. You get a star.",
+          "translation": "回答很好。你得到一颗星。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit4_project_time_a_teds_quiz_line11.mp3"
+        }
+      ]
+    },
+    {
+      "id": "grade6b_unit4_project_time_c_share",
+      "title": "Project Time C - Let's Share",
+      "category": "六年级",
+      "grade": "六年级",
+      "semester": "下册",
+      "unit": "Unit 4",
+      "lesson": "Project Time",
+      "scene": "C环节",
+      "roles": [
+        {
+          "id": "A",
+          "name": "A",
+          "avatar": null,
+          "voice_gender": "male"
+        },
+        {
+          "id": "B",
+          "name": "B",
+          "avatar": null,
+          "voice_gender": "female"
+        }
+      ],
+      "lines": [
+        {
+          "role": "A",
+          "voice_gender": "male",
+          "text": "Pick a card and ask me a question.",
+          "translation": "抽一张卡片，然后问我一个问题。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit4_project_time_c_line01.mp3"
+        },
+        {
+          "role": "B",
+          "voice_gender": "female",
+          "text": "What did you do on Sunday?",
+          "translation": "你星期天做了什么？",
+          "audio": "practice/dialogues/grade6b/grade6b_unit4_project_time_c_line02.mp3"
+        },
+        {
+          "role": "A",
+          "voice_gender": "male",
+          "text": "I went shopping on Sunday.",
+          "translation": "我星期天去购物了。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit4_project_time_c_line03.mp3"
+        },
+        {
+          "role": "B",
+          "voice_gender": "female",
+          "text": "You get a star.",
+          "translation": "你得到一颗星。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit4_project_time_c_line04.mp3"
+        },
+        {
+          "role": "A",
+          "voice_gender": "male",
+          "text": "Now let's talk about your card.",
+          "translation": "现在我们来谈谈你的卡片。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit4_project_time_c_line05.mp3"
+        },
+        {
+          "role": "B",
+          "voice_gender": "female",
+          "text": "What did you buy?",
+          "translation": "你买了什么？",
+          "audio": "practice/dialogues/grade6b/grade6b_unit4_project_time_c_line06.mp3"
+        },
+        {
+          "role": "A",
+          "voice_gender": "male",
+          "text": "I bought a special gift for my mum.",
+          "translation": "我给妈妈买了一份特别的礼物。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit4_project_time_c_line07.mp3"
+        },
+        {
+          "role": "B",
+          "voice_gender": "female",
+          "text": "Great. You get another star.",
+          "translation": "很好。你再得一颗星。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit4_project_time_c_line08.mp3"
+        }
+      ]
+    }
+  ]
+}

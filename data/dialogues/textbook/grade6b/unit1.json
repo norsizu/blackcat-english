@@ -1,0 +1,592 @@
+{
+  "grade": "六年级",
+  "semester": "下册",
+  "unit": "Unit 1",
+  "dialogues": [
+    {
+      "id": "grade6b_unit1_lesson2_lets_talk_b",
+      "title": "Let's Talk B - 家庭职业与爱好",
+      "category": "六年级",
+      "grade": "六年级",
+      "semester": "下册",
+      "unit": "Unit 1",
+      "lesson": "Lesson 2",
+      "scene": "B环节",
+      "roles": [
+        {
+          "id": "A",
+          "name": "A",
+          "avatar": null,
+          "voice_gender": "male"
+        },
+        {
+          "id": "B",
+          "name": "B",
+          "avatar": null,
+          "voice_gender": "female"
+        }
+      ],
+      "lines": [
+        {
+          "role": "A",
+          "voice_gender": "male",
+          "text": "What does Ted's mother do?",
+          "translation": "Ted 的妈妈是做什么工作的？",
+          "audio": "practice/dialogues/grade6b/grade6b_unit1_lesson2_b_line01.mp3"
+        },
+        {
+          "role": "B",
+          "voice_gender": "female",
+          "text": "She's a nurse.",
+          "translation": "她是一名护士。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit1_lesson2_b_line02.mp3"
+        },
+        {
+          "role": "A",
+          "voice_gender": "male",
+          "text": "What does Ted's father do?",
+          "translation": "Ted 的爸爸是做什么工作的？",
+          "audio": "practice/dialogues/grade6b/grade6b_unit1_lesson2_b_line03.mp3"
+        },
+        {
+          "role": "B",
+          "voice_gender": "female",
+          "text": "He's a doctor.",
+          "translation": "他是一名医生。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit1_lesson2_b_line04.mp3"
+        },
+        {
+          "role": "A",
+          "voice_gender": "male",
+          "text": "What does Bill's mother do?",
+          "translation": "Bill 的妈妈是做什么工作的？",
+          "audio": "practice/dialogues/grade6b/grade6b_unit1_lesson2_b_line05.mp3"
+        },
+        {
+          "role": "B",
+          "voice_gender": "female",
+          "text": "She's a teacher.",
+          "translation": "她是一名老师。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit1_lesson2_b_line06.mp3"
+        },
+        {
+          "role": "A",
+          "voice_gender": "male",
+          "text": "What does Bill's father do?",
+          "translation": "Bill 的爸爸是做什么工作的？",
+          "audio": "practice/dialogues/grade6b/grade6b_unit1_lesson2_b_line07.mp3"
+        },
+        {
+          "role": "B",
+          "voice_gender": "female",
+          "text": "He's a pilot.",
+          "translation": "他是一名飞行员。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit1_lesson2_b_line08.mp3"
+        },
+        {
+          "role": "A",
+          "voice_gender": "male",
+          "text": "What are Tina's hobbies?",
+          "translation": "Tina 的爱好是什么？",
+          "audio": "practice/dialogues/grade6b/grade6b_unit1_lesson2_b_line09.mp3"
+        },
+        {
+          "role": "B",
+          "voice_gender": "female",
+          "text": "She likes singing, dancing and drawing.",
+          "translation": "她喜欢唱歌、跳舞和画画。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit1_lesson2_b_line10.mp3"
+        },
+        {
+          "role": "A",
+          "voice_gender": "male",
+          "text": "What does your mother do?",
+          "translation": "你妈妈是做什么工作的？",
+          "audio": "practice/dialogues/grade6b/grade6b_unit1_lesson2_b_line11.mp3"
+        },
+        {
+          "role": "B",
+          "voice_gender": "female",
+          "text": "She's a doctor.",
+          "translation": "她是一名医生。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit1_lesson2_b_line12.mp3"
+        },
+        {
+          "role": "A",
+          "voice_gender": "male",
+          "text": "What does your father do?",
+          "translation": "你爸爸是做什么工作的？",
+          "audio": "practice/dialogues/grade6b/grade6b_unit1_lesson2_b_line13.mp3"
+        },
+        {
+          "role": "B",
+          "voice_gender": "female",
+          "text": "He's an engineer.",
+          "translation": "他是一名工程师。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit1_lesson2_b_line14.mp3"
+        }
+      ]
+    },
+    {
+      "id": "grade6b_unit1_lesson2_reading_c_family_photo",
+      "title": "Let's Read C - Family Photo",
+      "category": "六年级",
+      "grade": "六年级",
+      "semester": "下册",
+      "unit": "Unit 1",
+      "lesson": "Lesson 2",
+      "scene": "C课文",
+      "roles": [
+        {
+          "id": "A",
+          "name": "Bill",
+          "avatar": null,
+          "voice_gender": "male"
+        },
+        {
+          "id": "B",
+          "name": "Ted",
+          "avatar": null,
+          "voice_gender": "male"
+        }
+      ],
+      "lines": [
+        {
+          "role": "A",
+          "voice_gender": "male",
+          "text": "Ted, this is a nice photo. Is this your uncle's family?",
+          "translation": "Ted，这是一张很棒的照片。这是你叔叔一家吗？",
+          "audio": "practice/dialogues/grade6b/grade6b_unit1_lesson2_c_line01.mp3"
+        },
+        {
+          "role": "B",
+          "voice_gender": "male",
+          "text": "Yes. That is my uncle Bob and aunt Lisa. My uncle is a famous artist.",
+          "translation": "是的。那是我的叔叔 Bob 和婶婶 Lisa。我的叔叔是一位有名的画家。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit1_lesson2_c_line02.mp3"
+        },
+        {
+          "role": "B",
+          "voice_gender": "male",
+          "text": "He is very funny. My aunt is a doctor in a hospital. She is very kind and friendly.",
+          "translation": "他很风趣。我的婶婶是一家医院的医生。她非常善良、友好。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit1_lesson2_c_line03.mp3"
+        },
+        {
+          "role": "A",
+          "voice_gender": "male",
+          "text": "Who is that girl? She is very pretty.",
+          "translation": "那个女孩是谁？她很漂亮。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit1_lesson2_c_line04.mp3"
+        },
+        {
+          "role": "B",
+          "voice_gender": "male",
+          "text": "That's Jenny, my cousin. She is ten years old.",
+          "translation": "那是 Jenny，我的表妹。她十岁了。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit1_lesson2_c_line05.mp3"
+        },
+        {
+          "role": "B",
+          "voice_gender": "male",
+          "text": "She's good at singing, dancing and drawing.",
+          "translation": "她擅长唱歌、跳舞和画画。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit1_lesson2_c_line06.mp3"
+        },
+        {
+          "role": "A",
+          "voice_gender": "male",
+          "text": "Who are the people in this photo?",
+          "translation": "这张照片里的这些人是谁？",
+          "audio": "practice/dialogues/grade6b/grade6b_unit1_lesson2_c_line07.mp3"
+        },
+        {
+          "role": "B",
+          "voice_gender": "male",
+          "text": "They are my grandparents. My grandpa is an artist, too.",
+          "translation": "他们是我的祖父母。我的爷爷也是一位画家。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit1_lesson2_c_line08.mp3"
+        },
+        {
+          "role": "B",
+          "voice_gender": "male",
+          "text": "He draws pictures for children's books.",
+          "translation": "他给儿童读物画插图。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit1_lesson2_c_line09.mp3"
+        },
+        {
+          "role": "B",
+          "voice_gender": "male",
+          "text": "My grandma is a writer. She writes books for children.",
+          "translation": "我的奶奶是一位作家。她给孩子们写书。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit1_lesson2_c_line10.mp3"
+        },
+        {
+          "role": "B",
+          "voice_gender": "male",
+          "text": "I love my grandparents very much.",
+          "translation": "我非常爱我的祖父母。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit1_lesson2_c_line11.mp3"
+        }
+      ]
+    },
+    {
+      "id": "grade6b_unit1_lesson3_lets_talk_b_school",
+      "title": "Let's Talk B - School and Pupils",
+      "category": "六年级",
+      "grade": "六年级",
+      "semester": "下册",
+      "unit": "Unit 1",
+      "lesson": "Lesson 3",
+      "scene": "B环节",
+      "roles": [
+        {
+          "id": "A",
+          "name": "A",
+          "avatar": null,
+          "voice_gender": "male"
+        },
+        {
+          "id": "B",
+          "name": "B",
+          "avatar": null,
+          "voice_gender": "female"
+        }
+      ],
+      "lines": [
+        {
+          "role": "A",
+          "voice_gender": "male",
+          "text": "Where did Bill go to school in Beijing?",
+          "translation": "Bill 在北京上的什么学校？",
+          "audio": "practice/dialogues/grade6b/grade6b_unit1_lesson3_b_line01.mp3"
+        },
+        {
+          "role": "B",
+          "voice_gender": "female",
+          "text": "He went to Star Primary School.",
+          "translation": "他上的是 Star Primary School。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit1_lesson3_b_line02.mp3"
+        },
+        {
+          "role": "A",
+          "voice_gender": "male",
+          "text": "How many pupils were there in his class in Beijing?",
+          "translation": "他在北京班里有多少名学生？",
+          "audio": "practice/dialogues/grade6b/grade6b_unit1_lesson3_b_line03.mp3"
+        },
+        {
+          "role": "B",
+          "voice_gender": "female",
+          "text": "There were forty pupils in his class.",
+          "translation": "他班里有四十名学生。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit1_lesson3_b_line04.mp3"
+        },
+        {
+          "role": "A",
+          "voice_gender": "male",
+          "text": "Where does Jenny go to school in Canada?",
+          "translation": "Jenny 在加拿大上的什么学校？",
+          "audio": "practice/dialogues/grade6b/grade6b_unit1_lesson3_b_line05.mp3"
+        },
+        {
+          "role": "B",
+          "voice_gender": "female",
+          "text": "She goes to Willow Primary School.",
+          "translation": "她上的是 Willow Primary School。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit1_lesson3_b_line06.mp3"
+        },
+        {
+          "role": "A",
+          "voice_gender": "male",
+          "text": "How many pupils are there in her class?",
+          "translation": "她的班里有多少名学生？",
+          "audio": "practice/dialogues/grade6b/grade6b_unit1_lesson3_b_line07.mp3"
+        },
+        {
+          "role": "B",
+          "voice_gender": "female",
+          "text": "There are only twenty pupils in her class.",
+          "translation": "她的班里只有二十名学生。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit1_lesson3_b_line08.mp3"
+        },
+        {
+          "role": "A",
+          "voice_gender": "male",
+          "text": "When were you born?",
+          "translation": "你是什么时候出生的？",
+          "audio": "practice/dialogues/grade6b/grade6b_unit1_lesson3_b_line09.mp3"
+        },
+        {
+          "role": "B",
+          "voice_gender": "female",
+          "text": "I was born on October 15, 2013.",
+          "translation": "我出生于 2013 年 10 月 15 日。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit1_lesson3_b_line10.mp3"
+        }
+      ]
+    },
+    {
+      "id": "grade6b_unit1_project_time_a_larry",
+      "title": "Project Time A - All About Larry",
+      "category": "六年级",
+      "grade": "六年级",
+      "semester": "下册",
+      "unit": "Unit 1",
+      "lesson": "Project Time",
+      "scene": "A环节",
+      "roles": [
+        {
+          "id": "A",
+          "name": "A",
+          "avatar": null,
+          "voice_gender": "male"
+        },
+        {
+          "id": "B",
+          "name": "B",
+          "avatar": null,
+          "voice_gender": "female"
+        }
+      ],
+      "lines": [
+        {
+          "role": "A",
+          "voice_gender": "male",
+          "text": "When was Larry born?",
+          "translation": "Larry 是什么时候出生的？",
+          "audio": "practice/dialogues/grade6b/grade6b_unit1_project_time_a_line01.mp3"
+        },
+        {
+          "role": "B",
+          "voice_gender": "female",
+          "text": "He was born on August 12, 2004.",
+          "translation": "他出生于 2004 年 8 月 12 日。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit1_project_time_a_line02.mp3"
+        },
+        {
+          "role": "A",
+          "voice_gender": "male",
+          "text": "Where does he go to school?",
+          "translation": "他在哪里上学？",
+          "audio": "practice/dialogues/grade6b/grade6b_unit1_project_time_a_line03.mp3"
+        },
+        {
+          "role": "B",
+          "voice_gender": "female",
+          "text": "He goes to Park School.",
+          "translation": "他上 Park School。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit1_project_time_a_line04.mp3"
+        },
+        {
+          "role": "A",
+          "voice_gender": "male",
+          "text": "Does he have a pet?",
+          "translation": "他有宠物吗？",
+          "audio": "practice/dialogues/grade6b/grade6b_unit1_project_time_a_line05.mp3"
+        },
+        {
+          "role": "B",
+          "voice_gender": "female",
+          "text": "Yes. He has a pet cat. Her name is Kitty.",
+          "translation": "有。他有一只宠物猫。它的名字叫 Kitty。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit1_project_time_a_line06.mp3"
+        },
+        {
+          "role": "A",
+          "voice_gender": "male",
+          "text": "What do his parents do?",
+          "translation": "他的父母是做什么工作的？",
+          "audio": "practice/dialogues/grade6b/grade6b_unit1_project_time_a_line07.mp3"
+        },
+        {
+          "role": "B",
+          "voice_gender": "female",
+          "text": "His father is a policeman, and his mother is a teacher.",
+          "translation": "他的爸爸是警察，妈妈是老师。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit1_project_time_a_line08.mp3"
+        },
+        {
+          "role": "A",
+          "voice_gender": "male",
+          "text": "What is his favourite season?",
+          "translation": "他最喜欢的季节是什么？",
+          "audio": "practice/dialogues/grade6b/grade6b_unit1_project_time_a_line09.mp3"
+        },
+        {
+          "role": "B",
+          "voice_gender": "female",
+          "text": "His favourite season is summer.",
+          "translation": "他最喜欢夏天。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit1_project_time_a_line10.mp3"
+        },
+        {
+          "role": "A",
+          "voice_gender": "male",
+          "text": "What is his home like?",
+          "translation": "他的家是什么样的？",
+          "audio": "practice/dialogues/grade6b/grade6b_unit1_project_time_a_line11.mp3"
+        },
+        {
+          "role": "B",
+          "voice_gender": "female",
+          "text": "There is a living room and two bedrooms in his home.",
+          "translation": "他家里有一个客厅和两间卧室。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit1_project_time_a_line12.mp3"
+        },
+        {
+          "role": "A",
+          "voice_gender": "male",
+          "text": "What did he do this spring?",
+          "translation": "这个春天他做了什么？",
+          "audio": "practice/dialogues/grade6b/grade6b_unit1_project_time_a_line13.mp3"
+        },
+        {
+          "role": "B",
+          "voice_gender": "female",
+          "text": "He won a prize for playing the violin.",
+          "translation": "他因为拉小提琴获了奖。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit1_project_time_a_line14.mp3"
+        },
+        {
+          "role": "A",
+          "voice_gender": "male",
+          "text": "What does he want to be when he grows up?",
+          "translation": "他长大后想做什么？",
+          "audio": "practice/dialogues/grade6b/grade6b_unit1_project_time_a_line15.mp3"
+        },
+        {
+          "role": "B",
+          "voice_gender": "female",
+          "text": "He wants to be a doctor.",
+          "translation": "他想成为一名医生。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit1_project_time_a_line16.mp3"
+        }
+      ]
+    },
+    {
+      "id": "grade6b_unit1_project_time_c_share",
+      "title": "Project Time C - Let's Share",
+      "category": "六年级",
+      "grade": "六年级",
+      "semester": "下册",
+      "unit": "Unit 1",
+      "lesson": "Project Time",
+      "scene": "C环节",
+      "roles": [
+        {
+          "id": "A",
+          "name": "A",
+          "avatar": null,
+          "voice_gender": "male"
+        },
+        {
+          "id": "B",
+          "name": "B",
+          "avatar": null,
+          "voice_gender": "female"
+        }
+      ],
+      "lines": [
+        {
+          "role": "A",
+          "voice_gender": "male",
+          "text": "Why is spring your favourite season?",
+          "translation": "为什么春天是你最喜欢的季节？",
+          "audio": "practice/dialogues/grade6b/grade6b_unit1_project_time_c_line01.mp3"
+        },
+        {
+          "role": "B",
+          "voice_gender": "female",
+          "text": "Because I can fly a kite in spring.",
+          "translation": "因为春天我可以放风筝。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit1_project_time_c_line02.mp3"
+        },
+        {
+          "role": "A",
+          "voice_gender": "male",
+          "text": "When were you born?",
+          "translation": "你是什么时候出生的？",
+          "audio": "practice/dialogues/grade6b/grade6b_unit1_project_time_c_line03.mp3"
+        },
+        {
+          "role": "B",
+          "voice_gender": "female",
+          "text": "I was born on May 1, 2013.",
+          "translation": "我出生于 2013 年 5 月 1 日。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit1_project_time_c_line04.mp3"
+        },
+        {
+          "role": "A",
+          "voice_gender": "male",
+          "text": "Where do you go to school?",
+          "translation": "你在哪里上学？",
+          "audio": "practice/dialogues/grade6b/grade6b_unit1_project_time_c_line05.mp3"
+        },
+        {
+          "role": "B",
+          "voice_gender": "female",
+          "text": "I go to Park School.",
+          "translation": "我上 Park School。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit1_project_time_c_line06.mp3"
+        },
+        {
+          "role": "A",
+          "voice_gender": "male",
+          "text": "What class are you in?",
+          "translation": "你在几班？",
+          "audio": "practice/dialogues/grade6b/grade6b_unit1_project_time_c_line07.mp3"
+        },
+        {
+          "role": "B",
+          "voice_gender": "female",
+          "text": "I am in Class Two, Grade Six.",
+          "translation": "我在六年级二班。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit1_project_time_c_line08.mp3"
+        },
+        {
+          "role": "A",
+          "voice_gender": "male",
+          "text": "What does your mother do?",
+          "translation": "你妈妈是做什么工作的？",
+          "audio": "practice/dialogues/grade6b/grade6b_unit1_project_time_c_line09.mp3"
+        },
+        {
+          "role": "B",
+          "voice_gender": "female",
+          "text": "She is a nurse.",
+          "translation": "她是一名护士。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit1_project_time_c_line10.mp3"
+        },
+        {
+          "role": "A",
+          "voice_gender": "male",
+          "text": "What do you want to be when you grow up?",
+          "translation": "你长大后想成为什么？",
+          "audio": "practice/dialogues/grade6b/grade6b_unit1_project_time_c_line11.mp3"
+        },
+        {
+          "role": "B",
+          "voice_gender": "female",
+          "text": "I want to be a doctor.",
+          "translation": "我想成为一名医生。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit1_project_time_c_line12.mp3"
+        },
+        {
+          "role": "A",
+          "voice_gender": "male",
+          "text": "How many people are there in your family?",
+          "translation": "你家里有几口人？",
+          "audio": "practice/dialogues/grade6b/grade6b_unit1_project_time_c_line13.mp3"
+        },
+        {
+          "role": "B",
+          "voice_gender": "female",
+          "text": "There are four people in my family.",
+          "translation": "我家里有四口人。",
+          "audio": "practice/dialogues/grade6b/grade6b_unit1_project_time_c_line14.mp3"
+        }
+      ]
+    }
+  ]
+}

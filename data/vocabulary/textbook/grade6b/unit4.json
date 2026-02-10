@@ -1,0 +1,68 @@
+{
+  "subCategory": "六年级下册 Unit 4",
+  "words": [
+    {
+      "word": "talk about",
+      "phonetic": "/tɔːk əˈbaʊt/",
+      "translation": "谈论",
+      "word_audio": "practice/textbook/grade6b/words/u4_talk-about.mp3",
+      "sentence": "Bill and Ted are talking about their weekend plans.",
+      "sentence_translation": "Bill 和 Ted 正在谈论他们的周末计划。",
+      "sentence_audio": "practice/textbook/grade6b/sentences/u4_talk-about.mp3"
+    },
+    {
+      "word": "hockey",
+      "phonetic": "/ˈhɒki/",
+      "translation": "曲棍球；冰上曲棍球",
+      "word_audio": "practice/textbook/grade6b/words/u4_hockey.mp3",
+      "sentence": "Ted is good at hockey.",
+      "sentence_translation": "Ted 很擅长曲棍球。",
+      "sentence_audio": "practice/textbook/grade6b/sentences/u4_hockey.mp3"
+    },
+    {
+      "word": "together",
+      "phonetic": "/təˈɡeðə/",
+      "translation": "一起",
+      "word_audio": "practice/textbook/grade6b/words/u4_together.mp3",
+      "sentence": "They often do chores together at home.",
+      "sentence_translation": "他们经常在家一起做家务。",
+      "sentence_audio": "practice/textbook/grade6b/sentences/u4_together.mp3"
+    },
+    {
+      "word": "special",
+      "phonetic": "/ˈspeʃəl/",
+      "translation": "特殊；特别",
+      "word_audio": "practice/textbook/grade6b/words/u4_special.mp3",
+      "sentence": "It was a special weekend for Sherry.",
+      "sentence_translation": "对 Sherry 来说那是一个特别的周末。",
+      "sentence_audio": "practice/textbook/grade6b/sentences/u4_special.mp3"
+    },
+    {
+      "word": "beaver",
+      "phonetic": "/ˈbiːvə/",
+      "translation": "海（河）狸",
+      "word_audio": "practice/textbook/grade6b/words/u4_beaver.mp3",
+      "sentence": "We saw a beaver in the nature show.",
+      "sentence_translation": "我们在自然节目里看到了海狸。",
+      "sentence_audio": "practice/textbook/grade6b/sentences/u4_beaver.mp3"
+    },
+    {
+      "word": "raccoon",
+      "phonetic": "/rəˈkuːn/",
+      "translation": "浣熊",
+      "word_audio": "practice/textbook/grade6b/words/u4_raccoon.mp3",
+      "sentence": "The raccoon is looking for food in the forest.",
+      "sentence_translation": "那只浣熊正在森林里找食物。",
+      "sentence_audio": "practice/textbook/grade6b/sentences/u4_raccoon.mp3"
+    },
+    {
+      "word": "moose",
+      "phonetic": "/muːs/",
+      "translation": "北美麋；驼鹿",
+      "word_audio": "practice/textbook/grade6b/words/u4_moose.mp3",
+      "sentence": "A moose is a very big animal.",
+      "sentence_translation": "驼鹿是一种非常大的动物。",
+      "sentence_audio": "practice/textbook/grade6b/sentences/u4_moose.mp3"
+    }
+  ]
+}

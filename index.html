@@ -1,0 +1,711 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+    <meta http-equiv="Pragma" content="no-cache">
+    <meta http-equiv="Expires" content="0">
+    <title>小黑猫学英语</title>
+    <meta name="description" content="儿童英语单词卡打卡学习应用">
+    <meta name="keywords" content="英语学习,单词卡片,打卡,儿童英语">
+    <script>
+        window.__APP_VERSION = '20260210-fix14';
+        (function forceVersionQuery() {
+            try {
+                var u = new URL(window.location.href);
+                if (u.searchParams.get('v') !== window.__APP_VERSION) {
+                    u.searchParams.set('v', window.__APP_VERSION);
+                    window.location.replace(u.toString());
+                }
+            } catch (e) {
+                // ignore and continue
+            }
+        })();
+    </script>
+
+    <!-- 1. 核心库 (本地加载，解决国内访问问题) -->
+    <script src="vendor/react.production.min.js"></script>
+    <script src="vendor/react-dom.production.min.js"></script>
+    <!-- Babel 已移除，使用预编译 bundle -->
+
+    <!-- 2. 样式 - Tailwind (本地加载) -->
+    <script src="vendor/tailwind.js"></script>
+    <link href="vendor/fontawesome/css/all.min.css" rel="stylesheet">
+    <!-- 设计字体 -->
+    <style>
+        /* 本地字体加载 */
+        @font-face {
+            font-family: 'Baloo 2';
+            src: url('vendor/fonts/baloo2.woff2') format('woff2');
+            font-weight: 500 800;
+            font-display: swap;
+        }
+
+        @font-face {
+            font-family: 'Nunito';
+            src: url('vendor/fonts/nunito.woff2') format('woff2');
+            font-weight: 600 800;
+            font-display: swap;
+        }
+
+        :root {
+            --font-display: "Baloo 2", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+            --font-body: "Nunito", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+        }
+    </style>
+
+    <!-- 3. Sophisticated Playground 设计系统 -->
+    <style type="text/tailwindcss">
+        @layer theme {
+            :root {
+                --bg-canvas: #f7f5ff;
+                --bg-soft: #fff8ef;
+                --surface: #ffffff;
+                --accent-primary: #5f7bff;
+                --accent-primary-strong: #4a65db;
+                --accent-secondary: #2ecfa2;
+                --accent-tertiary: #ffb655;
+                --accent-blue: #4cc7f4;
+                --accent-pink: #ff8eb3;
+                --accent-lime: #9ad95e;
+
+                --text-main: #202a4a;
+                --text-muted: #647292;
+                --text-soft: #90a0c4;
+
+                --border-soft: #dfe6ff;
+                --border-strong: #c8d2f4;
+                --border-accent: #ffd9ab;
+
+                --shadow-float: 0 18px 42px -20px rgba(96, 123, 255, 0.42);
+                --shadow-soft: 0 10px 26px -16px rgba(32, 42, 74, 0.22);
+                --shadow-card: 0 28px 56px -34px rgba(96, 123, 255, 0.42);
+
+                --radius-organic: 30px;
+                --radius-button: 20px;
+            }
+        }
+
+        @layer base {
+            * {
+                box-sizing: border-box;
+            }
+
+            body {
+                font-family: var(--font-body);
+                color: var(--text-main);
+                min-height: 100vh;
+                overflow-x: hidden;
+                background-color: var(--bg-canvas);
+                background-image:
+                    radial-gradient(circle at 7% 9%, rgba(255, 182, 85, 0.24) 0, transparent 37%),
+                    radial-gradient(circle at 94% 10%, rgba(95, 123, 255, 0.2) 0, transparent 35%),
+                    radial-gradient(circle at 87% 92%, rgba(46, 207, 162, 0.2) 0, transparent 34%),
+                    radial-gradient(circle at 6% 88%, rgba(76, 199, 244, 0.2) 0, transparent 31%),
+                    linear-gradient(180deg, rgba(255, 255, 255, 0.4), rgba(255, 255, 255, 0));
+            }
+
+            h1,
+            h2,
+            h3,
+            h4,
+            h5,
+            h6 {
+                font-family: var(--font-display);
+                font-weight: 800;
+                line-height: 1.18;
+                letter-spacing: 0.01em;
+            }
+
+            button,
+            [role='button'] {
+                cursor: pointer;
+                transition: transform 0.18s ease, box-shadow 0.2s ease, background-color 0.2s ease, border-color 0.2s ease;
+            }
+
+            :focus-visible {
+                outline: 3px solid rgba(95, 123, 255, 0.42);
+                outline-offset: 2px;
+            }
+
+            @media (prefers-reduced-motion: reduce) {
+                *,
+                *::before,
+                *::after {
+                    animation: none !important;
+                    transition: none !important;
+                    scroll-behavior: auto !important;
+                }
+            }
+        }
+
+        @layer components {
+            .shadow-float {
+                box-shadow: var(--shadow-float);
+            }
+
+            .shadow-soft {
+                box-shadow: var(--shadow-soft);
+            }
+
+            .shadow-card {
+                box-shadow: var(--shadow-card);
+            }
+
+            .ipad-wrapper {
+                @apply flex items-center justify-center min-h-screen md:p-8;
+                background: linear-gradient(145deg, #f9f6ff 0%, #f4fbff 100%);
+            }
+
+            .ipad-container {
+                @apply bg-[var(--bg-canvas)] relative overflow-hidden flex flex-col;
+                width: 100%;
+                max-width: 1040px;
+                height: clamp(620px, 98vh, 920px);
+                border-radius: 44px;
+                box-shadow: 0 48px 90px -36px rgba(64, 77, 126, 0.35);
+                border: 1px solid rgba(188, 201, 245, 0.8);
+            }
+
+            .ipad-status-bar {
+                @apply flex justify-between items-center px-8 py-2 text-[10px] font-black text-[var(--text-muted)] opacity-40 select-none;
+            }
+
+            .ipad-home-indicator {
+                @apply w-32 h-1 rounded-full mx-auto mb-2;
+                background: rgba(100, 114, 146, 0.15);
+            }
+
+            .ipad-content {
+                @apply flex-1 overflow-y-auto custom-scrollbar p-6;
+            }
+
+            .practice-shell {
+                @apply w-full max-w-4xl mx-auto relative flex flex-col gap-1.5;
+                height: 100%;
+                min-height: 0;
+                max-height: 100%;
+                padding: calc(env(safe-area-inset-top) + 4px) 8px calc(env(safe-area-inset-bottom) + 4px) 8px;
+                overscroll-behavior: contain;
+                touch-action: manipulation;
+                overflow: hidden;
+            }
+
+            .practice-content {
+                @apply flex-1 min-h-0 flex flex-col overflow-hidden pb-1;
+            }
+
+            .practice-scroll {
+                @apply flex-1 min-h-0 overflow-y-auto custom-scrollbar pb-2;
+            }
+
+            .practice-exit-btn {
+                @apply p-3 rounded-2xl flex items-center justify-center w-12 h-12 min-w-[48px] min-h-[48px] mb-1;
+                background: rgba(255, 255, 255, 0.98);
+                border: 2px solid var(--border-soft);
+                box-shadow: var(--shadow-soft);
+                position: fixed;
+                top: calc(env(safe-area-inset-top) + 14px);
+                right: calc(env(safe-area-inset-right) + 14px);
+                left: auto;
+                z-index: 1600;
+                pointer-events: auto;
+                touch-action: manipulation;
+                -webkit-tap-highlight-color: transparent;
+                -webkit-touch-callout: none;
+                user-select: none;
+                transform: translateZ(0);
+                will-change: transform;
+            }
+
+            .practice-exit-btn::after {
+                content: "";
+                position: absolute;
+                inset: -10px;
+            }
+
+            .phase-strip {
+                @apply flex items-center gap-1.5 mb-1 overflow-x-auto custom-scrollbar;
+                white-space: nowrap;
+                -webkit-overflow-scrolling: touch;
+            }
+
+            .phase-chip {
+                @apply min-h-[42px] px-3.5 py-1.5 rounded-[18px] flex items-center gap-1.5 text-xs font-black border-2 shrink-0;
+                background: rgba(255, 255, 255, 0.9);
+                color: var(--text-muted);
+                border-color: var(--border-soft);
+                box-shadow: 0 8px 18px -14px rgba(55, 76, 148, 0.36);
+            }
+
+            .phase-chip-active {
+                @apply text-white border-transparent;
+                box-shadow: 0 10px 20px -14px rgba(31, 42, 74, 0.5);
+            }
+
+            .phase-chip-done {
+                @apply border-transparent;
+                background: linear-gradient(135deg, #c8f8e8 0%, #b7efde 100%);
+                color: #059669;
+            }
+
+            .phase-chip-idle {
+                background: rgba(255, 255, 255, 0.95);
+                color: var(--text-muted);
+                border-color: var(--border-soft);
+            }
+
+            .phase-connector {
+                @apply w-3.5 h-1 rounded-full;
+                background: #d6def8;
+            }
+
+            .phase-connector-done {
+                background: #2ecfa2;
+            }
+
+            .progress-panel {
+                @apply w-full max-w-3xl mx-auto mb-1 px-1;
+            }
+
+            .progress-head {
+                @apply flex justify-between items-end mb-1;
+            }
+
+            .progress-label {
+                @apply text-xs font-black uppercase tracking-widest;
+                color: var(--text-muted);
+            }
+
+            .status-pills {
+                @apply flex gap-2;
+            }
+
+            .status-pill {
+                @apply px-2 py-0.5 rounded-lg text-[10px] font-black border;
+            }
+
+            .status-pill-ok {
+                @apply border-[#a6e9d1];
+                background: #d9f9ec;
+                color: #059669;
+            }
+
+            .status-pill-bad {
+                @apply border-[#ffd1cf];
+                background: #fff2f2;
+                color: #ef4444;
+            }
+
+            .progress-track {
+                @apply h-3 rounded-full overflow-hidden border;
+                border-color: var(--border-soft);
+                background: rgba(255, 255, 255, 0.85);
+                box-shadow: inset 0 2px 7px rgba(58, 73, 122, 0.12);
+            }
+
+            .progress-fill {
+                @apply h-full transition-all duration-500 ease-out;
+                background: linear-gradient(90deg, var(--accent-primary) 0%, #8f9dff 70%, #a5b1ff 100%);
+            }
+
+            .control-dock {
+                @apply w-full rounded-[22px] px-2 py-2 sticky bottom-0 z-20 shrink-0;
+                background: rgba(255, 255, 255, 0.93);
+                border: 2px solid var(--border-soft);
+                box-shadow: var(--shadow-soft);
+                backdrop-filter: blur(10px);
+            }
+
+            .bento-card {
+                @apply p-4 md:p-5 relative overflow-hidden;
+                background: rgba(255, 255, 255, 0.95);
+                border-radius: var(--radius-organic);
+                box-shadow: var(--shadow-soft);
+                border: 2px solid var(--border-soft);
+            }
+
+            .bento-card::before {
+                content: '';
+                @apply absolute -top-10 -right-10 w-32 h-32 rounded-full pointer-events-none;
+                opacity: 0.08;
+                background: linear-gradient(135deg, var(--accent-primary), var(--accent-pink), var(--accent-secondary));
+            }
+
+            .bento-card:active {
+                transform: scale(0.985);
+                box-shadow: var(--shadow-card);
+                border-color: var(--border-accent);
+            }
+
+            .btn-playful {
+                @apply text-white px-8 py-4 rounded-3xl font-extrabold flex items-center justify-center gap-2;
+                font-family: var(--font-display);
+                background: linear-gradient(135deg, var(--accent-primary) 0%, #8899ff 100%);
+                box-shadow: 0 8px 0 var(--accent-primary-strong), 0 14px 26px -6px rgba(95, 123, 255, 0.35);
+                position: relative;
+                top: 0;
+            }
+
+            .btn-playful:active {
+                top: 4px;
+                box-shadow: 0 2px 0 var(--accent-primary-strong), 0 8px 16px -8px rgba(95, 123, 255, 0.35);
+                transform: scale(0.97);
+            }
+
+            .btn-playful:disabled {
+                @apply opacity-55 cursor-not-allowed pointer-events-none;
+                top: 0;
+                box-shadow: 0 5px 0 #b8c1ec, 0 10px 18px -10px rgba(96, 123, 255, 0.3);
+            }
+
+            .btn-record {
+                @apply text-white rounded-2xl font-extrabold flex items-center justify-center gap-2;
+                background: linear-gradient(135deg, #5f7bff 0%, #7b8fff 100%);
+                box-shadow: 0 4px 0 #455fd8, 0 10px 18px -10px rgba(66, 87, 180, 0.48);
+                transition: transform 140ms ease, box-shadow 140ms ease;
+            }
+
+            .btn-record:active {
+                transform: translateY(2px);
+                box-shadow: 0 2px 0 #455fd8, 0 6px 12px -10px rgba(66, 87, 180, 0.45);
+            }
+
+            .btn-record:disabled {
+                @apply opacity-55 cursor-not-allowed pointer-events-none;
+                box-shadow: 0 3px 0 #b8c1ec, 0 8px 14px -12px rgba(96, 123, 255, 0.32);
+            }
+
+            .tap-shake:active {
+                animation: shake 0.2s ease-in-out;
+            }
+
+            .tap-scale:active {
+                transform: scale(0.93);
+            }
+
+            .btn-tertiary {
+                @apply px-5 py-3 rounded-2xl font-bold text-white flex items-center justify-center gap-2;
+                font-family: var(--font-display);
+                background: linear-gradient(135deg, var(--accent-tertiary) 0%, #ffd27f 100%);
+                box-shadow: 0 6px 0 #d58b1a, 0 12px 18px -8px rgba(255, 182, 85, 0.44);
+                top: 0;
+                position: relative;
+            }
+
+            .btn-tertiary:active {
+                top: 4px;
+                box-shadow: 0 2px 0 #d58b1a, 0 8px 12px -8px rgba(255, 182, 85, 0.44);
+                transform: scale(0.96);
+            }
+
+            .btn-ghost {
+                @apply p-3 rounded-2xl flex items-center justify-center transition-colors;
+                background: rgba(255, 255, 255, 0.96);
+                border: 2px solid var(--border-soft);
+                box-shadow: var(--shadow-soft);
+            }
+
+            .btn-ghost:active {
+                transform: scale(0.9);
+                background-color: #f4f6ff;
+            }
+
+            @keyframes float {
+                0%,
+                100% {
+                    transform: translateY(0);
+                }
+
+                50% {
+                    transform: translateY(-8px);
+                }
+            }
+
+            .animate-float {
+                animation: float 4s ease-in-out infinite;
+            }
+
+            @keyframes bounce-in {
+                0% {
+                    transform: scale(0.3);
+                    opacity: 0;
+                }
+
+                50% {
+                    transform: scale(1.05);
+                }
+
+                70% {
+                    transform: scale(0.9);
+                }
+
+                100% {
+                    transform: scale(1);
+                    opacity: 1;
+                }
+            }
+
+            .animate-bounce-in {
+                animation: bounce-in 0.55s cubic-bezier(0.34, 1.56, 0.64, 1);
+            }
+
+            @keyframes fade-in {
+                from {
+                    opacity: 0;
+                    transform: translateY(12px);
+                }
+
+                to {
+                    opacity: 1;
+                    transform: translateY(0);
+                }
+            }
+
+            .animate-fade-in {
+                animation: fade-in 0.38s ease-out;
+            }
+
+            @keyframes shake {
+                0%,
+                100% {
+                    transform: translateX(0);
+                }
+
+                10%,
+                30%,
+                50%,
+                70%,
+                90% {
+                    transform: translateX(-5px);
+                }
+
+                20%,
+                40%,
+                60%,
+                80% {
+                    transform: translateX(5px);
+                }
+            }
+
+            .animate-shake {
+                animation: shake 0.5s ease-in-out;
+            }
+
+            .custom-scrollbar::-webkit-scrollbar {
+                width: 6px;
+                height: 6px;
+            }
+
+            .custom-scrollbar::-webkit-scrollbar-track {
+                background: transparent;
+            }
+
+            .custom-scrollbar::-webkit-scrollbar-thumb {
+                background: rgba(129, 140, 248, 0.35);
+                border-radius: 999px;
+            }
+
+            .custom-scrollbar::-webkit-scrollbar-thumb:hover {
+                background: rgba(95, 123, 255, 0.52);
+            }
+
+            @keyframes confetti-explode {
+                0% {
+                    transform: translate(0, 0) scale(0) rotate(0deg);
+                    opacity: 0;
+                }
+
+                10% {
+                    opacity: 1;
+                    transform: translate(0, 0) scale(1) rotate(0deg);
+                }
+
+                100% {
+                    transform: translate(var(--tx), var(--ty)) scale(0.5) rotate(720deg);
+                    opacity: 0;
+                }
+            }
+
+            .confetti {
+                position: fixed;
+                top: 50%;
+                left: 50%;
+                width: 10px;
+                height: 10px;
+                z-index: 999;
+                pointer-events: none;
+                animation: confetti-explode 3s ease-out forwards;
+            }
+
+            .card-flip {
+                perspective: 1200px;
+            }
+
+            .card-flip-inner {
+                transform-style: preserve-3d;
+                transition: transform 0.6s cubic-bezier(0.34, 1.56, 0.64, 1);
+            }
+
+            .card-front,
+            .card-back {
+                backface-visibility: hidden;
+                -webkit-backface-visibility: hidden;
+            }
+
+            .card-back {
+                transform: rotateY(180deg);
+            }
+
+            /* 评分弹出动画 - Duolingo 风格 */
+            @keyframes score-pop {
+                0% { transform: scale(0.3); opacity: 0; }
+                50% { transform: scale(1.08); }
+                75% { transform: scale(0.95); }
+                100% { transform: scale(1); opacity: 1; }
+            }
+
+            .animate-score-pop {
+                animation: score-pop 0.5s cubic-bezier(0.34, 1.56, 0.64, 1) forwards;
+            }
+
+            @keyframes star-pop {
+                0% { transform: scale(0); opacity: 0; }
+                60% { transform: scale(1.3); }
+                100% { transform: scale(1); opacity: 1; }
+            }
+
+            .animate-star-pop {
+                animation: star-pop 0.3s cubic-bezier(0.34, 1.56, 0.64, 1) forwards;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div id="root"></div>
+
+    <!-- ✨ --- FINAL SCRIPT LOADING ORDER --- ✨ -->
+
+    <!-- STEP A: Load ALL vocabulary data -->
+    <script src="./data/vocabulary/exam_points/01_verb_infinitive.js"></script>
+    <script src="./data/vocabulary/exam_points/02_to_do_infinitive.js"></script>
+    <script src="./data/vocabulary/exam_points/03_verb_ing.js"></script>
+    <script src="./data/vocabulary/exam_points/04_simple_present.js"></script>
+    <script src="./data/vocabulary/exam_points/05_present_continuous.js"></script>
+    <script src="./data/vocabulary/exam_points/06_simple_past.js"></script>
+    <script src="./data/vocabulary/exam_points/07_simple_future.js"></script>
+    <script src="./data/vocabulary/exam_points/08_some_any.js"></script>
+    <script src="./data/vocabulary/exam_points/09_and_or.js"></script>
+    <script src="./data/vocabulary/exam_points/10_prepositions.js"></script>
+    <script src="./data/vocabulary/exam_points/11_there_be.js"></script>
+    <script src="./data/vocabulary/exam_points/12_imperative_sentences.js"></script>
+    <script src="./data/vocabulary/exam_points/13_special_plurals.js"></script>
+    <script src="./data/vocabulary/exam_points/14_uncountable_nouns.js"></script>
+    <script src="./data/vocabulary/exam_points/15_too_either.js"></script>
+    <script src="./data/vocabulary/exam_points/16_wh_questions.js"></script>
+    <!-- Catalog Definition -->
+    <script src="./data/catalog.js"></script>
+    <script src="./data/index.js"></script>
+    <script src="./data/rewards.js"></script>
+    <script src="./utils/dialogueManifestLoader.js"></script>
+
+    <!-- STEP B: Generate initial progress data from the loaded vocabulary -->
+    <script>
+        let initialLearningProgress = [];
+        window.__bootstrapReady = false;
+
+        // 超时辅助函数 - 5秒后自动放弃（并行加载通常更快，但网络差时需要更多时间）
+        const withTimeout = (promise, ms = 5000) => {
+            return Promise.race([
+                promise,
+                new Promise((_, reject) => setTimeout(() => reject(new Error('timeout')), ms))
+            ]);
+        };
+
+        window.__dataBootstrapPromise = (async () => {
+            const startTime = Date.now();
+            try {
+                // 教材词库加载 - 2秒超时
+                try {
+                    if (typeof window.loadTextbookVocabularyFromRegistry === 'function') {
+                        await withTimeout(window.loadTextbookVocabularyFromRegistry());
+                    }
+                } catch (e) {
+                    console.warn('[Bootstrap] 教材词库加载跳过:', e.message);
+                }
+
+                // 对话数据加载 - 2秒超时
+                try {
+                    if (window.DialogueManifestLoader) {
+                        await withTimeout(window.DialogueManifestLoader.loadFromManifest('./data/manifest/dialogue-manifest.json'));
+                    }
+                } catch (e) {
+                    console.warn('[Bootstrap] 对话数据加载跳过:', e.message);
+                }
+
+                if (typeof vocabularyByCategory !== 'undefined') {
+                    for (const category in vocabularyByCategory) {
+                        vocabularyByCategory[category].forEach(subCategory => {
+                            if (subCategory.words && Array.isArray(subCategory.words)) {
+                                subCategory.words.forEach(word => {
+                                    initialLearningProgress.push({
+                                        word_id: word.id, word: word.word, translation: word.translation, phonetic: word.phonetic, word_audio: word.word_audio,
+                                        sentence: word.sentence, sentence_translation: word.sentence_translation, sentence_audio: word.sentence_audio,
+                                        mastery_level: 0, mastered: false, word_success_count: 0, sentence_success_count: 0, last_practice_date: null,
+                                        main_category: category, sub_category: subCategory.subCategory
+                                    });
+                                });
+                            }
+                        });
+                    }
+                }
+            } catch (e) {
+                console.error('[Bootstrap] 初始化学习进度失败:', e);
+            } finally {
+                console.log(`[Bootstrap] 完成，耗时 ${Date.now() - startTime}ms`);
+                window.__bootstrapReady = true;
+            }
+        })();
+    </script>
+
+    <!-- STEP C: Load Pre-compiled App Bundle (替代 Babel 编译) -->
+    <script src="./app-config.js?v=20260210-fix16"></script>
+    <script src="./dist/app.bundle.js?v=20260210-fix16"></script>
+
+    <!-- STEP D: Start App (无需等待 Babel 编译) -->
+    <script>
+        // 等待关键依赖就绪后启动应用
+        let waitCount = 0;
+        const startApp = () => {
+            waitCount++;
+            const deps = {
+                bootstrapReady: !!window.__bootstrapReady,
+                DataService: !!window.DataService,
+                vocabularyByCategory: !!window.vocabularyByCategory,
+                App: !!window.App,
+                AudioService: !!window.AudioService
+            };
+
+            if (deps.bootstrapReady && deps.DataService && deps.vocabularyByCategory && deps.App && deps.AudioService) {
+                console.log("✅ All dependencies ready, starting app...");
+                const root = ReactDOM.createRoot(document.getElementById('root'));
+                root.render(
+                    React.createElement(ErrorBoundary, null,
+                        React.createElement(App, null)
+                    )
+                );
+            } else {
+                if (waitCount % 50 === 0) {
+                    console.log("⏳ Missing dependencies:", Object.entries(deps).filter(([k, v]) => !v).map(([k]) => k).join(', '));
+                }
+                setTimeout(startApp, 50);
+            }
+        };
+        startApp();
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,401 @@
+{
+  "subCategory": "小学必背单词 饮食 (Food & Drink)",
+  "words": [
+    {
+      "word": "breakfast",
+      "phonetic": "/'brekfəst/",
+      "translation": "早餐",
+      "word_audio": "practice/primary_required/words/07-food-drink-breakfast.mp3",
+      "sentence": "Breakfast is good for your health.",
+      "sentence_translation": "早餐对你的健康有好处。",
+      "sentence_audio": "practice/primary_required/sentences/07-food-drink-breakfast.mp3"
+    },
+    {
+      "word": "lunch",
+      "phonetic": "/lʌntʃ/",
+      "translation": "午餐",
+      "word_audio": "practice/primary_required/words/07-food-drink-lunch.mp3",
+      "sentence": "I ate noodles for lunch today.",
+      "sentence_translation": "我今天午餐吃的面条。",
+      "sentence_audio": "practice/primary_required/sentences/07-food-drink-lunch.mp3"
+    },
+    {
+      "word": "dinner",
+      "phonetic": "/'dɪnə(r)/",
+      "translation": "晚餐",
+      "word_audio": "practice/primary_required/words/07-food-drink-dinner.mp3",
+      "sentence": "Dinner's ready!",
+      "sentence_translation": "晚餐准备好了！",
+      "sentence_audio": "practice/primary_required/sentences/07-food-drink-dinner.mp3"
+    },
+    {
+      "word": "egg",
+      "phonetic": "/eg/",
+      "translation": "鸡蛋",
+      "word_audio": "practice/primary_required/words/07-food-drink-egg.mp3",
+      "sentence": "Give me an egg, please.",
+      "sentence_translation": "请给我一个鸡蛋。",
+      "sentence_audio": "practice/primary_required/sentences/07-food-drink-egg.mp3"
+    },
+    {
+      "word": "rice",
+      "phonetic": "/raɪs/",
+      "translation": "米饭",
+      "word_audio": "practice/primary_required/words/07-food-drink-rice.mp3",
+      "sentence": "Eat some rice.",
+      "sentence_translation": "吃些米饭吧。",
+      "sentence_audio": "practice/primary_required/sentences/07-food-drink-rice.mp3"
+    },
+    {
+      "word": "cake",
+      "phonetic": "/keɪk/",
+      "translation": "蛋糕",
+      "word_audio": "practice/primary_required/words/07-food-drink-cake.mp3",
+      "sentence": "Cut the cake.",
+      "sentence_translation": "切蛋糕。",
+      "sentence_audio": "practice/primary_required/sentences/07-food-drink-cake.mp3"
+    },
+    {
+      "word": "bread",
+      "phonetic": "/bred/",
+      "translation": "面包",
+      "word_audio": "practice/primary_required/words/07-food-drink-bread.mp3",
+      "sentence": "I'd like some soup and bread.",
+      "sentence_translation": "我想要一些汤和面包。",
+      "sentence_audio": "practice/primary_required/sentences/07-food-drink-bread.mp3"
+    },
+    {
+      "word": "jam",
+      "phonetic": "/dʒæm/",
+      "translation": "果酱",
+      "word_audio": "practice/primary_required/words/07-food-drink-jam.mp3",
+      "sentence": "Would you like some jam?",
+      "sentence_translation": "你想要些果酱吗？",
+      "sentence_audio": "practice/primary_required/sentences/07-food-drink-jam.mp3"
+    },
+    {
+      "word": "biscuit",
+      "phonetic": "/'bɪskɪt/",
+      "translation": "饼干",
+      "word_audio": "practice/primary_required/words/07-food-drink-biscuit.mp3",
+      "sentence": "Eat some biscuits.",
+      "sentence_translation": "吃些饼干吧。",
+      "sentence_audio": "practice/primary_required/sentences/07-food-drink-biscuit.mp3"
+    },
+    {
+      "word": "sausage",
+      "phonetic": "/'sɒsɪdʒ/",
+      "translation": "香肠",
+      "word_audio": "practice/primary_required/words/07-food-drink-sausage.mp3",
+      "sentence": "A sausage, please.",
+      "sentence_translation": "请给我一根香肠。",
+      "sentence_audio": "practice/primary_required/sentences/07-food-drink-sausage.mp3"
+    },
+    {
+      "word": "sandwich",
+      "phonetic": "/'sænwɪtʃ/",
+      "translation": "三明治",
+      "word_audio": "practice/primary_required/words/07-food-drink-sandwich.mp3",
+      "sentence": "How much is a sandwich?",
+      "sentence_translation": "一个三明治多少钱？",
+      "sentence_audio": "practice/primary_required/sentences/07-food-drink-sandwich.mp3"
+    },
+    {
+      "word": "dumpling",
+      "phonetic": "/'dʌmplɪŋ/",
+      "translation": "饺子",
+      "word_audio": "practice/primary_required/words/07-food-drink-dumpling.mp3",
+      "sentence": "Let's have some dumplings.",
+      "sentence_translation": "让我们吃些饺子吧。",
+      "sentence_audio": "practice/primary_required/sentences/07-food-drink-dumpling.mp3"
+    },
+    {
+      "word": "French fries",
+      "phonetic": "/frentʃ fraɪz/",
+      "translation": "炸薯条",
+      "word_audio": "practice/primary_required/words/07-food-drink-french-fries.mp3",
+      "sentence": "The French fries are delicious.",
+      "sentence_translation": "炸薯条很美味。",
+      "sentence_audio": "practice/primary_required/sentences/07-food-drink-french-fries.mp3"
+    },
+    {
+      "word": "meat",
+      "phonetic": "/mi:t/",
+      "translation": "肉",
+      "word_audio": "practice/primary_required/words/07-food-drink-meat.mp3",
+      "sentence": "My mother is cooking eggs and meat.",
+      "sentence_translation": "我妈妈正在煮鸡蛋和肉。",
+      "sentence_audio": "practice/primary_required/sentences/07-food-drink-meat.mp3"
+    },
+    {
+      "word": "chicken",
+      "phonetic": "/'tʃɪkɪn/",
+      "translation": "鸡肉",
+      "word_audio": "practice/primary_required/words/07-food-drink-chicken.mp3",
+      "sentence": "My favourite food is chicken.",
+      "sentence_translation": "我最喜欢的食物是鸡肉。",
+      "sentence_audio": "practice/primary_required/sentences/07-food-drink-chicken.mp3"
+    },
+    {
+      "word": "mutton",
+      "phonetic": "/'mʌtn/",
+      "translation": "羊肉",
+      "word_audio": "practice/primary_required/words/07-food-drink-mutton.mp3",
+      "sentence": "Some people don't like mutton.",
+      "sentence_translation": "一些人不喜欢羊肉。",
+      "sentence_audio": "practice/primary_required/sentences/07-food-drink-mutton.mp3"
+    },
+    {
+      "word": "beef",
+      "phonetic": "/bi:f/",
+      "translation": "牛肉",
+      "word_audio": "practice/primary_required/words/07-food-drink-beef.mp3",
+      "sentence": "There is some beef in the fridge.",
+      "sentence_translation": "冰箱里有一些牛肉。",
+      "sentence_audio": "practice/primary_required/sentences/07-food-drink-beef.mp3"
+    },
+    {
+      "word": "pork",
+      "phonetic": "/pɔ:k/",
+      "translation": "猪肉",
+      "word_audio": "practice/primary_required/words/07-food-drink-pork.mp3",
+      "sentence": "Can I eat some pork?",
+      "sentence_translation": "我能吃些猪肉吗？",
+      "sentence_audio": "practice/primary_required/sentences/07-food-drink-pork.mp3"
+    },
+    {
+      "word": "fish",
+      "phonetic": "/fɪʃ/",
+      "translation": "鱼肉",
+      "word_audio": "practice/primary_required/words/07-food-drink-fish.mp3",
+      "sentence": "I want to eat some fish.",
+      "sentence_translation": "我想吃些鱼肉。",
+      "sentence_audio": "practice/primary_required/sentences/07-food-drink-fish.mp3"
+    },
+    {
+      "word": "hamburger",
+      "phonetic": "/'hæmbɜ:gə(r)/",
+      "translation": "汉堡包",
+      "word_audio": "practice/primary_required/words/07-food-drink-hamburger.mp3",
+      "sentence": "I'd like a chicken hamburger.",
+      "sentence_translation": "我想要一个鸡肉汉堡包。",
+      "sentence_audio": "practice/primary_required/sentences/07-food-drink-hamburger.mp3"
+    },
+    {
+      "word": "hot dog",
+      "phonetic": "/hɒt dɒg/",
+      "translation": "热狗",
+      "word_audio": "practice/primary_required/words/07-food-drink-hot-dog.mp3",
+      "sentence": "I want a hot dog.",
+      "sentence_translation": "我想要一个热狗。",
+      "sentence_audio": "practice/primary_required/sentences/07-food-drink-hot-dog.mp3"
+    },
+    {
+      "word": "noodles",
+      "phonetic": "/'nu:dlz/",
+      "translation": "面条",
+      "word_audio": "practice/primary_required/words/07-food-drink-noodles.mp3",
+      "sentence": "Try chopsticks for noodles.",
+      "sentence_translation": "试着用筷子吃面条。",
+      "sentence_audio": "practice/primary_required/sentences/07-food-drink-noodles.mp3"
+    },
+    {
+      "word": "soup",
+      "phonetic": "/su:p/",
+      "translation": "汤",
+      "word_audio": "practice/primary_required/words/07-food-drink-soup.mp3",
+      "sentence": "Would you like some soup?",
+      "sentence_translation": "你想要一些汤吗？",
+      "sentence_audio": "practice/primary_required/sentences/07-food-drink-soup.mp3"
+    },
+    {
+      "word": "salad",
+      "phonetic": "/'sæləd/",
+      "translation": "沙拉",
+      "word_audio": "practice/primary_required/words/07-food-drink-salad.mp3",
+      "sentence": "Make a salad.",
+      "sentence_translation": "做一份沙拉吧。",
+      "sentence_audio": "practice/primary_required/sentences/07-food-drink-salad.mp3"
+    },
+    {
+      "word": "milk",
+      "phonetic": "/mɪlk/",
+      "translation": "牛奶",
+      "word_audio": "practice/primary_required/words/07-food-drink-milk.mp3",
+      "sentence": "Can I have some milk?",
+      "sentence_translation": "我能喝些牛奶吗？",
+      "sentence_audio": "practice/primary_required/sentences/07-food-drink-milk.mp3"
+    },
+    {
+      "word": "water",
+      "phonetic": "/'wɔ:tə(r)/",
+      "translation": "水",
+      "word_audio": "practice/primary_required/words/07-food-drink-water.mp3",
+      "sentence": "Drink some water.",
+      "sentence_translation": "喝些水吧。",
+      "sentence_audio": "practice/primary_required/sentences/07-food-drink-water.mp3"
+    },
+    {
+      "word": "ice cream",
+      "phonetic": "/aɪs kri:m/",
+      "translation": "冰淇淋",
+      "word_audio": "practice/primary_required/words/07-food-drink-ice-cream.mp3",
+      "sentence": "I love ice cream.",
+      "sentence_translation": "我喜欢冰淇淋。",
+      "sentence_audio": "practice/primary_required/sentences/07-food-drink-ice-cream.mp3"
+    },
+    {
+      "word": "cola",
+      "phonetic": "/'kəʊlə/",
+      "translation": "可乐",
+      "word_audio": "practice/primary_required/words/07-food-drink-cola.mp3",
+      "sentence": "A cola, please.",
+      "sentence_translation": "请给我一杯可乐。",
+      "sentence_audio": "practice/primary_required/sentences/07-food-drink-cola.mp3"
+    },
+    {
+      "word": "juice",
+      "phonetic": "/dʒu:s/",
+      "translation": "果汁",
+      "word_audio": "practice/primary_required/words/07-food-drink-juice.mp3",
+      "sentence": "I like orange juice best.",
+      "sentence_translation": "我最喜欢橙汁。",
+      "sentence_audio": "practice/primary_required/sentences/07-food-drink-juice.mp3"
+    },
+    {
+      "word": "tea",
+      "phonetic": "/ti:/",
+      "translation": "茶；茶叶",
+      "word_audio": "practice/primary_required/words/07-food-drink-tea.mp3",
+      "sentence": "I'm thirsty. I'd like some tea.",
+      "sentence_translation": "我渴了。我想喝些茶。",
+      "sentence_audio": "practice/primary_required/sentences/07-food-drink-tea.mp3"
+    },
+    {
+      "word": "coffee",
+      "phonetic": "/'kɒfi/",
+      "translation": "咖啡",
+      "word_audio": "practice/primary_required/words/07-food-drink-coffee.mp3",
+      "sentence": "Don't drink too much coffee, Mike.",
+      "sentence_translation": "迈克，别喝太多咖啡。",
+      "sentence_audio": "practice/primary_required/sentences/07-food-drink-coffee.mp3"
+    },
+    {
+      "word": "fruit",
+      "phonetic": "/fru:t/",
+      "translation": "水果",
+      "word_audio": "practice/primary_required/words/07-food-drink-fruit.mp3",
+      "sentence": "What's your favourite fruit?",
+      "sentence_translation": "你最喜欢的水果是什么？",
+      "sentence_audio": "practice/primary_required/sentences/07-food-drink-fruit.mp3"
+    },
+    {
+      "word": "apple",
+      "phonetic": "/'æpl/",
+      "translation": "苹果",
+      "word_audio": "practice/primary_required/words/07-food-drink-apple.mp3",
+      "sentence": "An apple a day keeps the doctor away.",
+      "sentence_translation": "每天一苹果，医生远离我。",
+      "sentence_audio": "practice/primary_required/sentences/07-food-drink-apple.mp3"
+    },
+    {
+      "word": "banana",
+      "phonetic": "/bə'nɑ:nə/",
+      "translation": "香蕉",
+      "word_audio": "practice/primary_required/words/07-food-drink-banana.mp3",
+      "sentence": "Bananas are long and yellow.",
+      "sentence_translation": "香蕉又长又黄。",
+      "sentence_audio": "practice/primary_required/sentences/07-food-drink-banana.mp3"
+    },
+    {
+      "word": "pear",
+      "phonetic": "/peə(r)/",
+      "translation": "梨",
+      "word_audio": "practice/primary_required/words/07-food-drink-pear.mp3",
+      "sentence": "Do you like pears?",
+      "sentence_translation": "你喜欢梨吗？",
+      "sentence_audio": "practice/primary_required/sentences/07-food-drink-pear.mp3"
+    },
+    {
+      "word": "orange",
+      "phonetic": "/'ɒrɪndʒ/",
+      "translation": "橙子",
+      "word_audio": "practice/primary_required/words/07-food-drink-orange.mp3",
+      "sentence": "Have some oranges, please.",
+      "sentence_translation": "请吃一些橙子。",
+      "sentence_audio": "practice/primary_required/sentences/07-food-drink-orange.mp3"
+    },
+    {
+      "word": "watermelon",
+      "phonetic": "/'wɔ:təmelən/",
+      "translation": "西瓜",
+      "word_audio": "practice/primary_required/words/07-food-drink-watermelon.mp3",
+      "sentence": "I like to eat watermelons in summer.",
+      "sentence_translation": "夏天我喜欢吃西瓜。",
+      "sentence_audio": "practice/primary_required/sentences/07-food-drink-watermelon.mp3"
+    },
+    {
+      "word": "grape",
+      "phonetic": "/greɪp/",
+      "translation": "葡萄",
+      "word_audio": "practice/primary_required/words/07-food-drink-grape.mp3",
+      "sentence": "The grapes taste good.",
+      "sentence_translation": "这些葡萄味道很好。",
+      "sentence_audio": "practice/primary_required/sentences/07-food-drink-grape.mp3"
+    },
+    {
+      "word": "cherry",
+      "phonetic": "/'tʃeri/",
+      "translation": "樱桃",
+      "word_audio": "practice/primary_required/words/07-food-drink-cherry.mp3",
+      "sentence": "I want to eat some cherries.",
+      "sentence_translation": "我想吃些樱桃。",
+      "sentence_audio": "practice/primary_required/sentences/07-food-drink-cherry.mp3"
+    },
+    {
+      "word": "lemon",
+      "phonetic": "/'lemən/",
+      "translation": "柠檬",
+      "word_audio": "practice/primary_required/words/07-food-drink-lemon.mp3",
+      "sentence": "The lemons are fresh.",
+      "sentence_translation": "这些柠檬很新鲜。",
+      "sentence_audio": "practice/primary_required/sentences/07-food-drink-lemon.mp3"
+    },
+    {
+      "word": "mango",
+      "phonetic": "/'mæŋgəʊ/",
+      "translation": "芒果",
+      "word_audio": "practice/primary_required/words/07-food-drink-mango.mp3",
+      "sentence": "I don't like mangoes.",
+      "sentence_translation": "我不喜欢芒果。",
+      "sentence_audio": "practice/primary_required/sentences/07-food-drink-mango.mp3"
+    },
+    {
+      "word": "coconut",
+      "phonetic": "/'kəʊkənʌt/",
+      "translation": "椰子",
+      "word_audio": "practice/primary_required/words/07-food-drink-coconut.mp3",
+      "sentence": "I want some coconuts, please.",
+      "sentence_translation": "请给我一些椰子。",
+      "sentence_audio": "practice/primary_required/sentences/07-food-drink-coconut.mp3"
+    },
+    {
+      "word": "peach",
+      "phonetic": "/pi:tʃ/",
+      "translation": "桃子",
+      "word_audio": "practice/primary_required/words/07-food-drink-peach.mp3",
+      "sentence": "Monkeys like peaches.",
+      "sentence_translation": "猴子喜欢桃子。",
+      "sentence_audio": "practice/primary_required/sentences/07-food-drink-peach.mp3"
+    },
+    {
+      "word": "strawberry",
+      "phonetic": "/'strɔ:bəri/",
+      "translation": "草莓",
+      "word_audio": "practice/primary_required/words/07-food-drink-strawberry.mp3",
+      "sentence": "I bought some strawberries yesterday.",
+      "sentence_translation": "我昨天买了一些草莓。",
+      "sentence_audio": "practice/primary_required/sentences/07-food-drink-strawberry.mp3"
+    }
+  ]
+}

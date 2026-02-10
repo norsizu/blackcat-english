@@ -1,0 +1,113 @@
+{
+  "subCategory": "小学必背单词 植物 (Plants) / 蔬菜 (Vegetables)",
+  "words": [
+    {
+      "word": "vegetable",
+      "phonetic": "/'vedʒtəbl/",
+      "translation": "蔬菜",
+      "word_audio": "practice/primary_required/words/08-plants-vegetable.mp3",
+      "sentence": "He plants some vegetables in the garden.",
+      "sentence_translation": "他在花园里种了一些蔬菜。",
+      "sentence_audio": "practice/primary_required/sentences/08-plants-vegetable.mp3"
+    },
+    {
+      "word": "eggplant",
+      "phonetic": "/'egplɑ:nt/",
+      "translation": "茄子",
+      "word_audio": "practice/primary_required/words/08-plants-eggplant.mp3",
+      "sentence": "Pass me an eggplant.",
+      "sentence_translation": "递给我一个茄子。",
+      "sentence_audio": "practice/primary_required/sentences/08-plants-eggplant.mp3"
+    },
+    {
+      "word": "green beans",
+      "phonetic": "/gri:n bi:nz/",
+      "translation": "四季豆；豆角",
+      "word_audio": "practice/primary_required/words/08-plants-green-beans.mp3",
+      "sentence": "These green beans are so long.",
+      "sentence_translation": "这些豆角真长。",
+      "sentence_audio": "practice/primary_required/sentences/08-plants-green-beans.mp3"
+    },
+    {
+      "word": "tomato",
+      "phonetic": "/tə'mɑ:təʊ/",
+      "translation": "西红柿",
+      "word_audio": "practice/primary_required/words/08-plants-tomato.mp3",
+      "sentence": "Go and wash the tomatoes.",
+      "sentence_translation": "去把这些西红柿洗洗。",
+      "sentence_audio": "practice/primary_required/sentences/08-plants-tomato.mp3"
+    },
+    {
+      "word": "potato",
+      "phonetic": "/pə'teɪtəʊ/",
+      "translation": "土豆",
+      "word_audio": "practice/primary_required/words/08-plants-potato.mp3",
+      "sentence": "I like potatoes.",
+      "sentence_translation": "我喜欢土豆。",
+      "sentence_audio": "practice/primary_required/sentences/08-plants-potato.mp3"
+    },
+    {
+      "word": "cucumber",
+      "phonetic": "/'kju:kʌmbə(r)/",
+      "translation": "黄瓜",
+      "word_audio": "practice/primary_required/words/08-plants-cucumber.mp3",
+      "sentence": "Cucumbers are good for losing weight.",
+      "sentence_translation": "黄瓜有助于减肥。",
+      "sentence_audio": "practice/primary_required/sentences/08-plants-cucumber.mp3"
+    },
+    {
+      "word": "onion",
+      "phonetic": "/'ʌnjən/",
+      "translation": "洋葱",
+      "word_audio": "practice/primary_required/words/08-plants-onion.mp3",
+      "sentence": "Onions make me cry.",
+      "sentence_translation": "洋葱让我流泪。",
+      "sentence_audio": "practice/primary_required/sentences/08-plants-onion.mp3"
+    },
+    {
+      "word": "pea",
+      "phonetic": "/pi:/",
+      "translation": "豌豆",
+      "word_audio": "practice/primary_required/words/08-plants-pea.mp3",
+      "sentence": "Have some peas.",
+      "sentence_translation": "吃些豌豆吧。",
+      "sentence_audio": "practice/primary_required/sentences/08-plants-pea.mp3"
+    },
+    {
+      "word": "carrot",
+      "phonetic": "/'kærət/",
+      "translation": "胡萝卜",
+      "word_audio": "practice/primary_required/words/08-plants-carrot.mp3",
+      "sentence": "Rabbits like eating carrots.",
+      "sentence_translation": "兔子喜欢吃胡萝卜。",
+      "sentence_audio": "practice/primary_required/sentences/08-plants-carrot.mp3"
+    },
+    {
+      "word": "cabbage",
+      "phonetic": "/'kæbɪdʒ/",
+      "translation": "卷心菜",
+      "word_audio": "practice/primary_required/words/08-plants-cabbage.mp3",
+      "sentence": "I want some cabbages.",
+      "sentence_translation": "我想要一些卷心菜。",
+      "sentence_audio": "practice/primary_required/sentences/08-plants-cabbage.mp3"
+    },
+    {
+      "word": "pumpkin",
+      "phonetic": "/'pʌmpkɪn/",
+      "translation": "南瓜",
+      "word_audio": "practice/primary_required/words/08-plants-pumpkin.mp3",
+      "sentence": "The pumpkin is sweet.",
+      "sentence_translation": "这个南瓜很甜。",
+      "sentence_audio": "practice/primary_required/sentences/08-plants-pumpkin.mp3"
+    },
+    {
+      "word": "sweet potato",
+      "phonetic": "/swi:t pə'teɪtəʊ/",
+      "translation": "红薯",
+      "word_audio": "practice/primary_required/words/08-plants-sweet-potato.mp3",
+      "sentence": "I want a baked sweet potato.",
+      "sentence_translation": "我想要一个烤红薯。",
+      "sentence_audio": "practice/primary_required/sentences/08-plants-sweet-potato.mp3"
+    }
+  ]
+}

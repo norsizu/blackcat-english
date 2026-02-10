@@ -1,0 +1,68 @@
+{
+  "subCategory": "六年级下册 Unit 5",
+  "words": [
+    {
+      "word": "countryside",
+      "phonetic": "/ˈkʌntrisaɪd/",
+      "translation": "农村；乡下",
+      "word_audio": "practice/textbook/grade6b/words/u5_countryside.mp3",
+      "sentence": "We often visit the countryside in autumn.",
+      "sentence_translation": "我们经常在秋天去乡下。",
+      "sentence_audio": "practice/textbook/grade6b/sentences/u5_countryside.mp3"
+    },
+    {
+      "word": "Thanksgiving",
+      "phonetic": "/ˌθæŋksˈɡɪvɪŋ/",
+      "translation": "感恩节",
+      "word_audio": "practice/textbook/grade6b/words/u5_thanksgiving.mp3",
+      "sentence": "Families get together on Thanksgiving.",
+      "sentence_translation": "感恩节时家人会团聚。",
+      "sentence_audio": "practice/textbook/grade6b/sentences/u5_thanksgiving.mp3"
+    },
+    {
+      "word": "roast turkey",
+      "phonetic": "/rəʊst ˈtɜːki/",
+      "translation": "烤火鸡",
+      "word_audio": "practice/textbook/grade6b/words/u5_roast-turkey.mp3",
+      "sentence": "People often eat roast turkey on Thanksgiving.",
+      "sentence_translation": "人们在感恩节常吃烤火鸡。",
+      "sentence_audio": "practice/textbook/grade6b/sentences/u5_roast-turkey.mp3"
+    },
+    {
+      "word": "squirrel",
+      "phonetic": "/ˈskwɪrəl/",
+      "translation": "松鼠",
+      "word_audio": "practice/textbook/grade6b/words/u5_squirrel.mp3",
+      "sentence": "The squirrel can jump between trees.",
+      "sentence_translation": "松鼠可以在树之间跳来跳去。",
+      "sentence_audio": "practice/textbook/grade6b/sentences/u5_squirrel.mp3"
+    },
+    {
+      "word": "swan",
+      "phonetic": "/swɒn/",
+      "translation": "天鹅",
+      "word_audio": "practice/textbook/grade6b/words/u5_swan.mp3",
+      "sentence": "A swan is swimming on the lake.",
+      "sentence_translation": "一只天鹅正在湖里游泳。",
+      "sentence_audio": "practice/textbook/grade6b/sentences/u5_swan.mp3"
+    },
+    {
+      "word": "wild goose",
+      "phonetic": "/waɪld ɡuːs/",
+      "translation": "大雁",
+      "word_audio": "practice/textbook/grade6b/words/u5_wild-goose.mp3",
+      "sentence": "Wild geese fly south in winter.",
+      "sentence_translation": "大雁在冬天飞向南方。",
+      "sentence_audio": "practice/textbook/grade6b/sentences/u5_wild-goose.mp3"
+    },
+    {
+      "word": "frog",
+      "phonetic": "/frɒɡ/",
+      "translation": "青蛙",
+      "word_audio": "practice/textbook/grade6b/words/u5_frog.mp3",
+      "sentence": "The frog is green and can jump well.",
+      "sentence_translation": "青蛙是绿色的，而且很会跳。",
+      "sentence_audio": "practice/textbook/grade6b/sentences/u5_frog.mp3"
+    }
+  ]
+}

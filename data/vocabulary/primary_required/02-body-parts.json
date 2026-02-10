@@ -1,0 +1,122 @@
+{
+  "subCategory": "小学必背单词 身体部位 (Body Parts)",
+  "words": [
+    {
+      "word": "foot",
+      "phonetic": "/fʊt/",
+      "translation": "脚",
+      "word_audio": "practice/primary_required/words/02-body-parts-foot.mp3",
+      "sentence": "Stamp your foot.",
+      "sentence_translation": "跺跺你的脚。",
+      "sentence_audio": "practice/primary_required/sentences/02-body-parts-foot.mp3"
+    },
+    {
+      "word": "head",
+      "phonetic": "/hed/",
+      "translation": "头",
+      "word_audio": "practice/primary_required/words/02-body-parts-head.mp3",
+      "sentence": "The bird is on his head.",
+      "sentence_translation": "那只小鸟在他的头上。",
+      "sentence_audio": "practice/primary_required/sentences/02-body-parts-head.mp3"
+    },
+    {
+      "word": "face",
+      "phonetic": "/feɪs/",
+      "translation": "脸",
+      "word_audio": "practice/primary_required/words/02-body-parts-face.mp3",
+      "sentence": "Her face turns red.",
+      "sentence_translation": "她的脸变红了。",
+      "sentence_audio": "practice/primary_required/sentences/02-body-parts-face.mp3"
+    },
+    {
+      "word": "hair",
+      "phonetic": "/heə(r)/",
+      "translation": "头发",
+      "word_audio": "practice/primary_required/words/02-body-parts-hair.mp3",
+      "sentence": "She has long black hair.",
+      "sentence_translation": "她有一头黑色的长发。",
+      "sentence_audio": "practice/primary_required/sentences/02-body-parts-hair.mp3"
+    },
+    {
+      "word": "nose",
+      "phonetic": "/nəʊz/",
+      "translation": "鼻子",
+      "word_audio": "practice/primary_required/words/02-body-parts-nose.mp3",
+      "sentence": "It has a long nose.",
+      "sentence_translation": "它有一个长鼻子。",
+      "sentence_audio": "practice/primary_required/sentences/02-body-parts-nose.mp3"
+    },
+    {
+      "word": "mouth",
+      "phonetic": "/maʊθ/",
+      "translation": "嘴",
+      "word_audio": "practice/primary_required/words/02-body-parts-mouth.mp3",
+      "sentence": "He has a wide mouth.",
+      "sentence_translation": "他有一张大嘴巴。",
+      "sentence_audio": "practice/primary_required/sentences/02-body-parts-mouth.mp3"
+    },
+    {
+      "word": "eye",
+      "phonetic": "/aɪ/",
+      "translation": "眼睛",
+      "word_audio": "practice/primary_required/words/02-body-parts-eye.mp3",
+      "sentence": "She has blue eyes.",
+      "sentence_translation": "她长着蓝色的眼睛。",
+      "sentence_audio": "practice/primary_required/sentences/02-body-parts-eye.mp3"
+    },
+    {
+      "word": "ear",
+      "phonetic": "/ɪə(r)/",
+      "translation": "耳朵",
+      "word_audio": "practice/primary_required/words/02-body-parts-ear.mp3",
+      "sentence": "Touch your ears.",
+      "sentence_translation": "摸摸你的耳朵。",
+      "sentence_audio": "practice/primary_required/sentences/02-body-parts-ear.mp3"
+    },
+    {
+      "word": "arm",
+      "phonetic": "/ɑ:m/",
+      "translation": "胳膊",
+      "word_audio": "practice/primary_required/words/02-body-parts-arm.mp3",
+      "sentence": "Wave your arms.",
+      "sentence_translation": "挥一挥你的胳膊。",
+      "sentence_audio": "practice/primary_required/sentences/02-body-parts-arm.mp3"
+    },
+    {
+      "word": "hand",
+      "phonetic": "/hænd/",
+      "translation": "手",
+      "word_audio": "practice/primary_required/words/02-body-parts-hand.mp3",
+      "sentence": "Clap your hands.",
+      "sentence_translation": "拍拍你的手。",
+      "sentence_audio": "practice/primary_required/sentences/02-body-parts-hand.mp3"
+    },
+    {
+      "word": "finger",
+      "phonetic": "/'fɪŋgə(r)/",
+      "translation": "手指",
+      "word_audio": "practice/primary_required/words/02-body-parts-finger.mp3",
+      "sentence": "Show me your fingers.",
+      "sentence_translation": "让我看看你的手指。",
+      "sentence_audio": "practice/primary_required/sentences/02-body-parts-finger.mp3"
+    },
+    {
+      "word": "leg",
+      "phonetic": "/leg/",
+      "translation": "腿",
+      "word_audio": "practice/primary_required/words/02-body-parts-leg.mp3",
+      "sentence": "Shake your legs.",
+      "sentence_translation": "抖动你的腿。",
+      "sentence_audio": "practice/primary_required/sentences/02-body-parts-leg.mp3"
+    },
+    {
+      "word": "tail",
+      "phonetic": "/teɪl/",
+      "translation": "尾巴",
+      "word_audio": "practice/primary_required/words/02-body-parts-tail.mp3",
+      "sentence": "It has a long tail.",
+      "sentence_translation": "它有一条长尾巴。",
+      "sentence_audio": "practice/primary_required/sentences/02-body-parts-tail.mp3"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "subCategory": "小学必背单词 季节 (Seasons)",
+  "words": [
+    {
+      "word": "spring",
+      "phonetic": "/sprɪŋ/",
+      "translation": "春天",
+      "word_audio": "practice/primary_required/words/18-seasons-spring.mp3",
+      "sentence": "There are beautiful flowers everywhere in spring.",
+      "sentence_translation": "春天到处都是漂亮的花。",
+      "sentence_audio": "practice/primary_required/sentences/18-seasons-spring.mp3"
+    },
+    {
+      "word": "summer",
+      "phonetic": "/'sʌmə(r)/",
+      "translation": "夏天",
+      "word_audio": "practice/primary_required/words/18-seasons-summer.mp3",
+      "sentence": "The summer holiday is coming.",
+      "sentence_translation": "暑假就要到了。",
+      "sentence_audio": "practice/primary_required/sentences/18-seasons-summer.mp3"
+    },
+    {
+      "word": "fall/autumn",
+      "phonetic": "/fɔ:l/",
+      "translation": "`/'ɔ:təm/` *n.* 秋天",
+      "word_audio": "practice/primary_required/words/18-seasons-fall-autumn.mp3",
+      "sentence": "The colours in fall/autumn are beautiful.",
+      "sentence_translation": "秋天的颜色很漂亮。",
+      "sentence_audio": "practice/primary_required/sentences/18-seasons-fall-autumn.mp3"
+    },
+    {
+      "word": "winter",
+      "phonetic": "/'wɪntə(r)/",
+      "translation": "冬天",
+      "word_audio": "practice/primary_required/words/18-seasons-winter.mp3",
+      "sentence": "I can make a snowman in winter.",
+      "sentence_translation": "在冬天我可以堆雪人。",
+      "sentence_audio": "practice/primary_required/sentences/18-seasons-winter.mp3"
+    }
+  ]
+}
